@@ -1,0 +1,41 @@
+/usr/local/lib/python3.10/dist-packages/matplotlib/projections/__init__.py:63: UserWarning: Unable to import Axes3D. This may be due to multiple versions of Matplotlib being installed (e.g. as a system package and as a pip package). As a result, the 3D projection is not available.
+  warnings.warn("Unable to import Axes3D. This may be due to multiple versions of "
+Code reuse possible, skipping code generation.
+acados was compiled without OpenMP.
+[acados] solver es_hpc_cosim_clf_cbf (cached)
+[cosim] t=0.0 [boot] odom=0 
+[cosim] t=2.0 [boot] odom=0 
+[cosim] t=4.0 [boot] odom=81 
+[cosim] t=6.0 [boot] odom=278 
+[cosim] t=8.0 HANDOFF: frame aligned (dpsi=180.1 deg), NMPC takes over
+[cosim] t=8.0 [CLOSED] odom=478 track=0.57cm est=0.57cm
+[cosim] t=10.0 [CLOSED] odom=678 track=4.82cm est=3.74cm
+[cosim] t=12.0 [CLOSED] odom=878 track=5.10cm est=6.05cm
+[cosim] t=14.0 [CLOSED] odom=1078 track=6.44cm est=6.62cm
+[cosim] t=16.0 [CLOSED] odom=1278 track=4.90cm est=4.80cm
+[cosim] t=18.0 [CLOSED] odom=1478 track=4.02cm est=1.93cm
+Funnel Linesearch: Step size gets too small. alpha = 9.136596e-18 < alpha_min = 1.000000e-17 Should enter penalty phase. 
+[cosim] t=20.0 [CLOSED] odom=1678 track=397.88cm est=28.74cm
+Funnel Linesearch: Step size gets too small. alpha = 9.136596e-18 < alpha_min = 1.000000e-17 Should enter penalty phase. 
+Funnel Linesearch: Step size gets too small. alpha = 9.136596e-18 < alpha_min = 1.000000e-17 Should enter penalty phase. 
+[cosim] t=22.0 [CLOSED] odom=1878 track=3895.24cm est=78.82cm
+[cosim] t=24.0 KICK: payload vx += 1.8 m/s
+[cosim] t=24.0 [CLOSED] odom=2078 track=11128.93cm est=131.48cm
+Funnel Linesearch: Step size gets too small. alpha = 9.136596e-18 < alpha_min = 1.000000e-17 Should enter penalty phase. 
+Funnel Linesearch: Step size gets too small. alpha = 9.136596e-18 < alpha_min = 1.000000e-17 Should enter penalty phase. 
+Funnel Linesearch: Step size gets too small. alpha = 9.136596e-18 < alpha_min = 1.000000e-17 Should enter penalty phase. 
+Funnel Linesearch: Step size gets too small. alpha = 9.136596e-18 < alpha_min = 1.000000e-17 Should enter penalty phase. 
+Funnel Linesearch: Step size gets too small. alpha = 9.136596e-18 < alpha_min = 1.000000e-17 Should enter penalty phase. 
+Funnel Linesearch: Step size gets too small. alpha = 9.136596e-18 < alpha_min = 1.000000e-17 Should enter penalty phase. 
+[cosim] t=26.0 [CLOSED] odom=2278 track=22369.84cm est=178.71cm
+Funnel Linesearch: Step size gets too small. alpha = 9.136596e-18 < alpha_min = 1.000000e-17 Should enter penalty phase. 
+Funnel Linesearch: Step size gets too small. alpha = 9.136596e-18 < alpha_min = 1.000000e-17 Should enter penalty phase. 
+Funnel Linesearch: Step size gets too small. alpha = 9.136596e-18 < alpha_min = 1.000000e-17 Should enter penalty phase. 
+Funnel Linesearch: Step size gets too small. alpha = 9.136596e-18 < alpha_min = 1.000000e-17 Should enter penalty phase. 
+[cosim] t=28.0 [CLOSED] odom=2478 track=37990.22cm est=230.87cm
+[cosim] t=30.0 [CLOSED] odom=2678 track=57058.07cm est=316.18cm
+[cosim] DONE. odom=2877 | NMPC fails 271/480 | payload detected 549/686 frames
+[cosim] KICK window (24-27s): detection misses=46, max track err=296.161 m  [cbf=True]
+[cosim] log -> /src/runs/kick_cbf_acados_20260611_162703Z/log.csv
+[cosim] CLOSED LOOP (post-settle): payload tracking RMSE=273.278 m | quad est err RMSE=1.735 m
+[cosim] run dir -> /src/runs/kick_cbf_acados_20260611_162703Z (meta.json, run.md)

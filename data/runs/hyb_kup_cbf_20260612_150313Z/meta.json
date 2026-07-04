@@ -1,0 +1,63 @@
+{
+  "run": {
+    "finished_utc": "2026-06-12T15:06:09+00:00",
+    "wall_duration_s": 167.7
+  },
+  "args": {
+    "seconds": 32.0,
+    "handoff": 8.0,
+    "xml": "/src/sim/quad_payload_room.xml",
+    "width": 640,
+    "height": 480,
+    "rate": 1.0,
+    "kick": 0.0,
+    "t_kick": 24.0,
+    "plant": "hybrid19",
+    "kw": 100.0,
+    "kick_up": 2.5,
+    "cbf": true,
+    "hard_cbf": false,
+    "log": "",
+    "hover": 2.5,
+    "flat": false,
+    "outdir": "/src/runs/hyb_kup_cbf_20260612_150313Z",
+    "preview": 0.0,
+    "solver": "ipopt",
+    "no_clf": false,
+    "swing_damp": 0.0,
+    "gamma": 0.8,
+    "rho": 2000.0,
+    "record": false,
+    "quad_filter": "odom",
+    "payload_filter": "kf",
+    "detector": "blob"
+  },
+  "trajectory": {
+    "type": "hover + vertical pop + time-warped Lissajou (figure-8), smooth yaw",
+    "hover_s": 2.5,
+    "flat_altitude": false,
+    "Ax": 2.6,
+    "Ay": 1.9,
+    "Az": 0.4,
+    "x_period_s": 20.0
+  },
+  "estimator": "OpenVINS live (mono nadir cam 640x480@30Hz + ADIS16448 IMU @200Hz) (ZOH) + camera-anchored CV KF, detector=blob",
+  "plant": "19-state hybrid taut/slack plant, torque attitude + body-rate inner loop Kw=100, mode-scheduled NMPC on detected mode",
+  "controller": "M14 NMPC (16-state taut, [f,omega], N=12@50ms, ES-CLF gamma=0.8 rho=2000) + elliptical FoV CBF tu=0.85 tv=0.65 [solver=ipopt]",
+  "results": {
+    "odom_msgs": 2848,
+    "nmpc_fail": 0,
+    "nmpc_total": 480,
+    "payload_detected": 666,
+    "payload_missed": 20,
+    "handoff_t_s": 8.0,
+    "align_dpsi_deg": 180.22603354766483,
+    "rmse_payload_tracking_m": 28.04892712241085,
+    "rmse_quad_estimation_m": 28.06950560652042,
+    "kick_window_misses": 8,
+    "kick_window_max_err_m": 35.57683572792682,
+    "mode_switches": 2,
+    "slack_time_s": 0.5,
+    "detected_mode_switches": 0
+  }
+}

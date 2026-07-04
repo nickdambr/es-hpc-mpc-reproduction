@@ -1,0 +1,18 @@
+%YAML:1.0
+# Mono nadir camera of the Phase-3A MuJoCo render (sim/quad_payload_room.xml).
+# Pinhole, no distortion (MuJoCo is an ideal pinhole). T_imu_cam = [R_CtoI | p_CinI]:
+# the OpenCV camera frame (z fwd = body -z down, x right = body +x, y down = body -y)
+# rotated into the IMU/body frame is R_CtoI = diag(1,-1,-1); camera sits at body (0,0,-0.03).
+cam0:
+  T_imu_cam:
+    - [1.0,  0.0,  0.0,  0.0]
+    - [0.0, -1.0,  0.0,  0.0]
+    - [0.0,  0.0, -1.0, -0.03]
+    - [0.0,  0.0,  0.0,  1.0]
+  cam_overlaps: []
+  camera_model: pinhole
+  distortion_coeffs: [0.0, 0.0, 0.0, 0.0]
+  distortion_model: radtan
+  intrinsics: [342.76, 342.76, 320.0, 240.0] #fu, fv, cu, cv
+  resolution: [640, 480]
+  rostopic: /cam0/image_raw

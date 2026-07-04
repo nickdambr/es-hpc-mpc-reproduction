@@ -1,0 +1,37 @@
+/usr/local/lib/python3.10/dist-packages/matplotlib/projections/__init__.py:63: UserWarning: Unable to import Axes3D. This may be due to multiple versions of Matplotlib being installed (e.g. as a system package and as a pip package). As a result, the 3D projection is not available.
+  warnings.warn("Unable to import Axes3D. This may be due to multiple versions of "
+Code reuse possible, skipping code generation.
+acados was compiled without OpenMP.
+[acados] solver es_hpc_cosim_clf_hcbf (cached)
+Code reuse possible, skipping code generation.
+acados was compiled without OpenMP.
+[acados] solver es_hpc_cosim_slk_clf (cached)
+[cosim] t=0.0 [boot] odom=0 
+[cosim] t=2.0 [boot] odom=0 
+[cosim] t=4.0 [boot] odom=75 
+[cosim] t=6.0 [boot] odom=275 
+[cosim] t=8.0 HANDOFF: frame aligned (dpsi=180.1 deg), NMPC takes over
+[cosim] t=8.0 [CLOSED] odom=475 track=0.57cm est=0.00cm
+[cosim] t=10.0 [CLOSED] odom=675 track=3.93cm est=3.52cm
+[cosim] t=12.0 [CLOSED] odom=875 track=7.52cm est=7.14cm
+[cosim] t=14.0 [CLOSED] odom=1075 track=7.00cm est=7.38cm
+[cosim] t=16.0 [CLOSED] odom=1275 track=4.15cm est=5.31cm
+[cosim] t=18.0 [CLOSED] odom=1475 track=3.65cm est=3.97cm
+[cosim] t=20.0 [CLOSED] odom=1675 track=5.82cm est=5.63cm
+[cosim] t=22.0 [CLOSED] odom=1875 track=9.43cm est=8.27cm
+[cosim] t=24.0 KICK-UP: payload vz += 2.5 m/s
+[cosim] t=24.0 [CLOSED] odom=2075 track=8.08cm est=8.07cm
+[cosim] t=24.00 MODE: taut->SLACK
+[cosim] t=24.05 CTRL: slack NMPC takes over
+[cosim] t=24.45 CTRL: taut NMPC takes over
+[cosim] t=24.53 MODE: slack->TAUT (impact reset)
+[cosim] t=26.0 [CLOSED] odom=2275 track=39.33cm est=36.78cm
+[cosim] t=28.0 [CLOSED] odom=2475 track=18.71cm est=18.44cm
+[cosim] t=30.0 [CLOSED] odom=2675 track=24.38cm est=24.85cm
+[cosim] DONE. odom=2875 | NMPC fails 0/480 | payload detected 677/686 frames
+[cosim] HYBRID plant: 2 mode switches | 0.53 s slack
+[cosim] KICK window (24-27s): detection misses=9, max track err=0.471 m  [cbf=True]
+[cosim] video -> /src/runs/kupdemo_20260704_194433Z/video.mp4
+[cosim] log -> /src/runs/kupdemo_20260704_194433Z/log.csv
+[cosim] CLOSED LOOP (post-settle): payload tracking RMSE=0.182 m | quad est err RMSE=0.167 m
+[cosim] run dir -> /src/runs/kupdemo_20260704_194433Z (meta.json, run.md)

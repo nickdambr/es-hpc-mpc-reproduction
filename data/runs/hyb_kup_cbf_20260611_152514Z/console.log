@@ -1,0 +1,81 @@
+[cosim] t=0.0 [boot] odom=0 
+[cosim] t=2.0 [boot] odom=0 
+[cosim] t=4.0 [boot] odom=83 
+[cosim] t=6.0 [boot] odom=283 
+[cosim] t=8.0 HANDOFF: frame aligned (dpsi=180.2 deg), NMPC takes over
+
+******************************************************************************
+This program contains Ipopt, a library for large-scale nonlinear optimization.
+ Ipopt is released as open source code under the Eclipse Public License (EPL).
+         For more information visit https://github.com/coin-or/Ipopt
+******************************************************************************
+
+[cosim] t=8.0 [CLOSED] odom=483 track=0.57cm est=0.57cm
+[cosim] t=10.0 [CLOSED] odom=683 track=2.42cm est=3.48cm
+[cosim] t=10.75 CTRL: slack NMPC takes over
+[cosim] t=10.85 CTRL: taut NMPC takes over
+[cosim] t=11.00 CTRL: slack NMPC takes over
+[cosim] t=11.20 CTRL: taut NMPC takes over
+[cosim] t=11.30 CTRL: slack NMPC takes over
+[cosim] t=11.45 CTRL: taut NMPC takes over
+[cosim] t=11.60 CTRL: slack NMPC takes over
+[cosim] t=11.80 CTRL: taut NMPC takes over
+[cosim] t=11.90 CTRL: slack NMPC takes over
+[cosim] t=12.0 [CLOSED] odom=883 track=22.75cm est=7.05cm
+[cosim] t=12.15 CTRL: taut NMPC takes over
+[cosim] t=12.20 CTRL: slack NMPC takes over
+[cosim] t=12.25 CTRL: taut NMPC takes over
+[cosim] t=12.60 CTRL: slack NMPC takes over
+[cosim] t=12.65 CTRL: taut NMPC takes over
+[cosim] t=13.20 CTRL: slack NMPC takes over
+[cosim] t=13.25 CTRL: taut NMPC takes over
+[cosim] t=14.0 [CLOSED] odom=1083 track=29.30cm est=7.89cm
+[cosim] t=14.15 CTRL: slack NMPC takes over
+[cosim] t=14.25 CTRL: taut NMPC takes over
+[cosim] t=14.85 CTRL: slack NMPC takes over
+[cosim] t=15.20 CTRL: taut NMPC takes over
+[cosim] t=15.55 CTRL: slack NMPC takes over
+[cosim] t=16.00 CTRL: taut NMPC takes over
+[cosim] t=16.0 [CLOSED] odom=1283 track=8.99cm est=5.22cm
+[cosim] t=16.80 CTRL: slack NMPC takes over
+[cosim] t=16.95 CTRL: taut NMPC takes over
+[cosim] t=17.10 CTRL: slack NMPC takes over
+[cosim] t=17.25 CTRL: taut NMPC takes over
+[cosim] t=17.35 CTRL: slack NMPC takes over
+[cosim] t=18.00 CTRL: taut NMPC takes over
+[cosim] t=18.0 [CLOSED] odom=1483 track=10.22cm est=3.51cm
+[cosim] t=18.10 CTRL: slack NMPC takes over
+[cosim] t=18.35 CTRL: taut NMPC takes over
+[cosim] t=18.45 CTRL: slack NMPC takes over
+[cosim] t=18.70 CTRL: taut NMPC takes over
+[cosim] t=18.85 CTRL: slack NMPC takes over
+[cosim] t=18.95 CTRL: taut NMPC takes over
+[cosim] t=19.30 CTRL: slack NMPC takes over
+[cosim] t=19.50 CTRL: taut NMPC takes over
+[cosim] t=19.55 CTRL: slack NMPC takes over
+[cosim] t=19.60 CTRL: taut NMPC takes over
+[cosim] t=19.95 CTRL: slack NMPC takes over
+[cosim] t=20.00 CTRL: taut NMPC takes over
+[cosim] t=20.0 [CLOSED] odom=1683 track=22.41cm est=5.43cm
+[cosim] t=21.35 CTRL: slack NMPC takes over
+[cosim] t=21.90 CTRL: taut NMPC takes over
+[cosim] t=22.0 [CLOSED] odom=1883 track=276.74cm est=4.14cm
+[cosim] t=22.05 MODE: taut->SLACK
+[cosim] t=22.45 MODE: slack->TAUT (impact reset)
+[cosim] t=24.0 KICK-UP: payload vz += 2.5 m/s
+[cosim] t=24.0 [CLOSED] odom=2083 track=1313.95cm est=73.39cm
+[cosim] t=26.0 [CLOSED] odom=2283 track=6195.61cm est=191.25cm
+[cosim] t=26.70 CTRL: slack NMPC takes over
+[cosim] t=26.90 CTRL: taut NMPC takes over
+[cosim] t=28.0 [CLOSED] odom=2483 track=15156.92cm est=290.96cm
+[cosim] t=30.0 [CLOSED] odom=2683 track=27845.48cm est=402.84cm
+[cosim] t=31.55 CTRL: slack NMPC takes over
+[cosim] t=31.65 CTRL: taut NMPC takes over
+[cosim] t=31.85 CTRL: slack NMPC takes over
+[cosim] t=31.90 CTRL: taut NMPC takes over
+[cosim] DONE. odom=2882 | NMPC fails 218/480 | payload detected 358/686 frames
+[cosim] HYBRID plant: 2 mode switches | 0.40 s slack
+[cosim] KICK window (24-27s): detection misses=76, max track err=101.939 m  [cbf=True]
+[cosim] log -> /src/runs/hyb_kup_cbf_20260611_152514Z/log.csv
+[cosim] CLOSED LOOP (post-settle): payload tracking RMSE=131.270 m | quad est err RMSE=2.048 m
+[cosim] run dir -> /src/runs/hyb_kup_cbf_20260611_152514Z (meta.json, run.md)

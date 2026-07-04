@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.egg-info/
+figures/
+data/*
+!data/runs/
+data/runs/**/*.mp4
+.pytest_cache/

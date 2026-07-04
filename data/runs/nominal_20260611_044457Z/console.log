@@ -1,0 +1,28 @@
+/usr/local/lib/python3.10/dist-packages/matplotlib/projections/__init__.py:63: UserWarning: Unable to import Axes3D. This may be due to multiple versions of Matplotlib being installed (e.g. as a system package and as a pip package). As a result, the 3D projection is not available.
+  warnings.warn("Unable to import Axes3D. This may be due to multiple versions of "
+Code reuse possible, skipping code generation.
+acados was compiled without OpenMP.
+[acados] solver es_hpc_cosim_cbf (cached)
+[cosim] t=0.0 [boot] odom=0 
+[cosim] t=2.0 [boot] odom=0 
+[cosim] t=4.0 [boot] odom=81 
+[cosim] t=6.0 [boot] odom=281 
+[cosim] t=8.0 HANDOFF: frame aligned (dpsi=180.4 deg), NMPC takes over
+[cosim] t=8.0 [CLOSED] odom=481 track=0.57cm est=0.57cm
+[cosim] t=10.0 [CLOSED] odom=681 track=2.46cm est=3.20cm
+[cosim] t=12.0 [CLOSED] odom=881 track=6.84cm est=7.09cm
+[cosim] t=14.0 [CLOSED] odom=1081 track=8.64cm est=8.51cm
+[cosim] t=16.0 [CLOSED] odom=1281 track=6.98cm est=6.30cm
+[cosim] t=18.0 [CLOSED] odom=1481 track=3.96cm est=3.62cm
+[cosim] t=20.0 [CLOSED] odom=1681 track=4.64cm est=4.95cm
+[cosim] t=22.0 [CLOSED] odom=1881 track=7.82cm est=7.58cm
+[cosim] t=24.0 KICK: payload vx += 1.5 m/s
+[cosim] t=24.0 [CLOSED] odom=2081 track=9.12cm est=8.42cm
+[cosim] t=26.0 [CLOSED] odom=2281 track=12.42cm est=6.61cm
+[cosim] t=28.0 [CLOSED] odom=2481 track=1.79cm est=2.00cm
+[cosim] t=30.0 [CLOSED] odom=2681 track=2.07cm est=2.20cm
+[cosim] DONE. odom=2880 | NMPC fails 0/480 | payload detected 686/686 frames
+[cosim] KICK window (24-27s): detection misses=0, max track err=0.335 m  [cbf=True]
+[cosim] log -> /src/runs/nominal_20260611_044457Z/log.csv
+[cosim] CLOSED LOOP (post-settle): payload tracking RMSE=0.082 m | quad est err RMSE=0.064 m
+[cosim] run dir -> /src/runs/nominal_20260611_044457Z (meta.json, run.md)

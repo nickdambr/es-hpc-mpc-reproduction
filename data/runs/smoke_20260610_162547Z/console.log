@@ -1,0 +1,20 @@
+[cosim] t=0.0 [boot] odom=0 
+[cosim] t=2.0 [boot] odom=0 
+[cosim] t=4.0 [boot] odom=81 
+[cosim] t=6.0 [boot] odom=281 
+[cosim] t=8.0 HANDOFF: frame aligned (dpsi=180.3 deg), NMPC takes over
+
+******************************************************************************
+This program contains Ipopt, a library for large-scale nonlinear optimization.
+ Ipopt is released as open source code under the Eclipse Public License (EPL).
+         For more information visit https://github.com/coin-or/Ipopt
+******************************************************************************
+
+[cosim] t=8.0 [CLOSED] odom=481 track=0.57cm est=0.57cm
+[cosim] t=10.0 [CLOSED] odom=681 track=3.09cm est=3.55cm
+[cosim] t=12.0 [CLOSED] odom=881 track=5.69cm est=6.36cm
+[cosim] t=14.0 [CLOSED] odom=1081 track=9.07cm est=8.31cm
+[cosim] DONE. odom=1280 | NMPC fails 0/160 | payload detected 229/229 frames
+[cosim] log -> /src/runs/smoke_20260610_162547Z/log.csv
+[cosim] CLOSED LOOP (post-settle): payload tracking RMSE=0.071 m | quad est err RMSE=0.068 m
+[cosim] run dir -> /src/runs/smoke_20260610_162547Z (meta.json, run.md)

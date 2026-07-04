@@ -1,0 +1,29 @@
+[cosim] t=0.0 [boot] odom=0 
+[cosim] t=2.0 [boot] odom=0 
+[cosim] t=4.0 [boot] odom=82 
+[cosim] t=6.0 [boot] odom=282 
+[cosim] t=8.0 HANDOFF: frame aligned (dpsi=180.2 deg), NMPC takes over
+
+******************************************************************************
+This program contains Ipopt, a library for large-scale nonlinear optimization.
+ Ipopt is released as open source code under the Eclipse Public License (EPL).
+         For more information visit https://github.com/coin-or/Ipopt
+******************************************************************************
+
+[cosim] t=8.0 [CLOSED] odom=482 track=0.57cm est=0.57cm
+[cosim] t=10.0 [CLOSED] odom=682 track=5.65cm est=5.61cm
+[cosim] t=12.0 [CLOSED] odom=882 track=274.59cm est=21.71cm
+[cosim] t=14.0 [CLOSED] odom=1082 track=3563.92cm est=86.04cm
+[cosim] t=16.0 [CLOSED] odom=1282 track=10921.62cm est=129.57cm
+[cosim] t=18.0 [CLOSED] odom=1482 track=22147.17cm est=218.44cm
+[cosim] t=20.0 [CLOSED] odom=1682 track=37231.63cm est=283.90cm
+[cosim] t=22.0 [CLOSED] odom=1882 track=56345.77cm est=348.49cm
+[cosim] t=24.0 [CLOSED] odom=2082 track=79314.48cm est=348.13cm
+[cosim] t=26.0 [CLOSED] odom=2282 track=106146.81cm est=469.28cm
+[cosim] t=28.0 [CLOSED] odom=2482 track=137025.52cm est=527.06cm
+[cosim] t=30.0 [CLOSED] odom=2682 track=171768.23cm est=493.15cm
+[cosim] DONE. odom=2882 | NMPC fails 414/480 | payload detected 159/686 frames
+[cosim] HYBRID plant: 0 mode switches | 0.00 s slack
+[cosim] log -> /src/runs/hyb_nominal_20260611_160323Z/log.csv
+[cosim] CLOSED LOOP (post-settle): payload tracking RMSE=912.834 m | quad est err RMSE=3.239 m
+[cosim] run dir -> /src/runs/hyb_nominal_20260611_160323Z (meta.json, run.md)

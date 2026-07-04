@@ -1,0 +1,33 @@
+[cosim] t=0.0 [boot] odom=0 
+[cosim] t=2.0 [boot] odom=0 
+[cosim] t=4.0 [boot] odom=83 
+[cosim] t=6.0 [boot] odom=283 
+[cosim] t=8.0 HANDOFF: frame aligned (dpsi=180.2 deg), NMPC takes over
+
+******************************************************************************
+This program contains Ipopt, a library for large-scale nonlinear optimization.
+ Ipopt is released as open source code under the Eclipse Public License (EPL).
+         For more information visit https://github.com/coin-or/Ipopt
+******************************************************************************
+
+[cosim] t=8.0 [CLOSED] odom=483 track=0.57cm est=0.57cm
+[cosim] t=10.0 [CLOSED] odom=683 track=2.53cm est=2.86cm
+[cosim] t=12.0 [CLOSED] odom=883 track=6.72cm est=6.89cm
+[cosim] t=14.0 [CLOSED] odom=1083 track=6.64cm est=6.88cm
+[cosim] t=16.0 [CLOSED] odom=1283 track=5.24cm est=4.95cm
+[cosim] t=18.0 [CLOSED] odom=1483 track=4.05cm est=3.26cm
+[cosim] t=20.0 [CLOSED] odom=1683 track=5.23cm est=4.55cm
+[cosim] t=22.0 [CLOSED] odom=1883 track=7.60cm est=7.11cm
+[cosim] t=24.0 KICK-UP: payload vz += 2.5 m/s
+[cosim] t=24.0 [CLOSED] odom=2083 track=7.43cm est=7.76cm
+[cosim] t=24.00 MODE: taut->SLACK
+[cosim] t=24.52 MODE: slack->TAUT (impact reset)
+[cosim] t=26.0 [CLOSED] odom=2283 track=38.64cm est=30.57cm
+[cosim] t=28.0 [CLOSED] odom=2483 track=15.13cm est=16.13cm
+[cosim] t=30.0 [CLOSED] odom=2683 track=21.48cm est=21.27cm
+[cosim] DONE. odom=2882 | NMPC fails 0/480 | payload detected 678/686 frames
+[cosim] HYBRID plant: 2 mode switches | 0.51 s slack
+[cosim] KICK window (24-27s): detection misses=8, max track err=0.391 m  [cbf=True]
+[cosim] log -> /src/runs/hyb_kup_cbf_20260612_152449Z/log.csv
+[cosim] CLOSED LOOP (post-settle): payload tracking RMSE=0.151 m | quad est err RMSE=0.129 m
+[cosim] run dir -> /src/runs/hyb_kup_cbf_20260612_152449Z (meta.json, run.md)

@@ -1,0 +1,63 @@
+{
+  "run": {
+    "finished_utc": "2026-06-12T16:11:08+00:00",
+    "wall_duration_s": 49.5
+  },
+  "args": {
+    "seconds": 32.0,
+    "handoff": 8.0,
+    "xml": "/src/sim/quad_payload_room.xml",
+    "width": 640,
+    "height": 480,
+    "rate": 1.0,
+    "kick": 0.0,
+    "t_kick": 24.0,
+    "plant": "hybrid19",
+    "kw": 100.0,
+    "kick_up": 2.5,
+    "cbf": true,
+    "hard_cbf": true,
+    "log": "",
+    "hover": 2.5,
+    "flat": true,
+    "outdir": "/src/runs/hyb_kup_cbf_pdet_20260612_161011Z",
+    "preview": 10.0,
+    "solver": "acados",
+    "no_clf": false,
+    "swing_damp": 0.0,
+    "gamma": 0.8,
+    "rho": 2000.0,
+    "record": false,
+    "quad_filter": "ukf",
+    "payload_filter": "xi",
+    "detector": "paper"
+  },
+  "trajectory": {
+    "type": "hover + vertical pop + time-warped Lissajou (figure-8), smooth yaw",
+    "hover_s": 2.5,
+    "flat_altitude": true,
+    "Ax": 2.6,
+    "Ay": 1.9,
+    "Az": 0.0,
+    "x_period_s": 20.0
+  },
+  "estimator": "OpenVINS live (mono nadir cam 640x480@30Hz + ADIS16448 IMU @200Hz) + quad UKF (paper Sec. V.1) + cable-direction EKF (paper eq. 32-34), detector=paper",
+  "plant": "19-state hybrid taut/slack plant, torque attitude + body-rate inner loop Kw=100, mode-scheduled NMPC on detected mode",
+  "controller": "M14 NMPC (16-state taut, [f,omega], N=12@50ms, ES-CLF gamma=0.8 rho=2000) + elliptical FoV CBF tu=0.85 tv=0.65 (HARD) [solver=acados]",
+  "results": {
+    "odom_msgs": 2881,
+    "nmpc_fail": 0,
+    "nmpc_total": 480,
+    "payload_detected": 678,
+    "payload_missed": 8,
+    "handoff_t_s": 8.0,
+    "align_dpsi_deg": 180.51194516764357,
+    "rmse_payload_tracking_m": 0.1597129053691784,
+    "rmse_quad_estimation_m": 0.1431411839811545,
+    "kick_window_misses": 8,
+    "kick_window_max_err_m": 0.42669476321040833,
+    "mode_switches": 2,
+    "slack_time_s": 0.51,
+    "detected_mode_switches": 2
+  }
+}

@@ -1,0 +1,1334 @@
+[32moverriding node [1m[32mverbosity[0m[32m with value from ROS!
+[0mSetting printing level to: INFO
+[32moverriding node [1m[32mmax_cameras[0m[32m with value from ROS!
+[0m[32moverriding node [1m[32mmax_cameras[0m[32m with value from ROS!
+[0m[32moverriding node [1m[32muse_stereo[0m[32m with value from ROS!
+[0m[32moverriding node [1m[32muse_stereo[0m[32m with value from ROS!
+[0msubscribing to IMU: /imu0
+subscribing to cam (mono): /cam0/image_raw
+[34m[TIME]: 0.0185 seconds total (54.1 hz, 0.50 ms behind)
+[0m[34m[TIME]: 0.0124 seconds total (80.7 hz, 0.50 ms behind)
+[0m[34m[TIME]: 0.0025 seconds total (399.5 hz, 0.50 ms behind)
+[0m[34m[TIME]: 0.0032 seconds total (313.4 hz, 0.50 ms behind)
+[0m[34m[TIME]: 0.0015 seconds total (684.9 hz, 0.50 ms behind)
+[0m[34m[TIME]: 0.0025 seconds total (397.6 hz, 0.50 ms behind)
+[0m[34m[TIME]: 0.0010 seconds total (1018.3 hz, 0.50 ms behind)
+[0m[34m[TIME]: 0.0010 seconds total (965.3 hz, 0.50 ms behind)
+[0m[34m[TIME]: 0.0012 seconds total (847.5 hz, 0.50 ms behind)
+[0m[34m[TIME]: 0.0010 seconds total (999.0 hz, 0.50 ms behind)
+[0m[34m[TIME]: 0.0009 seconds total (1095.3 hz, 0.50 ms behind)
+[0m[34m[TIME]: 0.0010 seconds total (953.3 hz, 0.50 ms behind)
+[0m[34m[TIME]: 0.0013 seconds total (780.0 hz, 0.50 ms behind)
+[0m[34m[TIME]: 0.0010 seconds total (1002.0 hz, 0.50 ms behind)
+[0m[34m[TIME]: 0.0012 seconds total (813.0 hz, 0.50 ms behind)
+[0m[34m[TIME]: 0.0013 seconds total (751.3 hz, 0.50 ms behind)
+[0m[34m[TIME]: 0.0019 seconds total (525.2 hz, 0.50 ms behind)
+[0m[34m[TIME]: 0.0012 seconds total (809.7 hz, 0.50 ms behind)
+[0m[34m[TIME]: 0.0012 seconds total (861.3 hz, 0.50 ms behind)
+[0m[34m[TIME]: 0.0013 seconds total (758.2 hz, 0.50 ms behind)
+[0m[34m[TIME]: 0.0011 seconds total (899.3 hz, 0.50 ms behind)
+[0m[34m[TIME]: 0.0012 seconds total (814.3 hz, 0.50 ms behind)
+[0m[34m[TIME]: 0.0017 seconds total (598.8 hz, 0.50 ms behind)
+[0m[34m[TIME]: 0.0022 seconds total (451.5 hz, 0.50 ms behind)
+[0m[33m[init]: disparity is 0.000,0.000 (10.00 thresh)
+[0m[33m[init]: failed static init: no accel jerk detected
+[0m[34m[TIME]: 0.0011 seconds total (889.7 hz, 0.50 ms behind)
+[0m[33m[init]: disparity is 0.000,0.000 (10.00 thresh)
+[0m[33m[init]: failed static init: no accel jerk detected
+[0m[34m[TIME]: 0.0014 seconds total (735.3 hz, 0.50 ms behind)
+[0m[33m[init]: disparity is 0.000,0.000 (10.00 thresh)
+[0m[33m[init]: failed static init: no accel jerk detected
+[0m[34m[TIME]: 0.0014 seconds total (705.2 hz, 0.50 ms behind)
+[0m[33m[init]: disparity is 0.000,0.000 (10.00 thresh)
+[0m[33m[init]: failed static init: no accel jerk detected
+[0m[34m[TIME]: 0.0010 seconds total (985.2 hz, 0.50 ms behind)
+[0m[33m[init]: disparity is 0.000,0.000 (10.00 thresh)
+[0m[33m[init]: failed static init: no accel jerk detected
+[0m[34m[TIME]: 0.0013 seconds total (771.0 hz, 0.50 ms behind)
+[0m[33m[init]: disparity is 0.000,0.000 (10.00 thresh)
+[0m[33m[init]: failed static init: no accel jerk detected
+[0m[34m[TIME]: 0.0011 seconds total (912.4 hz, 0.50 ms behind)
+[0m[33m[init]: disparity is 0.000,0.000 (10.00 thresh)
+[0m[33m[init]: failed static init: no accel jerk detected
+[0m[34m[TIME]: 0.0011 seconds total (878.7 hz, 0.50 ms behind)
+[0m[33m[init]: disparity is 0.000,0.000 (10.00 thresh)
+[0m[33m[init]: failed static init: no accel jerk detected
+[0m[34m[TIME]: 0.0016 seconds total (633.3 hz, 0.50 ms behind)
+[0m[33m[init]: disparity is 0.000,0.000 (10.00 thresh)
+[0m[33m[init]: failed static init: no accel jerk detected
+[0m[34m[TIME]: 0.0015 seconds total (656.6 hz, 0.50 ms behind)
+[0m[33m[init]: disparity is 0.000,0.000 (10.00 thresh)
+[0m[33m[init]: failed static init: no accel jerk detected
+[0m[34m[TIME]: 0.0011 seconds total (885.0 hz, 0.50 ms behind)
+[0m[33m[init]: disparity is 0.000,0.000 (10.00 thresh)
+[0m[33m[init]: failed static init: no accel jerk detected
+[0m[34m[TIME]: 0.0012 seconds total (834.0 hz, 0.50 ms behind)
+[0m[33m[init]: disparity is 0.000,0.000 (10.00 thresh)
+[0m[33m[init]: failed static init: no accel jerk detected
+[0m[34m[TIME]: 0.0011 seconds total (892.9 hz, 0.50 ms behind)
+[0m[33m[init]: disparity is 0.000,0.000 (10.00 thresh)
+[0m[33m[init]: failed static init: no accel jerk detected
+[0m[34m[TIME]: 0.0022 seconds total (451.5 hz, 0.50 ms behind)
+[0m[33m[init]: disparity is 0.000,0.000 (10.00 thresh)
+[0m[33m[init]: failed static init: no accel jerk detected
+[0m[34m[TIME]: 0.0014 seconds total (728.9 hz, 0.50 ms behind)
+[0m[33m[init]: disparity is 0.000,0.153 (10.00 thresh)
+[0m[33m[init]: failed static init: no accel jerk detected
+[0m[34m[TIME]: 0.0011 seconds total (871.8 hz, 0.50 ms behind)
+[0m[33m[init]: disparity is 0.000,2.553 (10.00 thresh)
+[0m[33m[init]: failed static init: no accel jerk detected
+[0m[34m[TIME]: 0.0013 seconds total (765.7 hz, 0.50 ms behind)
+[0m[33m[init]: disparity is 0.000,6.863 (10.00 thresh)
+[0m[33m[init]: failed static init: no accel jerk detected
+[0m[34m[TIME]: 0.0012 seconds total (825.8 hz, 0.50 ms behind)
+[0m[33m[init]: disparity is 0.000,12.149 (10.00 thresh)
+[0m[32m[init]: successful initialization in 0.0010 seconds
+[0m[32m[init]: orientation = 0.0005, -0.0001, -0.7071, 0.7071
+[0m[32m[init]: bias gyro = -0.0002, -0.0002, 0.0002
+[0m[32m[init]: velocity = 0.0000, 0.0000, 0.0000
+[0m[32m[init]: bias accel = -0.0000, 0.0000, 0.0058
+[0m[32m[init]: position = 0.0000, 0.0000, 0.0000
+[0m[34m[TIME]: 0.0107 seconds total (93.2 hz, 0.50 ms behind)
+[0m[34m[TIME]: 0.0022 seconds total (458.5 hz, 0.50 ms behind)
+[0m[34m[TIME]: 0.0020 seconds total (502.8 hz, 0.50 ms behind)
+[0m[34m[TIME]: 0.0020 seconds total (501.5 hz, 0.50 ms behind)
+[0mq_GtoI = -0.001,0.001,-0.736,0.677 | p_IinG = -0.136,-0.202,0.002 | dist = 0.00 (meters)
+bg = 0.0029,0.0002,0.0025 | ba = 0.0001,-0.0000,0.0057
+[34m[TIME]: 0.0108 seconds total (93.0 hz, 0.50 ms behind)
+[0mq_GtoI = 0.000,0.000,-0.736,0.677 | p_IinG = -0.168,-0.245,-0.000 | dist = 0.05 (meters)
+bg = 0.0003,0.0002,0.0005 | ba = -0.0000,-0.0000,0.0067
+[34m[TIME]: 0.0130 seconds total (77.0 hz, 0.50 ms behind)
+[0mq_GtoI = 0.000,-0.000,-0.739,0.673 | p_IinG = -0.199,-0.289,-0.000 | dist = 0.10 (meters)
+bg = -0.0005,-0.0002,-0.0000 | ba = -0.0001,-0.0001,0.0062
+[34m[TIME]: 0.0074 seconds total (134.5 hz, 0.50 ms behind)
+[0mq_GtoI = 0.001,-0.000,-0.746,0.666 | p_IinG = -0.231,-0.336,-0.001 | dist = 0.16 (meters)
+bg = -0.0007,-0.0003,-0.0000 | ba = -0.0001,-0.0002,0.0069
+[34m[TIME]: 0.0092 seconds total (109.0 hz, 0.50 ms behind)
+[0mq_GtoI = 0.001,0.000,-0.755,0.656 | p_IinG = -0.265,-0.385,-0.001 | dist = 0.22 (meters)
+bg = -0.0006,-0.0005,0.0000 | ba = -0.0001,-0.0002,0.0074
+[34m[TIME]: 0.0050 seconds total (198.3 hz, 0.50 ms behind)
+[0mq_GtoI = 0.001,0.000,-0.767,0.642 | p_IinG = -0.300,-0.435,-0.001 | dist = 0.28 (meters)
+bg = -0.0005,-0.0004,0.0000 | ba = -0.0002,-0.0002,0.0076
+[34m[TIME]: 0.0070 seconds total (142.5 hz, 0.50 ms behind)
+[0mq_GtoI = 0.001,0.000,-0.780,0.625 | p_IinG = -0.337,-0.488,-0.001 | dist = 0.34 (meters)
+bg = -0.0004,-0.0004,0.0000 | ba = -0.0002,-0.0002,0.0079
+[34m[TIME]: 0.0044 seconds total (227.5 hz, 0.50 ms behind)
+[0mq_GtoI = 0.001,0.000,-0.797,0.605 | p_IinG = -0.375,-0.541,-0.001 | dist = 0.41 (meters)
+bg = -0.0003,-0.0002,-0.0000 | ba = -0.0004,-0.0000,0.0078
+[34m[TIME]: 0.0049 seconds total (204.3 hz, 0.50 ms behind)
+[0mq_GtoI = 0.000,-0.000,-0.814,0.580 | p_IinG = -0.413,-0.596,-0.001 | dist = 0.48 (meters)
+bg = -0.0002,0.0000,-0.0001 | ba = -0.0007,0.0006,0.0076
+[34m[TIME]: 0.0056 seconds total (179.4 hz, 0.50 ms behind)
+[0mq_GtoI = 0.000,-0.000,-0.833,0.553 | p_IinG = -0.453,-0.652,-0.001 | dist = 0.55 (meters)
+bg = -0.0002,0.0001,-0.0000 | ba = -0.0011,0.0008,0.0078
+[34m[TIME]: 0.0064 seconds total (155.9 hz, 0.50 ms behind)
+[0mq_GtoI = 0.000,-0.000,-0.853,0.522 | p_IinG = -0.494,-0.709,-0.001 | dist = 0.62 (meters)
+bg = -0.0002,0.0002,-0.0001 | ba = -0.0023,0.0015,0.0082
+[34m[TIME]: 0.0102 seconds total (98.0 hz, 0.50 ms behind)
+[0mq_GtoI = 0.000,-0.000,-0.872,0.489 | p_IinG = -0.536,-0.767,-0.000 | dist = 0.69 (meters)
+bg = -0.0001,0.0002,-0.0001 | ba = -0.0032,0.0021,0.0087
+[34m[TIME]: 0.0062 seconds total (160.5 hz, 0.50 ms behind)
+[0mq_GtoI = 0.000,-0.000,-0.891,0.455 | p_IinG = -0.579,-0.825,-0.000 | dist = 0.76 (meters)
+bg = 0.0001,0.0002,-0.0001 | ba = -0.0019,0.0023,0.0093
+[34m[TIME]: 0.0082 seconds total (121.3 hz, 0.50 ms behind)
+[0mq_GtoI = -0.000,-0.000,-0.908,0.419 | p_IinG = -0.621,-0.881,0.001 | dist = 0.83 (meters)
+bg = 0.0002,0.0004,0.0003 | ba = -0.0017,0.0045,0.0098
+[34m[TIME]: 0.0233 seconds total (43.0 hz, 0.50 ms behind)
+[0mq_GtoI = 0.000,0.000,-0.924,0.383 | p_IinG = -0.666,-0.941,0.000 | dist = 0.91 (meters)
+bg = 0.0002,0.0002,0.0003 | ba = 0.0017,0.0007,0.0093
+[34m[TIME]: 0.0080 seconds total (124.7 hz, 0.50 ms behind)
+[0mq_GtoI = 0.000,0.000,-0.938,0.347 | p_IinG = -0.710,-0.999,-0.000 | dist = 0.98 (meters)
+bg = 0.0003,0.0002,0.0003 | ba = 0.0064,-0.0006,0.0093
+[34m[TIME]: 0.0089 seconds total (112.2 hz, 0.50 ms behind)
+[0mq_GtoI = 0.000,0.000,-0.950,0.312 | p_IinG = -0.754,-1.058,-0.001 | dist = 1.06 (meters)
+bg = 0.0006,0.0002,0.0002 | ba = 0.0071,-0.0012,0.0092
+[34m[TIME]: 0.0112 seconds total (89.0 hz, 0.50 ms behind)
+[0mq_GtoI = 0.000,0.001,-0.960,0.280 | p_IinG = -0.799,-1.116,-0.000 | dist = 1.13 (meters)
+bg = 0.0007,0.0001,0.0002 | ba = 0.0067,0.0001,0.0094
+[34m[TIME]: 0.0047 seconds total (213.3 hz, 0.50 ms behind)
+[0mq_GtoI = 0.000,0.001,-0.968,0.249 | p_IinG = -0.844,-1.172,0.000 | dist = 1.20 (meters)
+bg = 0.0007,0.0001,0.0002 | ba = 0.0061,0.0011,0.0099
+[34m[TIME]: 0.0072 seconds total (139.4 hz, 0.50 ms behind)
+[0mq_GtoI = -0.000,0.000,-0.975,0.222 | p_IinG = -0.890,-1.225,0.002 | dist = 1.27 (meters)
+bg = 0.0007,-0.0001,0.0006 | ba = -0.0000,0.0063,0.0123
+[34m[TIME]: 0.0161 seconds total (62.1 hz, 0.50 ms behind)
+[0mq_GtoI = -0.000,0.001,-0.980,0.199 | p_IinG = -0.936,-1.278,0.002 | dist = 1.34 (meters)
+bg = 0.0007,-0.0001,0.0007 | ba = 0.0008,0.0072,0.0129
+[34m[TIME]: 0.0081 seconds total (124.1 hz, 0.50 ms behind)
+[0mq_GtoI = -0.000,0.001,-0.984,0.179 | p_IinG = -0.982,-1.332,0.002 | dist = 1.42 (meters)
+bg = 0.0008,-0.0000,0.0007 | ba = -0.0003,0.0075,0.0121
+[34m[TIME]: 0.0101 seconds total (99.0 hz, 0.50 ms behind)
+[0mq_GtoI = -0.000,0.001,-0.986,0.164 | p_IinG = -1.029,-1.383,0.002 | dist = 1.48 (meters)
+bg = 0.0008,-0.0001,0.0008 | ba = -0.0017,0.0089,0.0121
+[34m[TIME]: 0.0082 seconds total (121.6 hz, 0.50 ms behind)
+[0mq_GtoI = -0.000,0.001,-0.988,0.154 | p_IinG = -1.076,-1.433,0.002 | dist = 1.55 (meters)
+bg = 0.0007,-0.0002,0.0007 | ba = -0.0001,0.0114,0.0121
+[34m[TIME]: 0.0148 seconds total (67.5 hz, 0.50 ms behind)
+[0mq_GtoI = -0.000,0.001,-0.989,0.148 | p_IinG = -1.123,-1.482,0.001 | dist = 1.62 (meters)
+bg = 0.0006,-0.0002,0.0007 | ba = 0.0003,0.0126,0.0117
+[34m[TIME]: 0.0075 seconds total (133.2 hz, 0.50 ms behind)
+[0mq_GtoI = -0.000,0.001,-0.989,0.146 | p_IinG = -1.170,-1.528,0.001 | dist = 1.68 (meters)
+bg = 0.0006,-0.0002,0.0007 | ba = -0.0005,0.0118,0.0114
+[34m[TIME]: 0.0105 seconds total (95.1 hz, 0.50 ms behind)
+[0mq_GtoI = -0.000,0.001,-0.989,0.148 | p_IinG = -1.216,-1.572,0.001 | dist = 1.75 (meters)
+bg = 0.0007,-0.0002,0.0007 | ba = -0.0021,0.0105,0.0110
+[34m[TIME]: 0.0131 seconds total (76.5 hz, 0.50 ms behind)
+[0mq_GtoI = -0.000,0.001,-0.988,0.154 | p_IinG = -1.262,-1.615,0.000 | dist = 1.81 (meters)
+bg = 0.0008,-0.0001,0.0006 | ba = -0.0039,0.0095,0.0095
+[34m[TIME]: 0.0090 seconds total (110.8 hz, 0.50 ms behind)
+[0mq_GtoI = -0.001,0.001,-0.987,0.163 | p_IinG = -1.308,-1.655,-0.000 | dist = 1.87 (meters)
+bg = 0.0008,-0.0001,0.0006 | ba = -0.0042,0.0110,0.0088
+[34m[TIME]: 0.0102 seconds total (97.6 hz, 0.50 ms behind)
+[0mq_GtoI = -0.001,0.001,-0.985,0.174 | p_IinG = -1.355,-1.692,-0.000 | dist = 1.93 (meters)
+bg = 0.0008,-0.0002,0.0006 | ba = -0.0044,0.0122,0.0082
+[34m[TIME]: 0.0097 seconds total (102.8 hz, 0.50 ms behind)
+[0mq_GtoI = -0.000,0.001,-0.982,0.187 | p_IinG = -1.400,-1.726,-0.001 | dist = 1.99 (meters)
+bg = 0.0007,-0.0002,0.0006 | ba = -0.0049,0.0123,0.0075
+[34m[TIME]: 0.0073 seconds total (137.7 hz, 0.50 ms behind)
+[0mq_GtoI = -0.000,0.001,-0.980,0.200 | p_IinG = -1.445,-1.757,-0.001 | dist = 2.04 (meters)
+bg = 0.0007,-0.0002,0.0006 | ba = -0.0063,0.0125,0.0066
+[34m[TIME]: 0.0131 seconds total (76.6 hz, 0.50 ms behind)
+[0mq_GtoI = -0.000,0.001,-0.977,0.214 | p_IinG = -1.490,-1.786,-0.001 | dist = 2.09 (meters)
+bg = 0.0007,-0.0002,0.0006 | ba = -0.0063,0.0125,0.0057
+[34m[TIME]: 0.0048 seconds total (206.5 hz, 0.50 ms behind)
+[0mq_GtoI = -0.000,0.001,-0.974,0.227 | p_IinG = -1.533,-1.810,-0.001 | dist = 2.14 (meters)
+bg = 0.0006,-0.0000,0.0005 | ba = -0.0057,0.0111,0.0045
+[34m[TIME]: 0.0135 seconds total (74.1 hz, 0.50 ms behind)
+[0mq_GtoI = -0.000,0.001,-0.971,0.237 | p_IinG = -1.577,-1.832,-0.001 | dist = 2.19 (meters)
+bg = 0.0005,-0.0000,0.0005 | ba = -0.0047,0.0110,0.0039
+[34m[TIME]: 0.0059 seconds total (169.3 hz, 0.50 ms behind)
+[0mq_GtoI = -0.000,0.001,-0.970,0.245 | p_IinG = -1.619,-1.850,-0.001 | dist = 2.24 (meters)
+bg = 0.0004,0.0000,0.0004 | ba = -0.0033,0.0104,0.0033
+[34m[TIME]: 0.0160 seconds total (62.5 hz, 0.50 ms behind)
+[0mq_GtoI = -0.000,0.001,-0.969,0.249 | p_IinG = -1.662,-1.865,-0.001 | dist = 2.29 (meters)
+bg = 0.0003,0.0001,0.0004 | ba = -0.0023,0.0095,0.0018
+[34m[TIME]: 0.0079 seconds total (126.1 hz, 0.50 ms behind)
+[0mq_GtoI = -0.000,0.000,-0.969,0.248 | p_IinG = -1.704,-1.878,-0.001 | dist = 2.33 (meters)
+bg = 0.0002,0.0001,0.0004 | ba = -0.0015,0.0096,0.0011
+[34m[TIME]: 0.0135 seconds total (74.0 hz, 0.50 ms behind)
+[0mq_GtoI = -0.000,0.000,-0.970,0.242 | p_IinG = -1.746,-1.888,-0.001 | dist = 2.37 (meters)
+bg = 0.0001,0.0000,0.0003 | ba = -0.0004,0.0096,0.0004
+[34m[TIME]: 0.0078 seconds total (128.3 hz, 0.50 ms behind)
+[0mq_GtoI = -0.000,0.000,-0.973,0.230 | p_IinG = -1.787,-1.894,-0.001 | dist = 2.41 (meters)
+bg = 0.0001,0.0000,0.0003 | ba = 0.0003,0.0101,0.0002
+[34m[TIME]: 0.0090 seconds total (111.0 hz, 0.50 ms behind)
+[0mq_GtoI = -0.000,0.000,-0.977,0.212 | p_IinG = -1.828,-1.897,-0.001 | dist = 2.45 (meters)
+bg = -0.0000,-0.0000,0.0003 | ba = 0.0014,0.0106,0.0000
+[34m[TIME]: 0.0115 seconds total (86.8 hz, 0.50 ms behind)
+[0mq_GtoI = 0.000,0.000,-0.982,0.187 | p_IinG = -1.867,-1.896,-0.001 | dist = 2.49 (meters)
+bg = -0.0001,-0.0001,0.0003 | ba = 0.0023,0.0111,-0.0000
+[34m[TIME]: 0.0094 seconds total (106.8 hz, 0.50 ms behind)
+[0mq_GtoI = 0.000,0.000,-0.988,0.157 | p_IinG = -1.905,-1.891,-0.001 | dist = 2.53 (meters)
+bg = -0.0002,-0.0001,0.0002 | ba = 0.0035,0.0111,0.0001
+[34m[TIME]: 0.0124 seconds total (80.4 hz, 0.50 ms behind)
+[0mq_GtoI = 0.000,0.000,-0.993,0.120 | p_IinG = -1.943,-1.883,-0.001 | dist = 2.57 (meters)
+bg = -0.0003,-0.0000,0.0002 | ba = 0.0045,0.0109,0.0003
+[34m[TIME]: 0.0108 seconds total (92.3 hz, 0.50 ms behind)
+[0mq_GtoI = 0.000,0.000,-0.997,0.078 | p_IinG = -1.979,-1.871,-0.001 | dist = 2.61 (meters)
+bg = -0.0002,-0.0000,0.0001 | ba = 0.0041,0.0106,0.0012
+[34m[TIME]: 0.0097 seconds total (103.5 hz, 0.50 ms behind)
+[0mq_GtoI = 0.000,0.000,-1.000,0.031 | p_IinG = -2.015,-1.855,-0.001 | dist = 2.64 (meters)
+bg = -0.0003,0.0001,0.0001 | ba = 0.0049,0.0098,0.0016
+[34m[TIME]: 0.0088 seconds total (113.7 hz, 0.50 ms behind)
+[0mq_GtoI = -0.000,0.000,1.000,0.020 | p_IinG = -2.049,-1.836,-0.001 | dist = 2.68 (meters)
+bg = -0.0003,0.0001,0.0000 | ba = 0.0052,0.0092,0.0021
+[34m[TIME]: 0.0142 seconds total (70.6 hz, 0.50 ms behind)
+[0mq_GtoI = 0.000,0.000,0.997,0.073 | p_IinG = -2.083,-1.814,-0.001 | dist = 2.72 (meters)
+bg = -0.0003,0.0001,0.0000 | ba = 0.0052,0.0092,0.0023
+[34m[TIME]: 0.0059 seconds total (168.2 hz, 0.50 ms behind)
+[0mq_GtoI = 0.000,0.000,0.992,0.129 | p_IinG = -2.115,-1.789,-0.001 | dist = 2.77 (meters)
+bg = -0.0003,0.0001,0.0001 | ba = 0.0054,0.0097,0.0022
+[34m[TIME]: 0.0093 seconds total (107.6 hz, 0.50 ms behind)
+[0mq_GtoI = 0.000,-0.000,0.982,0.186 | p_IinG = -2.147,-1.761,-0.000 | dist = 2.81 (meters)
+bg = -0.0002,0.0001,0.0001 | ba = 0.0055,0.0101,0.0015
+[34m[TIME]: 0.0084 seconds total (119.6 hz, 0.50 ms behind)
+[0mq_GtoI = 0.000,-0.000,0.970,0.244 | p_IinG = -2.178,-1.728,-0.001 | dist = 2.85 (meters)
+bg = -0.0002,0.0001,0.0001 | ba = 0.0065,0.0100,0.0033
+[34m[TIME]: 0.0097 seconds total (103.5 hz, 0.50 ms behind)
+[0mq_GtoI = 0.000,-0.000,0.953,0.302 | p_IinG = -2.207,-1.693,-0.001 | dist = 2.90 (meters)
+bg = -0.0002,0.0001,0.0001 | ba = 0.0070,0.0103,0.0031
+[34m[TIME]: 0.0059 seconds total (168.1 hz, 0.50 ms behind)
+[0mq_GtoI = 0.000,-0.000,0.933,0.359 | p_IinG = -2.236,-1.655,-0.001 | dist = 2.95 (meters)
+bg = -0.0002,0.0000,0.0001 | ba = 0.0074,0.0098,0.0029
+[34m[TIME]: 0.0136 seconds total (73.6 hz, 0.50 ms behind)
+[0mq_GtoI = -0.000,-0.000,0.910,0.415 | p_IinG = -2.263,-1.614,-0.001 | dist = 3.00 (meters)
+bg = -0.0002,-0.0000,0.0001 | ba = 0.0093,0.0093,0.0029
+[34m[TIME]: 0.0068 seconds total (148.0 hz, 0.50 ms behind)
+[0mq_GtoI = -0.000,-0.000,0.884,0.468 | p_IinG = -2.289,-1.569,-0.001 | dist = 3.05 (meters)
+bg = -0.0002,-0.0000,0.0001 | ba = 0.0108,0.0072,0.0026
+[34m[TIME]: 0.0079 seconds total (126.8 hz, 0.50 ms behind)
+[0mq_GtoI = -0.000,-0.000,0.855,0.519 | p_IinG = -2.315,-1.521,-0.000 | dist = 3.10 (meters)
+bg = -0.0002,-0.0000,0.0002 | ba = 0.0099,0.0076,0.0028
+[34m[TIME]: 0.0079 seconds total (126.7 hz, 0.50 ms behind)
+[0mq_GtoI = -0.000,-0.000,0.824,0.567 | p_IinG = -2.339,-1.470,0.000 | dist = 3.16 (meters)
+bg = -0.0002,-0.0000,0.0002 | ba = 0.0101,0.0055,0.0026
+[34m[TIME]: 0.0082 seconds total (122.4 hz, 0.50 ms behind)
+[0mq_GtoI = -0.000,-0.000,0.792,0.611 | p_IinG = -2.364,-1.417,0.000 | dist = 3.22 (meters)
+bg = -0.0002,0.0000,0.0002 | ba = 0.0086,0.0065,0.0033
+[34m[TIME]: 0.0103 seconds total (96.7 hz, 0.50 ms behind)
+[0mq_GtoI = 0.000,-0.000,0.760,0.650 | p_IinG = -2.387,-1.361,0.000 | dist = 3.28 (meters)
+bg = -0.0002,0.0001,0.0002 | ba = 0.0073,0.0065,0.0037
+[34m[TIME]: 0.0056 seconds total (179.7 hz, 0.50 ms behind)
+[0mq_GtoI = 0.000,-0.000,0.728,0.686 | p_IinG = -2.408,-1.302,0.000 | dist = 3.34 (meters)
+bg = -0.0002,0.0001,0.0002 | ba = 0.0060,0.0053,0.0040
+[34m[TIME]: 0.0098 seconds total (102.2 hz, 0.50 ms behind)
+[0mq_GtoI = 0.000,-0.000,0.698,0.717 | p_IinG = -2.428,-1.241,0.000 | dist = 3.40 (meters)
+bg = -0.0001,0.0001,0.0002 | ba = 0.0052,0.0049,0.0040
+[34m[TIME]: 0.0085 seconds total (118.1 hz, 0.50 ms behind)
+[0mq_GtoI = 0.000,-0.000,0.669,0.743 | p_IinG = -2.447,-1.177,0.000 | dist = 3.47 (meters)
+bg = -0.0001,0.0001,0.0003 | ba = 0.0047,0.0066,0.0043
+[34m[TIME]: 0.0090 seconds total (110.9 hz, 0.50 ms behind)
+[0mq_GtoI = 0.000,-0.000,0.644,0.765 | p_IinG = -2.465,-1.110,0.000 | dist = 3.54 (meters)
+bg = -0.0001,0.0001,0.0003 | ba = 0.0050,0.0043,0.0036
+[34m[TIME]: 0.0089 seconds total (111.8 hz, 0.50 ms behind)
+[0mq_GtoI = 0.000,0.000,0.622,0.783 | p_IinG = -2.482,-1.042,0.001 | dist = 3.61 (meters)
+bg = -0.0002,0.0001,0.0003 | ba = 0.0044,0.0038,0.0029
+[34m[TIME]: 0.0081 seconds total (123.5 hz, 0.50 ms behind)
+[0mq_GtoI = -0.000,-0.000,0.604,0.797 | p_IinG = -2.496,-0.971,0.000 | dist = 3.68 (meters)
+bg = -0.0002,0.0001,0.0003 | ba = 0.0050,0.0021,0.0029
+[34m[TIME]: 0.0149 seconds total (67.0 hz, 0.50 ms behind)
+[0mq_GtoI = -0.000,-0.000,0.590,0.807 | p_IinG = -2.510,-0.899,0.000 | dist = 3.75 (meters)
+bg = -0.0002,0.0001,0.0003 | ba = 0.0052,0.0013,0.0027
+[34m[TIME]: 0.0069 seconds total (145.8 hz, 0.50 ms behind)
+[0mq_GtoI = -0.000,0.000,0.581,0.814 | p_IinG = -2.523,-0.825,0.000 | dist = 3.83 (meters)
+bg = -0.0002,0.0002,0.0003 | ba = 0.0050,0.0004,0.0026
+[34m[TIME]: 0.0073 seconds total (137.8 hz, 0.50 ms behind)
+[0mq_GtoI = -0.000,0.000,0.577,0.817 | p_IinG = -2.535,-0.749,0.000 | dist = 3.90 (meters)
+bg = -0.0001,0.0002,0.0003 | ba = 0.0043,-0.0010,0.0021
+[34m[TIME]: 0.0159 seconds total (62.8 hz, 0.50 ms behind)
+[0mq_GtoI = -0.000,0.000,0.577,0.817 | p_IinG = -2.546,-0.672,0.001 | dist = 3.98 (meters)
+bg = -0.0001,0.0002,0.0003 | ba = 0.0041,-0.0015,0.0018
+[34m[TIME]: 0.0065 seconds total (153.0 hz, 0.50 ms behind)
+[0mq_GtoI = -0.000,0.000,0.582,0.813 | p_IinG = -2.555,-0.593,0.001 | dist = 4.06 (meters)
+bg = -0.0001,0.0002,0.0004 | ba = 0.0039,-0.0015,0.0016
+[34m[TIME]: 0.0102 seconds total (98.2 hz, 0.50 ms behind)
+[0mq_GtoI = 0.002,0.017,0.584,0.812 | p_IinG = -2.563,-0.513,0.001 | dist = 4.14 (meters)
+bg = -0.0002,0.0002,0.0004 | ba = 0.0068,-0.0031,0.0007
+[34m[TIME]: 0.0100 seconds total (99.7 hz, 0.50 ms behind)
+[0mq_GtoI = 0.007,0.036,0.584,0.811 | p_IinG = -2.571,-0.433,0.001 | dist = 4.22 (meters)
+bg = -0.0001,0.0002,0.0004 | ba = 0.0058,-0.0030,0.0011
+[34m[TIME]: 0.0066 seconds total (152.6 hz, 0.50 ms behind)
+[0mq_GtoI = 0.008,0.030,0.584,0.811 | p_IinG = -2.575,-0.351,0.002 | dist = 4.30 (meters)
+bg = -0.0001,0.0001,0.0004 | ba = 0.0018,-0.0003,0.0019
+[34m[TIME]: 0.0121 seconds total (82.8 hz, 0.50 ms behind)
+[0mq_GtoI = 0.004,0.002,0.584,0.812 | p_IinG = -2.574,-0.268,-0.000 | dist = 4.39 (meters)
+bg = -0.0001,0.0000,0.0004 | ba = -0.0019,0.0029,0.0031
+[34m[TIME]: 0.0107 seconds total (93.5 hz, 0.50 ms behind)
+[0mq_GtoI = 0.000,-0.020,0.584,0.812 | p_IinG = -2.574,-0.185,-0.004 | dist = 4.47 (meters)
+bg = -0.0001,0.0000,0.0004 | ba = -0.0014,0.0043,0.0019
+[34m[TIME]: 0.0094 seconds total (106.6 hz, 0.50 ms behind)
+[0mq_GtoI = 0.002,-0.005,0.584,0.812 | p_IinG = -2.576,-0.105,-0.004 | dist = 4.55 (meters)
+bg = -0.0001,0.0001,0.0004 | ba = 0.0019,0.0015,0.0001
+[34m[TIME]: 0.0083 seconds total (120.1 hz, 0.50 ms behind)
+[0mq_GtoI = 0.009,0.022,0.584,0.812 | p_IinG = -2.576,-0.025,-0.003 | dist = 4.63 (meters)
+bg = -0.0001,0.0002,0.0004 | ba = 0.0036,-0.0008,-0.0009
+[34m[TIME]: 0.0061 seconds total (164.1 hz, 0.50 ms behind)
+[0mq_GtoI = 0.012,0.032,0.583,0.811 | p_IinG = -2.577,0.056,-0.003 | dist = 4.71 (meters)
+bg = -0.0001,0.0002,0.0005 | ba = 0.0039,-0.0008,-0.0008
+[34m[TIME]: 0.0147 seconds total (68.3 hz, 0.50 ms behind)
+[0mq_GtoI = 0.009,0.013,0.584,0.812 | p_IinG = -2.578,0.139,-0.004 | dist = 4.79 (meters)
+bg = -0.0002,0.0001,0.0005 | ba = 0.0021,0.0020,-0.0001
+[34m[TIME]: 0.0079 seconds total (126.0 hz, 0.50 ms behind)
+[0mq_GtoI = 0.006,-0.007,0.583,0.812 | p_IinG = -2.575,0.221,-0.005 | dist = 4.87 (meters)
+bg = -0.0002,0.0001,0.0005 | ba = 0.0016,0.0028,-0.0001
+[34m[TIME]: 0.0169 seconds total (59.3 hz, 0.50 ms behind)
+[0mq_GtoI = 0.011,0.002,0.584,0.812 | p_IinG = -2.570,0.301,-0.005 | dist = 4.96 (meters)
+bg = -0.0002,0.0001,0.0005 | ba = 0.0026,0.0009,-0.0005
+[34m[TIME]: 0.0050 seconds total (199.1 hz, 0.50 ms behind)
+[0mq_GtoI = 0.020,0.022,0.583,0.812 | p_IinG = -2.563,0.380,-0.004 | dist = 5.03 (meters)
+bg = -0.0001,0.0001,0.0005 | ba = 0.0029,-0.0009,-0.0011
+[34m[TIME]: 0.0113 seconds total (88.3 hz, 0.50 ms behind)
+[0mq_GtoI = 0.022,0.026,0.583,0.811 | p_IinG = -2.557,0.460,-0.005 | dist = 5.11 (meters)
+bg = -0.0002,0.0001,0.0005 | ba = 0.0028,0.0008,-0.0013
+[34m[TIME]: 0.0062 seconds total (161.2 hz, 0.50 ms behind)
+[0mq_GtoI = 0.013,0.007,0.584,0.812 | p_IinG = -2.547,0.539,-0.006 | dist = 5.19 (meters)
+bg = -0.0002,0.0001,0.0005 | ba = 0.0024,0.0035,-0.0005
+[34m[TIME]: 0.0056 seconds total (177.8 hz, 0.50 ms behind)
+[0mq_GtoI = 0.008,-0.012,0.583,0.812 | p_IinG = -2.536,0.618,-0.006 | dist = 5.27 (meters)
+bg = -0.0003,0.0000,0.0005 | ba = 0.0018,0.0041,-0.0006
+[34m[TIME]: 0.0147 seconds total (68.3 hz, 0.50 ms behind)
+[0mq_GtoI = 0.016,-0.007,0.584,0.812 | p_IinG = -2.525,0.696,-0.004 | dist = 5.35 (meters)
+bg = -0.0002,0.0001,0.0005 | ba = 0.0019,0.0014,-0.0021
+[34m[TIME]: 0.0059 seconds total (170.8 hz, 0.50 ms behind)
+[0mq_GtoI = 0.027,0.011,0.584,0.812 | p_IinG = -2.511,0.771,-0.004 | dist = 5.43 (meters)
+bg = -0.0001,0.0002,0.0005 | ba = 0.0023,-0.0010,-0.0032
+[34m[TIME]: 0.0090 seconds total (111.7 hz, 0.50 ms behind)
+[0mq_GtoI = 0.028,0.016,0.584,0.811 | p_IinG = -2.497,0.845,-0.004 | dist = 5.50 (meters)
+bg = -0.0001,0.0001,0.0005 | ba = 0.0023,-0.0002,-0.0030
+[34m[TIME]: 0.0062 seconds total (162.1 hz, 0.50 ms behind)
+[0mq_GtoI = 0.020,-0.000,0.584,0.812 | p_IinG = -2.481,0.918,-0.004 | dist = 5.58 (meters)
+bg = -0.0002,0.0001,0.0005 | ba = 0.0016,0.0026,-0.0020
+[34m[TIME]: 0.0084 seconds total (118.9 hz, 0.50 ms behind)
+[0mq_GtoI = 0.014,-0.019,0.583,0.812 | p_IinG = -2.463,0.990,-0.005 | dist = 5.65 (meters)
+bg = -0.0002,0.0000,0.0005 | ba = 0.0010,0.0028,-0.0025
+[34m[TIME]: 0.0059 seconds total (168.7 hz, 0.50 ms behind)
+[0mq_GtoI = 0.022,-0.015,0.583,0.812 | p_IinG = -2.445,1.059,-0.004 | dist = 5.72 (meters)
+bg = -0.0001,0.0001,0.0005 | ba = 0.0005,0.0006,-0.0041
+[34m[TIME]: 0.0090 seconds total (110.7 hz, 0.50 ms behind)
+[0mq_GtoI = 0.033,-0.000,0.584,0.811 | p_IinG = -2.425,1.124,-0.002 | dist = 5.79 (meters)
+bg = -0.0000,0.0001,0.0005 | ba = 0.0002,-0.0013,-0.0052
+[34m[TIME]: 0.0135 seconds total (74.1 hz, 0.50 ms behind)
+[0mq_GtoI = 0.035,0.006,0.584,0.811 | p_IinG = -2.406,1.188,-0.002 | dist = 5.86 (meters)
+bg = -0.0001,0.0001,0.0005 | ba = 0.0004,-0.0006,-0.0055
+[34m[TIME]: 0.0061 seconds total (163.2 hz, 0.50 ms behind)
+[0mq_GtoI = 0.026,-0.003,0.584,0.812 | p_IinG = -2.386,1.251,-0.002 | dist = 5.92 (meters)
+bg = -0.0002,0.0001,0.0005 | ba = 0.0004,0.0017,-0.0050
+[34m[TIME]: 0.0096 seconds total (104.2 hz, 0.50 ms behind)
+[0mq_GtoI = 0.018,-0.016,0.584,0.812 | p_IinG = -2.364,1.311,-0.003 | dist = 5.99 (meters)
+bg = -0.0002,0.0000,0.0005 | ba = -0.0002,0.0021,-0.0047
+[34m[TIME]: 0.0056 seconds total (177.1 hz, 0.50 ms behind)
+[0mq_GtoI = 0.026,-0.016,0.584,0.812 | p_IinG = -2.341,1.368,-0.003 | dist = 6.05 (meters)
+bg = -0.0001,0.0000,0.0005 | ba = -0.0016,0.0008,-0.0052
+[34m[TIME]: 0.0086 seconds total (115.8 hz, 0.50 ms behind)
+[0mq_GtoI = 0.038,-0.007,0.584,0.811 | p_IinG = -2.317,1.420,-0.002 | dist = 6.11 (meters)
+bg = -0.0000,0.0000,0.0005 | ba = -0.0021,-0.0007,-0.0056
+[34m[TIME]: 0.0088 seconds total (113.5 hz, 0.50 ms behind)
+[0mq_GtoI = 0.040,-0.001,0.584,0.811 | p_IinG = -2.293,1.471,-0.002 | dist = 6.16 (meters)
+bg = -0.0001,0.0000,0.0005 | ba = -0.0015,-0.0000,-0.0057
+[34m[TIME]: 0.0057 seconds total (175.7 hz, 0.50 ms behind)
+[0mq_GtoI = 0.031,-0.005,0.584,0.811 | p_IinG = -2.268,1.520,-0.003 | dist = 6.22 (meters)
+bg = -0.0002,0.0000,0.0004 | ba = -0.0010,0.0019,-0.0049
+[34m[TIME]: 0.0156 seconds total (64.1 hz, 0.50 ms behind)
+[0mq_GtoI = 0.023,-0.012,0.584,0.811 | p_IinG = -2.241,1.565,-0.004 | dist = 6.27 (meters)
+bg = -0.0002,-0.0000,0.0004 | ba = -0.0011,0.0024,-0.0042
+[34m[TIME]: 0.0057 seconds total (174.9 hz, 0.50 ms behind)
+[0mq_GtoI = 0.029,-0.014,0.584,0.811 | p_IinG = -2.213,1.608,-0.004 | dist = 6.32 (meters)
+bg = -0.0002,-0.0000,0.0005 | ba = -0.0017,0.0021,-0.0038
+[34m[TIME]: 0.0083 seconds total (120.2 hz, 0.50 ms behind)
+[0mq_GtoI = 0.039,-0.010,0.584,0.811 | p_IinG = -2.184,1.648,-0.003 | dist = 6.37 (meters)
+bg = -0.0001,-0.0000,0.0005 | ba = -0.0022,0.0016,-0.0036
+[34m[TIME]: 0.0077 seconds total (130.6 hz, 0.50 ms behind)
+[0mq_GtoI = 0.042,-0.008,0.584,0.811 | p_IinG = -2.154,1.683,-0.003 | dist = 6.42 (meters)
+bg = -0.0001,-0.0000,0.0005 | ba = -0.0021,0.0017,-0.0032
+[34m[TIME]: 0.0072 seconds total (139.4 hz, 0.50 ms behind)
+[0mq_GtoI = 0.036,-0.010,0.584,0.811 | p_IinG = -2.122,1.714,-0.003 | dist = 6.46 (meters)
+bg = -0.0002,-0.0001,0.0004 | ba = -0.0019,0.0028,-0.0027
+[34m[TIME]: 0.0114 seconds total (87.9 hz, 0.50 ms behind)
+[0mq_GtoI = 0.029,-0.014,0.584,0.811 | p_IinG = -2.089,1.743,-0.003 | dist = 6.50 (meters)
+bg = -0.0002,-0.0001,0.0004 | ba = -0.0018,0.0030,-0.0026
+[34m[TIME]: 0.0053 seconds total (190.1 hz, 0.50 ms behind)
+[0mq_GtoI = 0.032,-0.014,0.584,0.811 | p_IinG = -2.056,1.769,-0.004 | dist = 6.55 (meters)
+bg = -0.0002,-0.0001,0.0005 | ba = -0.0020,0.0032,-0.0024
+[34m[TIME]: 0.0107 seconds total (93.8 hz, 0.50 ms behind)
+[0mq_GtoI = 0.038,-0.012,0.584,0.811 | p_IinG = -2.022,1.791,-0.003 | dist = 6.59 (meters)
+bg = -0.0001,-0.0001,0.0005 | ba = -0.0022,0.0025,-0.0024
+[34m[TIME]: 0.0080 seconds total (124.8 hz, 0.50 ms behind)
+[0mq_GtoI = 0.040,-0.011,0.584,0.811 | p_IinG = -1.986,1.809,-0.003 | dist = 6.63 (meters)
+bg = -0.0001,-0.0001,0.0005 | ba = -0.0021,0.0022,-0.0025
+[34m[TIME]: 0.0082 seconds total (121.3 hz, 0.50 ms behind)
+[0mq_GtoI = 0.037,-0.012,0.584,0.811 | p_IinG = -1.950,1.824,-0.002 | dist = 6.67 (meters)
+bg = -0.0001,-0.0001,0.0005 | ba = -0.0019,0.0026,-0.0025
+[34m[TIME]: 0.0065 seconds total (153.8 hz, 0.50 ms behind)
+[0mq_GtoI = 0.032,-0.015,0.584,0.811 | p_IinG = -1.912,1.836,-0.002 | dist = 6.71 (meters)
+bg = -0.0001,-0.0001,0.0004 | ba = -0.0022,0.0025,-0.0029
+[34m[TIME]: 0.0072 seconds total (138.0 hz, 0.50 ms behind)
+[0mq_GtoI = 0.033,-0.016,0.584,0.811 | p_IinG = -1.874,1.843,-0.001 | dist = 6.75 (meters)
+bg = -0.0001,-0.0001,0.0004 | ba = -0.0028,0.0022,-0.0033
+[34m[TIME]: 0.0132 seconds total (75.5 hz, 0.50 ms behind)
+[0mq_GtoI = 0.037,-0.014,0.584,0.811 | p_IinG = -1.835,1.848,-0.000 | dist = 6.78 (meters)
+bg = -0.0001,-0.0001,0.0004 | ba = -0.0034,0.0016,-0.0039
+[34m[TIME]: 0.0121 seconds total (82.9 hz, 0.50 ms behind)
+[0mq_GtoI = 0.041,-0.013,0.584,0.811 | p_IinG = -1.796,1.849,-0.000 | dist = 6.82 (meters)
+bg = -0.0001,-0.0001,0.0004 | ba = -0.0035,0.0015,-0.0040
+[34m[TIME]: 0.0073 seconds total (137.8 hz, 0.50 ms behind)
+[0mq_GtoI = 0.038,-0.014,0.584,0.811 | p_IinG = -1.755,1.846,-0.000 | dist = 6.87 (meters)
+bg = -0.0001,-0.0001,0.0004 | ba = -0.0030,0.0020,-0.0037
+[34m[TIME]: 0.0080 seconds total (125.7 hz, 0.50 ms behind)
+[0mq_GtoI = 0.032,-0.017,0.584,0.811 | p_IinG = -1.712,1.839,-0.001 | dist = 6.91 (meters)
+bg = -0.0001,-0.0001,0.0004 | ba = -0.0027,0.0022,-0.0038
+[34m[TIME]: 0.0073 seconds total (137.9 hz, 0.50 ms behind)
+[0mq_GtoI = 0.031,-0.017,0.584,0.811 | p_IinG = -1.670,1.828,-0.001 | dist = 6.95 (meters)
+bg = -0.0001,-0.0001,0.0004 | ba = -0.0029,0.0018,-0.0041
+[34m[TIME]: 0.0090 seconds total (111.3 hz, 0.50 ms behind)
+[0mq_GtoI = 0.032,-0.014,0.584,0.811 | p_IinG = -1.627,1.814,-0.000 | dist = 7.00 (meters)
+bg = -0.0000,-0.0001,0.0004 | ba = -0.0032,0.0013,-0.0044
+[34m[TIME]: 0.0093 seconds total (108.0 hz, 0.50 ms behind)
+[0mq_GtoI = 0.034,-0.013,0.584,0.811 | p_IinG = -1.583,1.796,0.000 | dist = 7.04 (meters)
+bg = -0.0000,-0.0001,0.0004 | ba = -0.0036,0.0012,-0.0046
+[34m[TIME]: 0.0135 seconds total (74.3 hz, 0.50 ms behind)
+[0mq_GtoI = 0.035,-0.014,0.584,0.811 | p_IinG = -1.539,1.776,0.000 | dist = 7.09 (meters)
+bg = -0.0000,-0.0001,0.0003 | ba = -0.0038,0.0011,-0.0045
+[34m[TIME]: 0.0095 seconds total (104.7 hz, 0.50 ms behind)
+[0mq_GtoI = 0.036,-0.015,0.584,0.811 | p_IinG = -1.493,1.752,0.000 | dist = 7.15 (meters)
+bg = -0.0000,-0.0001,0.0003 | ba = -0.0038,0.0012,-0.0043
+[34m[TIME]: 0.0101 seconds total (99.3 hz, 0.50 ms behind)
+[0mq_GtoI = 0.033,-0.015,0.584,0.811 | p_IinG = -1.447,1.724,-0.000 | dist = 7.20 (meters)
+bg = -0.0000,-0.0001,0.0003 | ba = -0.0037,0.0014,-0.0041
+[34m[TIME]: 0.0146 seconds total (68.4 hz, 0.50 ms behind)
+[0mq_GtoI = 0.028,-0.014,0.584,0.811 | p_IinG = -1.400,1.693,-0.000 | dist = 7.26 (meters)
+bg = -0.0000,-0.0001,0.0003 | ba = -0.0038,0.0014,-0.0040
+[34m[TIME]: 0.0063 seconds total (159.9 hz, 0.50 ms behind)
+[0mq_GtoI = 0.029,-0.014,0.584,0.811 | p_IinG = -1.352,1.658,-0.000 | dist = 7.31 (meters)
+bg = 0.0000,-0.0001,0.0003 | ba = -0.0044,0.0010,-0.0041
+[34m[TIME]: 0.0137 seconds total (73.0 hz, 0.50 ms behind)
+[0mq_GtoI = 0.034,-0.014,0.584,0.811 | p_IinG = -1.304,1.621,0.000 | dist = 7.38 (meters)
+bg = 0.0000,-0.0001,0.0003 | ba = -0.0049,0.0007,-0.0041
+[34m[TIME]: 0.0081 seconds total (124.1 hz, 0.50 ms behind)
+[0mq_GtoI = 0.035,-0.014,0.584,0.811 | p_IinG = -1.255,1.580,-0.000 | dist = 7.44 (meters)
+bg = 0.0000,-0.0001,0.0003 | ba = -0.0046,0.0005,-0.0040
+[34m[TIME]: 0.0116 seconds total (86.4 hz, 0.50 ms behind)
+[0mq_GtoI = 0.029,-0.013,0.584,0.811 | p_IinG = -1.206,1.536,-0.000 | dist = 7.51 (meters)
+bg = 0.0000,-0.0001,0.0003 | ba = -0.0041,0.0004,-0.0037
+[34m[TIME]: 0.0066 seconds total (151.8 hz, 0.50 ms behind)
+[0mq_GtoI = 0.021,-0.012,0.584,0.811 | p_IinG = -1.155,1.489,-0.001 | dist = 7.57 (meters)
+bg = 0.0000,-0.0001,0.0003 | ba = -0.0039,0.0002,-0.0035
+[34m[TIME]: 0.0057 seconds total (174.2 hz, 0.50 ms behind)
+[0mq_GtoI = 0.022,-0.012,0.584,0.811 | p_IinG = -1.105,1.439,-0.000 | dist = 7.65 (meters)
+bg = 0.0001,-0.0001,0.0003 | ba = -0.0044,-0.0004,-0.0036
+[34m[TIME]: 0.0088 seconds total (114.0 hz, 0.50 ms behind)
+[0mq_GtoI = 0.030,-0.012,0.584,0.811 | p_IinG = -1.054,1.386,0.000 | dist = 7.72 (meters)
+bg = 0.0001,-0.0001,0.0003 | ba = -0.0051,-0.0013,-0.0042
+[34m[TIME]: 0.0176 seconds total (56.7 hz, 0.50 ms behind)
+[0mq_GtoI = 0.034,-0.012,0.584,0.811 | p_IinG = -1.003,1.331,-0.000 | dist = 7.79 (meters)
+bg = 0.0001,-0.0001,0.0003 | ba = -0.0046,-0.0013,-0.0036
+[34m[TIME]: 0.0083 seconds total (119.8 hz, 0.50 ms behind)
+[0mq_GtoI = 0.026,-0.010,0.584,0.811 | p_IinG = -0.951,1.273,-0.001 | dist = 7.87 (meters)
+bg = 0.0001,-0.0000,0.0003 | ba = -0.0035,-0.0014,-0.0028
+[34m[TIME]: 0.0095 seconds total (105.5 hz, 0.50 ms behind)
+[0mq_GtoI = 0.015,-0.009,0.584,0.811 | p_IinG = -0.898,1.212,-0.002 | dist = 7.95 (meters)
+bg = 0.0001,0.0000,0.0003 | ba = -0.0031,-0.0015,-0.0022
+[34m[TIME]: 0.0076 seconds total (131.2 hz, 0.50 ms behind)
+[0mq_GtoI = 0.014,-0.010,0.584,0.811 | p_IinG = -0.845,1.149,-0.001 | dist = 8.04 (meters)
+bg = 0.0001,0.0000,0.0003 | ba = -0.0036,-0.0017,-0.0029
+[34m[TIME]: 0.0089 seconds total (112.3 hz, 0.50 ms behind)
+[0mq_GtoI = 0.022,-0.010,0.584,0.811 | p_IinG = -0.792,1.084,-0.001 | dist = 8.12 (meters)
+bg = 0.0001,0.0000,0.0003 | ba = -0.0042,-0.0023,-0.0034
+[34m[TIME]: 0.0148 seconds total (67.5 hz, 0.50 ms behind)
+[0mq_GtoI = 0.028,-0.010,0.584,0.811 | p_IinG = -0.738,1.017,-0.001 | dist = 8.21 (meters)
+bg = 0.0001,0.0000,0.0003 | ba = -0.0042,-0.0023,-0.0035
+[34m[TIME]: 0.0113 seconds total (88.3 hz, 0.50 ms behind)
+[0mq_GtoI = 0.023,-0.009,0.584,0.811 | p_IinG = -0.683,0.948,-0.002 | dist = 8.29 (meters)
+bg = 0.0001,0.0000,0.0003 | ba = -0.0036,-0.0021,-0.0026
+[34m[TIME]: 0.0080 seconds total (124.5 hz, 0.50 ms behind)
+[0mq_GtoI = 0.010,-0.008,0.584,0.812 | p_IinG = -0.628,0.876,-0.002 | dist = 8.39 (meters)
+bg = 0.0001,0.0001,0.0003 | ba = -0.0029,-0.0021,-0.0018
+[34m[TIME]: 0.0060 seconds total (167.6 hz, 0.50 ms behind)
+[0mq_GtoI = 0.005,-0.007,0.584,0.812 | p_IinG = -0.573,0.802,-0.002 | dist = 8.48 (meters)
+bg = 0.0001,0.0001,0.0003 | ba = -0.0030,-0.0019,-0.0023
+[34m[TIME]: 0.0087 seconds total (114.8 hz, 0.50 ms behind)
+[0mq_GtoI = 0.014,-0.006,0.584,0.811 | p_IinG = -0.518,0.728,-0.001 | dist = 8.57 (meters)
+bg = 0.0001,0.0000,0.0003 | ba = -0.0035,-0.0019,-0.0030
+[34m[TIME]: 0.0049 seconds total (203.3 hz, 0.50 ms behind)
+[0mq_GtoI = 0.022,-0.005,0.584,0.811 | p_IinG = -0.463,0.652,-0.001 | dist = 8.66 (meters)
+bg = 0.0001,0.0000,0.0003 | ba = -0.0038,-0.0020,-0.0036
+[34m[TIME]: 0.0081 seconds total (122.9 hz, 0.50 ms behind)
+[0mq_GtoI = 0.016,-0.005,0.584,0.811 | p_IinG = -0.407,0.575,-0.001 | dist = 8.76 (meters)
+bg = 0.0001,0.0000,0.0003 | ba = -0.0036,-0.0016,-0.0028
+[34m[TIME]: 0.0072 seconds total (139.0 hz, 0.50 ms behind)
+[0mq_GtoI = 0.001,-0.005,0.584,0.812 | p_IinG = -0.350,0.495,-0.002 | dist = 8.86 (meters)
+bg = 0.0001,0.0000,0.0003 | ba = -0.0035,-0.0014,-0.0025
+[34m[TIME]: 0.0055 seconds total (182.8 hz, 0.50 ms behind)
+[0mq_GtoI = -0.003,-0.004,0.584,0.812 | p_IinG = -0.294,0.416,-0.001 | dist = 8.95 (meters)
+bg = 0.0001,0.0000,0.0003 | ba = -0.0038,-0.0015,-0.0027
+[34m[TIME]: 0.0118 seconds total (84.5 hz, 0.50 ms behind)
+[0mq_GtoI = 0.009,-0.003,0.584,0.812 | p_IinG = -0.239,0.337,0.000 | dist = 9.05 (meters)
+bg = 0.0001,-0.0000,0.0003 | ba = -0.0046,-0.0017,-0.0040
+[34m[TIME]: 0.0043 seconds total (230.1 hz, 0.50 ms behind)
+[0mq_GtoI = 0.016,-0.003,0.584,0.811 | p_IinG = -0.184,0.257,-0.000 | dist = 9.15 (meters)
+bg = 0.0001,-0.0000,0.0003 | ba = -0.0047,-0.0017,-0.0037
+[34m[TIME]: 0.0078 seconds total (127.5 hz, 0.50 ms behind)
+[0mq_GtoI = 0.007,-0.002,0.584,0.812 | p_IinG = -0.126,0.175,-0.002 | dist = 9.25 (meters)
+bg = 0.0001,0.0000,0.0003 | ba = -0.0042,-0.0016,-0.0028
+[34m[TIME]: 0.0104 seconds total (96.0 hz, 0.50 ms behind)
+[0mq_GtoI = -0.005,-0.001,0.584,0.812 | p_IinG = -0.069,0.092,-0.002 | dist = 9.35 (meters)
+bg = 0.0001,0.0000,0.0003 | ba = -0.0040,-0.0016,-0.0024
+[34m[TIME]: 0.0091 seconds total (110.0 hz, 0.50 ms behind)
+[0mq_GtoI = -0.007,-0.000,0.584,0.812 | p_IinG = -0.013,0.010,-0.001 | dist = 9.45 (meters)
+bg = 0.0001,-0.0000,0.0003 | ba = -0.0044,-0.0016,-0.0030
+[34m[TIME]: 0.0079 seconds total (126.8 hz, 0.50 ms behind)
+[0mq_GtoI = 0.002,0.001,0.584,0.812 | p_IinG = 0.042,-0.070,-0.000 | dist = 9.55 (meters)
+bg = 0.0001,-0.0001,0.0003 | ba = -0.0053,-0.0016,-0.0038
+[34m[TIME]: 0.0113 seconds total (88.8 hz, 0.50 ms behind)
+[0mq_GtoI = 0.008,0.002,0.584,0.812 | p_IinG = 0.098,-0.151,-0.000 | dist = 9.64 (meters)
+bg = 0.0001,-0.0001,0.0003 | ba = -0.0054,-0.0015,-0.0031
+[34m[TIME]: 0.0120 seconds total (83.1 hz, 0.50 ms behind)
+[0mq_GtoI = 0.000,0.002,0.584,0.812 | p_IinG = 0.155,-0.233,-0.001 | dist = 9.74 (meters)
+bg = 0.0001,-0.0000,0.0003 | ba = -0.0052,-0.0012,-0.0021
+[34m[TIME]: 0.0090 seconds total (111.7 hz, 0.50 ms behind)
+[0mq_GtoI = -0.013,0.001,0.584,0.812 | p_IinG = 0.213,-0.316,-0.002 | dist = 9.84 (meters)
+bg = 0.0001,-0.0000,0.0003 | ba = -0.0051,-0.0011,-0.0016
+[34m[TIME]: 0.0068 seconds total (147.1 hz, 0.50 ms behind)
+[0mq_GtoI = -0.017,0.001,0.584,0.811 | p_IinG = 0.269,-0.396,-0.002 | dist = 9.94 (meters)
+bg = 0.0001,-0.0001,0.0003 | ba = -0.0054,-0.0010,-0.0018
+[34m[TIME]: 0.0065 seconds total (153.6 hz, 0.50 ms behind)
+[0mq_GtoI = -0.006,0.002,0.584,0.812 | p_IinG = 0.322,-0.473,-0.000 | dist = 10.04 (meters)
+bg = 0.0002,-0.0001,0.0003 | ba = -0.0060,-0.0012,-0.0026
+[34m[TIME]: 0.0122 seconds total (82.3 hz, 0.50 ms behind)
+[0mq_GtoI = 0.005,0.005,0.584,0.812 | p_IinG = 0.378,-0.552,-0.001 | dist = 10.14 (meters)
+bg = 0.0002,-0.0001,0.0003 | ba = -0.0060,-0.0013,-0.0025
+[34m[TIME]: 0.0059 seconds total (170.0 hz, 0.50 ms behind)
+[0mq_GtoI = -0.001,0.007,0.584,0.812 | p_IinG = 0.435,-0.632,-0.003 | dist = 10.23 (meters)
+bg = 0.0001,-0.0001,0.0003 | ba = -0.0054,-0.0012,-0.0010
+[34m[TIME]: 0.0096 seconds total (104.2 hz, 0.50 ms behind)
+[0mq_GtoI = -0.019,0.006,0.584,0.811 | p_IinG = 0.493,-0.712,-0.004 | dist = 10.33 (meters)
+bg = 0.0001,-0.0000,0.0003 | ba = -0.0049,-0.0011,0.0000
+[34m[TIME]: 0.0057 seconds total (176.5 hz, 0.50 ms behind)
+[0mq_GtoI = -0.028,0.006,0.584,0.811 | p_IinG = 0.549,-0.789,-0.004 | dist = 10.42 (meters)
+bg = 0.0001,-0.0001,0.0003 | ba = -0.0050,-0.0010,-0.0003
+[34m[TIME]: 0.0093 seconds total (108.0 hz, 0.50 ms behind)
+[0mq_GtoI = -0.019,0.006,0.584,0.811 | p_IinG = 0.602,-0.860,-0.003 | dist = 10.52 (meters)
+bg = 0.0001,-0.0001,0.0003 | ba = -0.0056,-0.0010,-0.0018
+[34m[TIME]: 0.0067 seconds total (148.7 hz, 0.50 ms behind)
+[0mq_GtoI = -0.008,0.008,0.584,0.812 | p_IinG = 0.656,-0.932,-0.003 | dist = 10.61 (meters)
+bg = 0.0001,-0.0001,0.0003 | ba = -0.0057,-0.0011,-0.0022
+[34m[TIME]: 0.0049 seconds total (203.7 hz, 0.50 ms behind)
+[0mq_GtoI = -0.007,0.009,0.584,0.811 | p_IinG = 0.712,-1.006,-0.003 | dist = 10.70 (meters)
+bg = 0.0001,-0.0000,0.0003 | ba = -0.0053,-0.0010,-0.0014
+[34m[TIME]: 0.0124 seconds total (80.4 hz, 0.50 ms behind)
+[0mq_GtoI = -0.018,0.009,0.584,0.811 | p_IinG = 0.769,-1.078,-0.004 | dist = 10.78 (meters)
+bg = 0.0001,-0.0000,0.0003 | ba = -0.0049,-0.0009,-0.0005
+[34m[TIME]: 0.0059 seconds total (168.4 hz, 0.50 ms behind)
+[0mq_GtoI = -0.028,0.009,0.584,0.811 | p_IinG = 0.825,-1.148,-0.005 | dist = 10.87 (meters)
+bg = 0.0000,-0.0000,0.0003 | ba = -0.0046,-0.0007,0.0000
+[34m[TIME]: 0.0085 seconds total (117.0 hz, 0.50 ms behind)
+[0mq_GtoI = -0.029,0.011,0.584,0.811 | p_IinG = 0.879,-1.213,-0.004 | dist = 10.96 (meters)
+bg = 0.0000,-0.0000,0.0003 | ba = -0.0048,-0.0006,-0.0003
+[34m[TIME]: 0.0071 seconds total (140.8 hz, 0.50 ms behind)
+[0mq_GtoI = -0.026,0.011,0.584,0.811 | p_IinG = 0.931,-1.275,-0.004 | dist = 11.04 (meters)
+bg = 0.0001,-0.0000,0.0003 | ba = -0.0050,-0.0006,-0.0005
+[34m[TIME]: 0.0060 seconds total (166.6 hz, 0.50 ms behind)
+[0mq_GtoI = -0.023,0.011,0.584,0.811 | p_IinG = 0.983,-1.335,-0.003 | dist = 11.12 (meters)
+bg = 0.0001,-0.0000,0.0003 | ba = -0.0051,-0.0006,-0.0003
+[34m[TIME]: 0.0113 seconds total (88.2 hz, 0.50 ms behind)
+[0mq_GtoI = -0.024,0.011,0.584,0.811 | p_IinG = 1.036,-1.394,-0.003 | dist = 11.20 (meters)
+bg = 0.0000,-0.0000,0.0003 | ba = -0.0050,-0.0006,0.0003
+[34m[TIME]: 0.0053 seconds total (187.2 hz, 0.50 ms behind)
+[0mq_GtoI = -0.026,0.012,0.584,0.811 | p_IinG = 1.088,-1.451,-0.003 | dist = 11.27 (meters)
+bg = 0.0000,-0.0000,0.0003 | ba = -0.0049,-0.0007,0.0008
+[34m[TIME]: 0.0059 seconds total (169.7 hz, 0.50 ms behind)
+[0mq_GtoI = -0.028,0.014,0.584,0.811 | p_IinG = 1.139,-1.504,-0.003 | dist = 11.35 (meters)
+bg = 0.0000,-0.0000,0.0003 | ba = -0.0049,-0.0008,0.0010
+[34m[TIME]: 0.0100 seconds total (100.0 hz, 0.50 ms behind)
+[0mq_GtoI = -0.029,0.015,0.584,0.811 | p_IinG = 1.189,-1.553,-0.002 | dist = 11.42 (meters)
+bg = 0.0000,-0.0000,0.0003 | ba = -0.0050,-0.0007,0.0013
+[34m[TIME]: 0.0168 seconds total (59.6 hz, 0.50 ms behind)
+[0mq_GtoI = -0.031,0.014,0.584,0.811 | p_IinG = 1.239,-1.600,-0.002 | dist = 11.48 (meters)
+bg = 0.0000,-0.0000,0.0003 | ba = -0.0051,-0.0006,0.0013
+[34m[TIME]: 0.0055 seconds total (181.2 hz, 0.50 ms behind)
+[0mq_GtoI = -0.032,0.012,0.584,0.811 | p_IinG = 1.288,-1.643,-0.002 | dist = 11.55 (meters)
+bg = 0.0000,-0.0000,0.0003 | ba = -0.0052,-0.0006,0.0015
+[34m[TIME]: 0.0098 seconds total (101.9 hz, 0.50 ms behind)
+[0mq_GtoI = -0.033,0.013,0.584,0.811 | p_IinG = 1.336,-1.684,-0.002 | dist = 11.61 (meters)
+bg = 0.0000,-0.0000,0.0003 | ba = -0.0052,-0.0007,0.0016
+[34m[TIME]: 0.0102 seconds total (97.7 hz, 0.50 ms behind)
+[0mq_GtoI = -0.031,0.015,0.584,0.811 | p_IinG = 1.384,-1.721,-0.002 | dist = 11.67 (meters)
+bg = 0.0000,-0.0000,0.0003 | ba = -0.0052,-0.0008,0.0016
+[34m[TIME]: 0.0057 seconds total (175.3 hz, 0.50 ms behind)
+[0mq_GtoI = -0.031,0.017,0.584,0.811 | p_IinG = 1.431,-1.755,-0.001 | dist = 11.73 (meters)
+bg = 0.0000,-0.0000,0.0003 | ba = -0.0050,-0.0006,0.0015
+[34m[TIME]: 0.0117 seconds total (85.8 hz, 0.50 ms behind)
+[0mq_GtoI = -0.032,0.017,0.584,0.811 | p_IinG = 1.478,-1.786,-0.001 | dist = 11.79 (meters)
+bg = 0.0000,-0.0000,0.0003 | ba = -0.0050,-0.0005,0.0016
+[34m[TIME]: 0.0101 seconds total (98.7 hz, 0.50 ms behind)
+[0mq_GtoI = -0.035,0.014,0.584,0.811 | p_IinG = 1.525,-1.813,-0.002 | dist = 11.84 (meters)
+bg = 0.0000,-0.0000,0.0003 | ba = -0.0051,-0.0003,0.0015
+[34m[TIME]: 0.0058 seconds total (173.7 hz, 0.50 ms behind)
+[0mq_GtoI = -0.036,0.013,0.584,0.811 | p_IinG = 1.570,-1.837,-0.001 | dist = 11.89 (meters)
+bg = 0.0000,-0.0000,0.0003 | ba = -0.0051,-0.0003,0.0012
+[34m[TIME]: 0.0075 seconds total (132.5 hz, 0.50 ms behind)
+[0mq_GtoI = -0.035,0.015,0.584,0.811 | p_IinG = 1.614,-1.857,-0.001 | dist = 11.94 (meters)
+bg = 0.0000,-0.0000,0.0003 | ba = -0.0049,-0.0003,0.0003
+[34m[TIME]: 0.0113 seconds total (88.2 hz, 0.50 ms behind)
+[0mq_GtoI = -0.032,0.019,0.584,0.811 | p_IinG = 1.658,-1.874,-0.000 | dist = 11.99 (meters)
+bg = 0.0000,-0.0000,0.0003 | ba = -0.0047,-0.0001,-0.0002
+[34m[TIME]: 0.0075 seconds total (134.0 hz, 0.50 ms behind)
+[0mq_GtoI = -0.032,0.017,0.584,0.811 | p_IinG = 1.702,-1.888,-0.000 | dist = 12.03 (meters)
+bg = 0.0000,-0.0000,0.0002 | ba = -0.0046,0.0001,-0.0003
+[34m[TIME]: 0.0100 seconds total (99.6 hz, 0.50 ms behind)
+[0mq_GtoI = -0.035,0.012,0.584,0.811 | p_IinG = 1.745,-1.898,-0.001 | dist = 12.08 (meters)
+bg = -0.0000,-0.0000,0.0002 | ba = -0.0045,0.0003,-0.0003
+[34m[TIME]: 0.0071 seconds total (139.9 hz, 0.50 ms behind)
+[0mq_GtoI = -0.038,0.013,0.584,0.811 | p_IinG = 1.787,-1.905,-0.001 | dist = 12.12 (meters)
+bg = -0.0000,-0.0000,0.0002 | ba = -0.0044,0.0003,-0.0006
+[34m[TIME]: 0.0054 seconds total (183.6 hz, 0.50 ms behind)
+[0mq_GtoI = -0.037,0.017,0.584,0.811 | p_IinG = 1.827,-1.908,-0.001 | dist = 12.16 (meters)
+bg = -0.0000,-0.0000,0.0002 | ba = -0.0042,0.0003,-0.0012
+[34m[TIME]: 0.0128 seconds total (78.3 hz, 0.50 ms behind)
+[0mq_GtoI = -0.034,0.018,0.584,0.811 | p_IinG = 1.867,-1.907,-0.001 | dist = 12.20 (meters)
+bg = -0.0000,-0.0000,0.0002 | ba = -0.0043,0.0004,-0.0013
+[34m[TIME]: 0.0060 seconds total (166.2 hz, 0.50 ms behind)
+[0mq_GtoI = -0.034,0.016,0.584,0.811 | p_IinG = 1.907,-1.902,-0.001 | dist = 12.24 (meters)
+bg = -0.0000,-0.0000,0.0002 | ba = -0.0044,0.0006,-0.0012
+[34m[TIME]: 0.0055 seconds total (182.3 hz, 0.50 ms behind)
+[0mq_GtoI = -0.036,0.011,0.584,0.811 | p_IinG = 1.947,-1.895,-0.001 | dist = 12.28 (meters)
+bg = -0.0000,-0.0000,0.0002 | ba = -0.0043,0.0010,-0.0012
+[34m[TIME]: 0.0138 seconds total (72.5 hz, 0.50 ms behind)
+[0mq_GtoI = -0.038,0.010,0.584,0.811 | p_IinG = 1.984,-1.883,-0.001 | dist = 12.32 (meters)
+bg = -0.0000,-0.0000,0.0002 | ba = -0.0041,0.0009,-0.0014
+[34m[TIME]: 0.0082 seconds total (122.4 hz, 0.50 ms behind)
+[0mq_GtoI = -0.038,0.014,0.584,0.811 | p_IinG = 2.020,-1.869,-0.001 | dist = 12.35 (meters)
+bg = -0.0000,-0.0000,0.0002 | ba = -0.0039,0.0008,-0.0018
+[34m[TIME]: 0.0054 seconds total (184.2 hz, 0.50 ms behind)
+[0mq_GtoI = -0.037,0.017,0.584,0.811 | p_IinG = 2.055,-1.850,-0.001 | dist = 12.39 (meters)
+bg = -0.0000,-0.0000,0.0002 | ba = -0.0039,0.0007,-0.0021
+[34m[TIME]: 0.0052 seconds total (193.3 hz, 0.50 ms behind)
+[0mq_GtoI = -0.035,0.014,0.584,0.811 | p_IinG = 2.089,-1.828,-0.001 | dist = 12.44 (meters)
+bg = -0.0000,-0.0000,0.0002 | ba = -0.0041,0.0008,-0.0021
+[34m[TIME]: 0.0107 seconds total (93.2 hz, 0.50 ms behind)
+[0mq_GtoI = -0.034,0.009,0.584,0.811 | p_IinG = 2.124,-1.801,-0.000 | dist = 12.48 (meters)
+bg = -0.0000,-0.0000,0.0002 | ba = -0.0043,0.0011,-0.0026
+[34m[TIME]: 0.0130 seconds total (76.7 hz, 0.50 ms behind)
+[0mq_GtoI = -0.035,0.010,0.584,0.811 | p_IinG = 2.156,-1.772,-0.000 | dist = 12.52 (meters)
+bg = -0.0000,-0.0000,0.0002 | ba = -0.0039,0.0010,-0.0029
+[34m[TIME]: 0.0058 seconds total (172.7 hz, 0.50 ms behind)
+[0mq_GtoI = -0.036,0.014,0.584,0.811 | p_IinG = 2.187,-1.740,-0.000 | dist = 12.57 (meters)
+bg = -0.0000,-0.0000,0.0002 | ba = -0.0037,0.0009,-0.0032
+[34m[TIME]: 0.0074 seconds total (135.1 hz, 0.50 ms behind)
+[0mq_GtoI = -0.036,0.016,0.584,0.811 | p_IinG = 2.217,-1.704,-0.000 | dist = 12.61 (meters)
+bg = -0.0000,-0.0000,0.0002 | ba = -0.0038,0.0010,-0.0030
+[34m[TIME]: 0.0067 seconds total (148.4 hz, 0.50 ms behind)
+[0mq_GtoI = -0.034,0.011,0.584,0.811 | p_IinG = 2.248,-1.665,-0.001 | dist = 12.66 (meters)
+bg = -0.0001,-0.0000,0.0002 | ba = -0.0042,0.0012,-0.0025
+[34m[TIME]: 0.0139 seconds total (71.8 hz, 0.50 ms behind)
+[0mq_GtoI = -0.031,0.004,0.585,0.811 | p_IinG = 2.276,-1.622,-0.001 | dist = 12.71 (meters)
+bg = -0.0001,-0.0000,0.0002 | ba = -0.0044,0.0013,-0.0024
+[34m[TIME]: 0.0062 seconds total (160.1 hz, 0.50 ms behind)
+[0mq_GtoI = -0.031,0.004,0.585,0.811 | p_IinG = 2.303,-1.577,-0.001 | dist = 12.76 (meters)
+bg = -0.0001,-0.0000,0.0002 | ba = -0.0041,0.0012,-0.0027
+[34m[TIME]: 0.0060 seconds total (166.3 hz, 0.50 ms behind)
+[0mq_GtoI = -0.033,0.010,0.584,0.811 | p_IinG = 2.328,-1.530,-0.000 | dist = 12.82 (meters)
+bg = -0.0001,-0.0000,0.0002 | ba = -0.0040,0.0014,-0.0035
+[34m[TIME]: 0.0167 seconds total (59.9 hz, 0.50 ms behind)
+[0mq_GtoI = -0.033,0.014,0.584,0.811 | p_IinG = 2.353,-1.479,-0.000 | dist = 12.88 (meters)
+bg = -0.0000,-0.0000,0.0002 | ba = -0.0042,0.0015,-0.0034
+[34m[TIME]: 0.0076 seconds total (131.1 hz, 0.50 ms behind)
+[0mq_GtoI = -0.030,0.010,0.584,0.811 | p_IinG = 2.377,-1.424,-0.000 | dist = 12.93 (meters)
+bg = -0.0000,-0.0000,0.0002 | ba = -0.0046,0.0016,-0.0029
+[34m[TIME]: 0.0101 seconds total (98.9 hz, 0.50 ms behind)
+[0mq_GtoI = -0.025,0.003,0.585,0.811 | p_IinG = 2.400,-1.367,-0.001 | dist = 13.00 (meters)
+bg = -0.0000,-0.0000,0.0002 | ba = -0.0050,0.0017,-0.0025
+[34m[TIME]: 0.0054 seconds total (186.3 hz, 0.50 ms behind)
+[0mq_GtoI = -0.024,0.001,0.585,0.811 | p_IinG = 2.421,-1.308,-0.000 | dist = 13.06 (meters)
+bg = -0.0000,-0.0000,0.0002 | ba = -0.0049,0.0018,-0.0029
+[34m[TIME]: 0.0146 seconds total (68.3 hz, 0.50 ms behind)
+[0mq_GtoI = -0.027,0.004,0.585,0.811 | p_IinG = 2.440,-1.247,-0.000 | dist = 13.12 (meters)
+bg = -0.0000,0.0000,0.0002 | ba = -0.0046,0.0019,-0.0030
+[34m[TIME]: 0.0115 seconds total (86.8 hz, 0.50 ms behind)
+[0mq_GtoI = -0.029,0.008,0.584,0.811 | p_IinG = 2.458,-1.184,-0.000 | dist = 13.19 (meters)
+bg = -0.0000,0.0000,0.0002 | ba = -0.0043,0.0021,-0.0037
+[34m[TIME]: 0.0058 seconds total (172.9 hz, 0.50 ms behind)
+[0mq_GtoI = -0.028,0.007,0.584,0.811 | p_IinG = 2.476,-1.118,-0.000 | dist = 13.26 (meters)
+bg = -0.0000,0.0000,0.0002 | ba = -0.0045,0.0022,-0.0038
+[34m[TIME]: 0.0084 seconds total (119.0 hz, 0.50 ms behind)
+[0mq_GtoI = -0.023,0.002,0.585,0.811 | p_IinG = 2.494,-1.049,-0.000 | dist = 13.33 (meters)
+bg = -0.0000,-0.0000,0.0001 | ba = -0.0048,0.0022,-0.0037
+[34m[TIME]: 0.0134 seconds total (74.8 hz, 0.50 ms behind)
+[0mq_GtoI = -0.020,-0.002,0.585,0.811 | p_IinG = 2.510,-0.979,0.000 | dist = 13.40 (meters)
+bg = -0.0000,0.0000,0.0001 | ba = -0.0048,0.0023,-0.0041
+[34m[TIME]: 0.0078 seconds total (128.2 hz, 0.50 ms behind)
+[0mq_GtoI = -0.022,-0.001,0.585,0.811 | p_IinG = 2.524,-0.907,0.001 | dist = 13.47 (meters)
+bg = -0.0000,0.0000,0.0001 | ba = -0.0047,0.0023,-0.0047
+[34m[TIME]: 0.0052 seconds total (191.5 hz, 0.50 ms behind)
+[0mq_GtoI = -0.022,0.001,0.585,0.811 | p_IinG = 2.537,-0.834,0.001 | dist = 13.55 (meters)
+bg = -0.0000,0.0000,0.0001 | ba = -0.0047,0.0022,-0.0050
+[34m[TIME]: 0.0053 seconds total (188.4 hz, 0.50 ms behind)
+[0mq_GtoI = -0.020,0.000,0.585,0.811 | p_IinG = 2.550,-0.759,0.001 | dist = 13.62 (meters)
+bg = -0.0000,-0.0000,0.0001 | ba = -0.0050,0.0022,-0.0046
+[34m[TIME]: 0.0167 seconds total (60.0 hz, 0.50 ms behind)
+[0mq_GtoI = -0.016,-0.003,0.585,0.811 | p_IinG = 2.561,-0.682,0.001 | dist = 13.70 (meters)
+bg = -0.0000,-0.0000,0.0001 | ba = -0.0053,0.0022,-0.0042
+[34m[TIME]: 0.0063 seconds total (158.6 hz, 0.50 ms behind)
+[0mq_GtoI = -0.014,-0.005,0.585,0.811 | p_IinG = 2.571,-0.604,0.001 | dist = 13.78 (meters)
+bg = -0.0000,-0.0000,0.0001 | ba = -0.0054,0.0022,-0.0043
+[34m[TIME]: 0.0100 seconds total (100.1 hz, 0.50 ms behind)
+[0mq_GtoI = -0.015,-0.005,0.585,0.811 | p_IinG = 2.579,-0.526,0.001 | dist = 13.86 (meters)
+bg = -0.0000,-0.0000,0.0001 | ba = -0.0054,0.0022,-0.0043
+[34m[TIME]: 0.0077 seconds total (129.6 hz, 0.50 ms behind)
+[0mq_GtoI = -0.016,-0.004,0.585,0.811 | p_IinG = 2.586,-0.447,0.001 | dist = 13.94 (meters)
+bg = -0.0000,-0.0000,0.0001 | ba = -0.0053,0.0022,-0.0037
+[34m[TIME]: 0.0140 seconds total (71.7 hz, 0.50 ms behind)
+[0mq_GtoI = -0.015,-0.004,0.585,0.811 | p_IinG = 2.592,-0.366,0.000 | dist = 14.02 (meters)
+bg = 0.0000,-0.0000,0.0001 | ba = -0.0054,0.0021,-0.0032
+[34m[TIME]: 0.0099 seconds total (101.0 hz, 0.50 ms behind)
+[0mq_GtoI = -0.010,-0.008,0.585,0.811 | p_IinG = 2.597,-0.285,-0.000 | dist = 14.10 (meters)
+bg = 0.0000,-0.0000,0.0001 | ba = -0.0054,0.0021,-0.0023
+[34m[TIME]: 0.0091 seconds total (109.7 hz, 0.50 ms behind)
+[0mq_GtoI = -0.007,-0.011,0.585,0.811 | p_IinG = 2.601,-0.203,-0.000 | dist = 14.18 (meters)
+bg = 0.0000,-0.0000,0.0001 | ba = -0.0053,0.0022,-0.0022
+[34m[TIME]: 0.0046 seconds total (217.4 hz, 0.50 ms behind)
+[0mq_GtoI = -0.010,-0.010,0.585,0.811 | p_IinG = 2.603,-0.121,-0.001 | dist = 14.26 (meters)
+bg = 0.0000,-0.0000,0.0001 | ba = -0.0046,0.0023,-0.0023
+[34m[TIME]: 0.0187 seconds total (53.5 hz, 0.50 ms behind)
+[0mq_GtoI = -0.012,-0.008,0.585,0.811 | p_IinG = 2.603,-0.040,-0.001 | dist = 14.34 (meters)
+bg = 0.0000,-0.0000,0.0001 | ba = -0.0046,0.0023,-0.0021
+[34m[TIME]: 0.0055 seconds total (180.3 hz, 0.50 ms behind)
+[0mq_GtoI = -0.009,-0.009,0.585,0.811 | p_IinG = 2.603,0.042,-0.001 | dist = 14.42 (meters)
+bg = 0.0000,-0.0000,0.0001 | ba = -0.0046,0.0023,-0.0018
+[34m[TIME]: 0.0062 seconds total (162.0 hz, 0.50 ms behind)
+[0mq_GtoI = -0.002,-0.014,0.585,0.811 | p_IinG = 2.602,0.125,-0.001 | dist = 14.51 (meters)
+bg = 0.0000,-0.0000,0.0001 | ba = -0.0045,0.0022,-0.0013
+[34m[TIME]: 0.0162 seconds total (61.9 hz, 0.50 ms behind)
+[0mq_GtoI = 0.000,-0.016,0.585,0.811 | p_IinG = 2.599,0.206,-0.001 | dist = 14.59 (meters)
+bg = 0.0000,-0.0000,0.0001 | ba = -0.0044,0.0021,-0.0014
+[34m[TIME]: 0.0067 seconds total (149.8 hz, 0.50 ms behind)
+[0mq_GtoI = -0.003,-0.015,0.585,0.811 | p_IinG = 2.594,0.286,-0.001 | dist = 14.67 (meters)
+bg = 0.0000,-0.0000,0.0001 | ba = -0.0043,0.0020,-0.0021
+[34m[TIME]: 0.0077 seconds total (129.8 hz, 0.50 ms behind)
+[0mq_GtoI = -0.005,-0.013,0.585,0.811 | p_IinG = 2.588,0.366,-0.001 | dist = 14.75 (meters)
+bg = 0.0000,-0.0000,0.0001 | ba = -0.0042,0.0019,-0.0026
+[34m[TIME]: 0.0188 seconds total (53.3 hz, 0.50 ms behind)
+[0mq_GtoI = -0.000,-0.014,0.585,0.811 | p_IinG = 2.582,0.446,-0.000 | dist = 14.83 (meters)
+bg = 0.0000,-0.0000,0.0001 | ba = -0.0044,0.0018,-0.0025
+[34m[TIME]: 0.0059 seconds total (170.3 hz, 0.50 ms behind)
+[0mq_GtoI = 0.005,-0.018,0.585,0.811 | p_IinG = 2.575,0.525,0.000 | dist = 14.91 (meters)
+bg = 0.0000,-0.0000,0.0001 | ba = -0.0046,0.0016,-0.0033
+[34m[TIME]: 0.0081 seconds total (123.6 hz, 0.50 ms behind)
+[0mq_GtoI = 0.006,-0.020,0.585,0.811 | p_IinG = 2.566,0.602,0.001 | dist = 14.99 (meters)
+bg = 0.0000,-0.0000,0.0001 | ba = -0.0047,0.0017,-0.0037
+[34m[TIME]: 0.0079 seconds total (127.3 hz, 0.50 ms behind)
+[0mq_GtoI = 0.002,-0.019,0.585,0.811 | p_IinG = 2.556,0.677,0.001 | dist = 15.06 (meters)
+bg = 0.0000,-0.0000,0.0001 | ba = -0.0046,0.0018,-0.0039
+[34m[TIME]: 0.0057 seconds total (176.4 hz, 0.50 ms behind)
+[0mq_GtoI = 0.000,-0.018,0.585,0.811 | p_IinG = 2.545,0.752,0.001 | dist = 15.14 (meters)
+bg = 0.0000,-0.0000,0.0001 | ba = -0.0047,0.0018,-0.0041
+[34m[TIME]: 0.0091 seconds total (110.0 hz, 0.50 ms behind)
+[0mq_GtoI = 0.005,-0.019,0.585,0.811 | p_IinG = 2.533,0.826,0.001 | dist = 15.21 (meters)
+bg = 0.0000,-0.0000,0.0001 | ba = -0.0049,0.0017,-0.0041
+[34m[TIME]: 0.0073 seconds total (137.0 hz, 0.50 ms behind)
+[0mq_GtoI = 0.011,-0.022,0.585,0.811 | p_IinG = 2.520,0.898,0.000 | dist = 15.29 (meters)
+bg = 0.0000,-0.0000,0.0001 | ba = -0.0050,0.0016,-0.0040
+[34m[TIME]: 0.0057 seconds total (175.8 hz, 0.50 ms behind)
+[0mq_GtoI = 0.012,-0.024,0.585,0.811 | p_IinG = 2.504,0.967,0.000 | dist = 15.36 (meters)
+bg = 0.0000,-0.0000,0.0001 | ba = -0.0050,0.0017,-0.0045
+[34m[TIME]: 0.0167 seconds total (59.9 hz, 0.50 ms behind)
+[0mq_GtoI = 0.007,-0.023,0.585,0.811 | p_IinG = 2.487,1.034,0.000 | dist = 15.43 (meters)
+bg = 0.0000,-0.0000,0.0001 | ba = -0.0049,0.0017,-0.0048
+[34m[TIME]: 0.0056 seconds total (177.8 hz, 0.50 ms behind)
+[0mq_GtoI = 0.006,-0.022,0.585,0.811 | p_IinG = 2.470,1.099,0.000 | dist = 15.49 (meters)
+bg = 0.0000,-0.0000,0.0001 | ba = -0.0050,0.0015,-0.0052
+[34m[TIME]: 0.0146 seconds total (68.4 hz, 0.50 ms behind)
+[0mq_GtoI = 0.010,-0.023,0.585,0.811 | p_IinG = 2.451,1.164,0.000 | dist = 15.56 (meters)
+bg = 0.0000,-0.0000,0.0001 | ba = -0.0052,0.0015,-0.0049
+[34m[TIME]: 0.0063 seconds total (159.2 hz, 0.50 ms behind)
+[0mq_GtoI = 0.016,-0.024,0.585,0.811 | p_IinG = 2.432,1.226,0.000 | dist = 15.63 (meters)
+bg = 0.0000,-0.0000,0.0001 | ba = -0.0053,0.0014,-0.0049
+[34m[TIME]: 0.0086 seconds total (115.9 hz, 0.50 ms behind)
+[0mq_GtoI = 0.017,-0.026,0.585,0.811 | p_IinG = 2.411,1.285,0.000 | dist = 15.69 (meters)
+bg = 0.0000,-0.0000,0.0001 | ba = -0.0053,0.0013,-0.0055
+[34m[TIME]: 0.0114 seconds total (87.6 hz, 0.50 ms behind)
+[0mq_GtoI = 0.013,-0.027,0.585,0.811 | p_IinG = 2.389,1.340,0.000 | dist = 15.75 (meters)
+bg = 0.0000,-0.0000,0.0001 | ba = -0.0053,0.0013,-0.0059
+[34m[TIME]: 0.0097 seconds total (102.7 hz, 0.50 ms behind)
+[0mq_GtoI = 0.012,-0.027,0.585,0.811 | p_IinG = 2.365,1.394,0.000 | dist = 15.81 (meters)
+bg = 0.0000,-0.0000,0.0001 | ba = -0.0052,0.0012,-0.0058
+[34m[TIME]: 0.0074 seconds total (135.1 hz, 0.50 ms behind)
+[0mq_GtoI = 0.016,-0.027,0.585,0.811 | p_IinG = 2.341,1.445,0.000 | dist = 15.86 (meters)
+bg = 0.0000,-0.0000,0.0001 | ba = -0.0053,0.0010,-0.0055
+[34m[TIME]: 0.0108 seconds total (92.3 hz, 0.50 ms behind)
+[0mq_GtoI = 0.020,-0.026,0.585,0.811 | p_IinG = 2.316,1.494,-0.000 | dist = 15.92 (meters)
+bg = 0.0000,-0.0000,0.0001 | ba = -0.0053,0.0010,-0.0054
+[34m[TIME]: 0.0089 seconds total (111.8 hz, 0.50 ms behind)
+[0mq_GtoI = 0.020,-0.028,0.585,0.811 | p_IinG = 2.289,1.539,-0.000 | dist = 15.97 (meters)
+bg = 0.0000,-0.0000,0.0002 | ba = -0.0053,0.0010,-0.0056
+[34m[TIME]: 0.0062 seconds total (161.4 hz, 0.50 ms behind)
+[0mq_GtoI = 0.019,-0.030,0.585,0.811 | p_IinG = 2.261,1.580,-0.001 | dist = 16.02 (meters)
+bg = 0.0000,-0.0000,0.0002 | ba = -0.0051,0.0011,-0.0055
+[34m[TIME]: 0.0100 seconds total (99.7 hz, 0.50 ms behind)
+[0mq_GtoI = 0.018,-0.030,0.585,0.811 | p_IinG = 2.232,1.618,-0.001 | dist = 16.07 (meters)
+bg = 0.0000,-0.0000,0.0002 | ba = -0.0050,0.0012,-0.0054
+[34m[TIME]: 0.0062 seconds total (160.6 hz, 0.50 ms behind)
+[0mq_GtoI = 0.020,-0.029,0.585,0.810 | p_IinG = 2.201,1.654,-0.001 | dist = 16.12 (meters)
+bg = 0.0000,-0.0000,0.0001 | ba = -0.0048,0.0012,-0.0054
+[34m[TIME]: 0.0097 seconds total (103.5 hz, 0.50 ms behind)
+[0mq_GtoI = 0.023,-0.027,0.585,0.810 | p_IinG = 2.170,1.685,-0.001 | dist = 16.16 (meters)
+bg = 0.0000,-0.0000,0.0001 | ba = -0.0046,0.0012,-0.0053
+[34m[TIME]: 0.0080 seconds total (124.2 hz, 0.50 ms behind)
+[0mq_GtoI = 0.023,-0.028,0.585,0.810 | p_IinG = 2.138,1.714,-0.002 | dist = 16.20 (meters)
+bg = 0.0000,-0.0000,0.0001 | ba = -0.0044,0.0013,-0.0054
+[34m[TIME]: 0.0115 seconds total (86.7 hz, 0.50 ms behind)
+[0mq_GtoI = 0.021,-0.031,0.585,0.810 | p_IinG = 2.105,1.739,-0.002 | dist = 16.25 (meters)
+bg = 0.0000,-0.0000,0.0001 | ba = -0.0044,0.0014,-0.0055
+[34m[TIME]: 0.0053 seconds total (188.6 hz, 0.50 ms behind)
+[0mq_GtoI = 0.020,-0.032,0.585,0.810 | p_IinG = 2.071,1.761,-0.002 | dist = 16.29 (meters)
+bg = -0.0000,-0.0000,0.0002 | ba = -0.0044,0.0015,-0.0054
+[34m[TIME]: 0.0111 seconds total (90.4 hz, 0.50 ms behind)
+[0mq_GtoI = 0.023,-0.030,0.585,0.810 | p_IinG = 2.036,1.779,-0.002 | dist = 16.33 (meters)
+bg = 0.0000,-0.0000,0.0002 | ba = -0.0043,0.0014,-0.0053
+[34m[TIME]: 0.0079 seconds total (127.0 hz, 0.50 ms behind)
+[0mq_GtoI = 0.025,-0.028,0.585,0.810 | p_IinG = 1.999,1.794,-0.002 | dist = 16.37 (meters)
+bg = 0.0000,0.0000,0.0002 | ba = -0.0043,0.0013,-0.0053
+[34m[TIME]: 0.0082 seconds total (122.0 hz, 0.50 ms behind)
+[0mq_GtoI = 0.025,-0.028,0.585,0.810 | p_IinG = 1.962,1.806,-0.001 | dist = 16.40 (meters)
+bg = 0.0000,0.0000,0.0002 | ba = -0.0044,0.0013,-0.0055
+[34m[TIME]: 0.0092 seconds total (108.9 hz, 0.50 ms behind)
+[0mq_GtoI = 0.024,-0.031,0.585,0.810 | p_IinG = 1.924,1.814,-0.001 | dist = 16.44 (meters)
+bg = 0.0000,0.0000,0.0002 | ba = -0.0044,0.0014,-0.0054
+[34m[TIME]: 0.0058 seconds total (172.4 hz, 0.50 ms behind)
+[0mq_GtoI = 0.023,-0.033,0.584,0.810 | p_IinG = 1.885,1.818,-0.001 | dist = 16.48 (meters)
+bg = 0.0000,0.0000,0.0002 | ba = -0.0044,0.0015,-0.0049
+[34m[TIME]: 0.0103 seconds total (96.8 hz, 0.50 ms behind)
+[0mq_GtoI = 0.024,-0.030,0.585,0.810 | p_IinG = 1.845,1.819,-0.001 | dist = 16.52 (meters)
+bg = 0.0000,0.0000,0.0002 | ba = -0.0042,0.0014,-0.0046
+[34m[TIME]: 0.0125 seconds total (80.2 hz, 0.50 ms behind)
+[0mq_GtoI = 0.026,-0.026,0.585,0.810 | p_IinG = 1.803,1.816,-0.001 | dist = 16.56 (meters)
+bg = 0.0000,0.0000,0.0002 | ba = -0.0042,0.0015,-0.0043
+[34m[TIME]: 0.0069 seconds total (145.0 hz, 0.50 ms behind)
+[0mq_GtoI = 0.025,-0.026,0.585,0.810 | p_IinG = 1.761,1.810,-0.001 | dist = 16.61 (meters)
+bg = 0.0000,0.0000,0.0002 | ba = -0.0043,0.0015,-0.0043
+[34m[TIME]: 0.0113 seconds total (88.4 hz, 0.50 ms behind)
+[0mq_GtoI = 0.024,-0.031,0.584,0.810 | p_IinG = 1.719,1.800,-0.001 | dist = 16.65 (meters)
+bg = 0.0000,0.0000,0.0002 | ba = -0.0043,0.0015,-0.0044
+[34m[TIME]: 0.0091 seconds total (109.5 hz, 0.50 ms behind)
+[0mq_GtoI = 0.022,-0.033,0.584,0.810 | p_IinG = 1.676,1.787,-0.001 | dist = 16.69 (meters)
+bg = 0.0000,0.0000,0.0002 | ba = -0.0042,0.0014,-0.0040
+[34m[TIME]: 0.0077 seconds total (129.3 hz, 0.50 ms behind)
+[0mq_GtoI = 0.023,-0.031,0.585,0.810 | p_IinG = 1.631,1.770,-0.001 | dist = 16.74 (meters)
+bg = 0.0001,0.0000,0.0002 | ba = -0.0041,0.0012,-0.0039
+[34m[TIME]: 0.0092 seconds total (108.9 hz, 0.50 ms behind)
+[0mq_GtoI = 0.024,-0.025,0.585,0.811 | p_IinG = 1.585,1.750,-0.001 | dist = 16.79 (meters)
+bg = 0.0001,0.0000,0.0002 | ba = -0.0039,0.0010,-0.0037
+[34m[TIME]: 0.0107 seconds total (93.3 hz, 0.50 ms behind)
+[0mq_GtoI = 0.025,-0.022,0.585,0.811 | p_IinG = 1.538,1.726,-0.001 | dist = 16.84 (meters)
+bg = 0.0001,0.0000,0.0002 | ba = -0.0039,0.0009,-0.0039
+[34m[TIME]: 0.0087 seconds total (114.3 hz, 0.50 ms behind)
+[0mq_GtoI = 0.024,-0.026,0.585,0.810 | p_IinG = 1.492,1.700,-0.001 | dist = 16.90 (meters)
+bg = 0.0001,0.0000,0.0001 | ba = -0.0044,0.0009,-0.0048
+[34m[TIME]: 0.0132 seconds total (75.6 hz, 0.50 ms behind)
+[0mq_GtoI = 0.023,-0.030,0.585,0.810 | p_IinG = 1.445,1.670,-0.001 | dist = 16.95 (meters)
+bg = 0.0001,0.0000,0.0001 | ba = -0.0046,0.0009,-0.0048
+[34m[TIME]: 0.0051 seconds total (196.0 hz, 0.50 ms behind)
+[0mq_GtoI = 0.022,-0.029,0.585,0.811 | p_IinG = 1.396,1.636,-0.000 | dist = 17.01 (meters)
+bg = 0.0001,0.0000,0.0001 | ba = -0.0044,0.0007,-0.0044
+[34m[TIME]: 0.0099 seconds total (100.9 hz, 0.50 ms behind)
+[0mq_GtoI = 0.022,-0.023,0.585,0.810 | p_IinG = 1.346,1.599,-0.000 | dist = 17.07 (meters)
+bg = 0.0001,0.0000,0.0001 | ba = -0.0045,0.0004,-0.0041
+[34m[TIME]: 0.0173 seconds total (58.0 hz, 0.50 ms behind)
+[0mq_GtoI = 0.023,-0.021,0.585,0.810 | p_IinG = 1.296,1.559,-0.001 | dist = 17.14 (meters)
+bg = 0.0001,0.0000,0.0001 | ba = -0.0046,0.0003,-0.0039
+[34m[TIME]: 0.0121 seconds total (82.9 hz, 0.50 ms behind)
+[0mq_GtoI = 0.023,-0.023,0.585,0.810 | p_IinG = 1.246,1.516,-0.001 | dist = 17.20 (meters)
+bg = 0.0001,0.0000,0.0001 | ba = -0.0048,0.0002,-0.0040
+[34m[TIME]: 0.0066 seconds total (151.2 hz, 0.50 ms behind)
+[0mq_GtoI = 0.022,-0.025,0.585,0.810 | p_IinG = 1.195,1.470,-0.001 | dist = 17.27 (meters)
+bg = 0.0001,0.0000,0.0001 | ba = -0.0050,0.0002,-0.0037
+[34m[TIME]: 0.0112 seconds total (89.1 hz, 0.50 ms behind)
+[0mq_GtoI = 0.021,-0.024,0.585,0.810 | p_IinG = 1.144,1.421,-0.001 | dist = 17.34 (meters)
+bg = 0.0001,0.0000,0.0001 | ba = -0.0051,-0.0000,-0.0039
+[34m[TIME]: 0.0100 seconds total (99.9 hz, 0.50 ms behind)
+[0mq_GtoI = 0.020,-0.020,0.585,0.810 | p_IinG = 1.092,1.368,-0.001 | dist = 17.42 (meters)
+bg = 0.0001,0.0000,0.0001 | ba = -0.0052,-0.0001,-0.0038
+[34m[TIME]: 0.0062 seconds total (162.4 hz, 0.50 ms behind)
+[0mq_GtoI = 0.019,-0.018,0.585,0.811 | p_IinG = 1.040,1.313,-0.000 | dist = 17.49 (meters)
+bg = 0.0001,0.0000,0.0001 | ba = -0.0054,-0.0002,-0.0044
+[34m[TIME]: 0.0082 seconds total (122.0 hz, 0.50 ms behind)
+[0mq_GtoI = 0.018,-0.021,0.585,0.811 | p_IinG = 0.987,1.256,0.000 | dist = 17.57 (meters)
+bg = 0.0001,0.0000,0.0001 | ba = -0.0056,-0.0003,-0.0052
+[34m[TIME]: 0.0152 seconds total (65.9 hz, 0.50 ms behind)
+[0mq_GtoI = 0.016,-0.023,0.585,0.811 | p_IinG = 0.934,1.196,0.000 | dist = 17.65 (meters)
+bg = 0.0001,0.0000,0.0001 | ba = -0.0057,-0.0003,-0.0052
+[34m[TIME]: 0.0085 seconds total (118.3 hz, 0.50 ms behind)
+[0mq_GtoI = 0.015,-0.019,0.585,0.811 | p_IinG = 0.880,1.133,0.000 | dist = 17.73 (meters)
+bg = 0.0001,0.0000,0.0001 | ba = -0.0056,-0.0006,-0.0046
+[34m[TIME]: 0.0116 seconds total (86.1 hz, 0.50 ms behind)
+[0mq_GtoI = 0.014,-0.013,0.585,0.811 | p_IinG = 0.825,1.068,0.000 | dist = 17.82 (meters)
+bg = 0.0001,0.0000,0.0001 | ba = -0.0056,-0.0007,-0.0046
+[34m[TIME]: 0.0064 seconds total (155.7 hz, 0.50 ms behind)
+[0mq_GtoI = 0.014,-0.012,0.585,0.811 | p_IinG = 0.771,1.001,0.000 | dist = 17.91 (meters)
+bg = 0.0001,0.0000,0.0001 | ba = -0.0056,-0.0007,-0.0051
+[34m[TIME]: 0.0114 seconds total (87.9 hz, 0.50 ms behind)
+[0mq_GtoI = 0.015,-0.017,0.585,0.811 | p_IinG = 0.717,0.932,0.001 | dist = 17.99 (meters)
+bg = 0.0001,0.0000,0.0001 | ba = -0.0057,-0.0007,-0.0054
+[34m[TIME]: 0.0051 seconds total (195.4 hz, 0.50 ms behind)
+[0mq_GtoI = 0.013,-0.020,0.585,0.811 | p_IinG = 0.662,0.861,0.001 | dist = 18.08 (meters)
+bg = 0.0001,0.0000,0.0001 | ba = -0.0056,-0.0008,-0.0056
+[34m[TIME]: 0.0063 seconds total (159.0 hz, 0.50 ms behind)
+[0mq_GtoI = 0.010,-0.015,0.585,0.811 | p_IinG = 0.606,0.788,0.000 | dist = 18.17 (meters)
+bg = 0.0001,0.0000,0.0001 | ba = -0.0056,-0.0010,-0.0052
+[34m[TIME]: 0.0120 seconds total (83.3 hz, 0.50 ms behind)
+[0mq_GtoI = 0.008,-0.005,0.585,0.811 | p_IinG = 0.549,0.714,0.000 | dist = 18.27 (meters)
+bg = 0.0001,0.0000,0.0001 | ba = -0.0056,-0.0011,-0.0049
+[34m[TIME]: 0.0161 seconds total (62.2 hz, 0.50 ms behind)
+[0mq_GtoI = 0.008,-0.003,0.585,0.811 | p_IinG = 0.493,0.638,0.000 | dist = 18.36 (meters)
+bg = 0.0001,0.0000,0.0001 | ba = -0.0059,-0.0010,-0.0053
+[34m[TIME]: 0.0060 seconds total (167.6 hz, 0.50 ms behind)
+[0mq_GtoI = 0.010,-0.012,0.585,0.811 | p_IinG = 0.438,0.562,0.000 | dist = 18.46 (meters)
+bg = 0.0001,-0.0000,0.0001 | ba = -0.0063,-0.0009,-0.0059
+[34m[TIME]: 0.0129 seconds total (77.2 hz, 0.50 ms behind)
+[0mq_GtoI = 0.009,-0.019,0.585,0.811 | p_IinG = 0.382,0.485,-0.001 | dist = 18.55 (meters)
+bg = 0.0001,0.0000,0.0001 | ba = -0.0063,-0.0009,-0.0057
+[34m[TIME]: 0.0057 seconds total (175.1 hz, 0.50 ms behind)
+[0mq_GtoI = 0.004,-0.008,0.585,0.811 | p_IinG = 0.324,0.404,-0.002 | dist = 18.65 (meters)
+bg = 0.0001,0.0000,0.0001 | ba = -0.0062,-0.0012,-0.0041
+[34m[TIME]: 0.0156 seconds total (63.9 hz, 0.50 ms behind)
+[0mq_GtoI = 0.001,0.003,0.585,0.811 | p_IinG = 0.267,0.324,-0.002 | dist = 18.75 (meters)
+bg = 0.0001,0.0000,0.0001 | ba = -0.0063,-0.0012,-0.0041
+[34m[TIME]: 0.0066 seconds total (150.4 hz, 0.50 ms behind)
+[0mq_GtoI = 0.002,0.002,0.585,0.811 | p_IinG = 0.210,0.244,-0.001 | dist = 18.85 (meters)
+bg = 0.0001,0.0000,0.0001 | ba = -0.0064,-0.0009,-0.0053
+[34m[TIME]: 0.0121 seconds total (82.7 hz, 0.50 ms behind)
+[0mq_GtoI = 0.004,-0.009,0.585,0.811 | p_IinG = 0.154,0.165,-0.001 | dist = 18.95 (meters)
+bg = 0.0001,-0.0000,0.0001 | ba = -0.0067,-0.0007,-0.0060
+[34m[TIME]: 0.0111 seconds total (90.1 hz, 0.50 ms behind)
+[0mq_GtoI = 0.003,-0.013,0.585,0.811 | p_IinG = 0.097,0.083,-0.002 | dist = 19.05 (meters)
+bg = 0.0001,0.0000,0.0001 | ba = -0.0067,-0.0009,-0.0052
+[34m[TIME]: 0.0059 seconds total (169.9 hz, 0.50 ms behind)
+[0mq_GtoI = -0.001,-0.001,0.585,0.811 | p_IinG = 0.038,-0.000,-0.002 | dist = 19.15 (meters)
+bg = 0.0001,0.0000,0.0001 | ba = -0.0066,-0.0013,-0.0038
+[34m[TIME]: 0.0098 seconds total (101.8 hz, 0.50 ms behind)
+[0mq_GtoI = -0.004,0.010,0.585,0.811 | p_IinG = -0.020,-0.083,-0.002 | dist = 19.25 (meters)
+bg = 0.0001,0.0000,0.0001 | ba = -0.0066,-0.0013,-0.0039
+[34m[TIME]: 0.0053 seconds total (188.0 hz, 0.50 ms behind)
+[0mq_GtoI = -0.004,0.010,0.585,0.811 | p_IinG = -0.077,-0.163,-0.002 | dist = 19.35 (meters)
+bg = 0.0001,0.0000,0.0001 | ba = -0.0063,-0.0010,-0.0052
+[34m[TIME]: 0.0082 seconds total (122.4 hz, 0.50 ms behind)
+[0mq_GtoI = -0.003,-0.001,0.585,0.811 | p_IinG = -0.132,-0.243,-0.001 | dist = 19.44 (meters)
+bg = 0.0001,-0.0000,0.0001 | ba = -0.0061,-0.0006,-0.0067
+[34m[TIME]: 0.0049 seconds total (202.9 hz, 0.50 ms behind)
+[0mq_GtoI = -0.003,-0.009,0.585,0.811 | p_IinG = -0.189,-0.323,-0.000 | dist = 19.54 (meters)
+bg = 0.0001,-0.0000,0.0001 | ba = -0.0059,-0.0006,-0.0070
+[34m[TIME]: 0.0146 seconds total (68.3 hz, 0.50 ms behind)
+[0mq_GtoI = -0.005,0.001,0.585,0.811 | p_IinG = -0.248,-0.405,-0.001 | dist = 19.64 (meters)
+bg = 0.0001,0.0000,0.0001 | ba = -0.0059,-0.0009,-0.0060
+[34m[TIME]: 0.0062 seconds total (160.8 hz, 0.50 ms behind)
+[0mq_GtoI = -0.009,0.014,0.585,0.811 | p_IinG = -0.306,-0.487,-0.001 | dist = 19.74 (meters)
+bg = 0.0001,0.0000,0.0001 | ba = -0.0057,-0.0011,-0.0056
+[34m[TIME]: 0.0147 seconds total (68.2 hz, 0.50 ms behind)
+[0mq_GtoI = -0.010,0.016,0.585,0.811 | p_IinG = -0.363,-0.566,-0.001 | dist = 19.84 (meters)
+bg = 0.0001,0.0000,0.0001 | ba = -0.0055,-0.0010,-0.0063
+[34m[TIME]: 0.0053 seconds total (189.6 hz, 0.50 ms behind)
+[0mq_GtoI = -0.010,0.006,0.585,0.811 | p_IinG = -0.418,-0.642,-0.001 | dist = 19.93 (meters)
+bg = 0.0001,0.0000,0.0001 | ba = -0.0053,-0.0008,-0.0070
+[34m[TIME]: 0.0090 seconds total (111.5 hz, 0.50 ms behind)
+[0mq_GtoI = -0.020,-0.013,0.585,0.811 | p_IinG = -0.472,-0.719,-0.004 | dist = 20.03 (meters)
+bg = 0.0001,-0.0000,0.0001 | ba = -0.0040,0.0001,-0.0096
+[34m[TIME]: 0.0098 seconds total (102.2 hz, 0.50 ms behind)
+[0mq_GtoI = -0.001,0.015,0.567,0.823 | p_IinG = -0.531,-0.795,-0.031 | dist = 20.13 (meters)
+bg = 0.0001,-0.0000,0.0001 | ba = -0.0033,0.0004,-0.0110
+[34m[TIME]: 0.0104 seconds total (96.4 hz, 0.50 ms behind)
+[0mq_GtoI = 0.008,0.034,0.554,0.832 | p_IinG = -0.593,-0.870,-0.036 | dist = 20.22 (meters)
+bg = 0.0001,0.0000,0.0001 | ba = -0.0033,0.0002,-0.0107
+[34m[TIME]: 0.0054 seconds total (183.7 hz, 0.50 ms behind)
+[0mq_GtoI = 0.020,0.061,0.533,0.843 | p_IinG = -0.648,-0.937,0.005 | dist = 20.33 (meters)
+bg = 0.0001,-0.0000,0.0001 | ba = -0.0047,-0.0001,-0.0093
+[34m[TIME]: 0.0062 seconds total (161.7 hz, 0.50 ms behind)
+[0mq_GtoI = 0.017,0.069,0.520,0.851 | p_IinG = -0.699,-1.005,0.077 | dist = 20.44 (meters)
+bg = 0.0001,-0.0000,0.0001 | ba = -0.0053,-0.0002,-0.0104
+[34m[TIME]: 0.0059 seconds total (169.8 hz, 0.50 ms behind)
+[0mq_GtoI = -0.010,0.034,0.518,0.855 | p_IinG = -0.749,-1.075,0.133 | dist = 20.54 (meters)
+bg = 0.0001,-0.0000,0.0001 | ba = -0.0061,-0.0000,-0.0110
+[34m[TIME]: 0.0057 seconds total (175.5 hz, 0.50 ms behind)
+[0mq_GtoI = -0.032,0.003,0.516,0.856 | p_IinG = -0.791,-1.137,0.157 | dist = 20.63 (meters)
+bg = 0.0000,-0.0000,0.0001 | ba = -0.0069,0.0001,-0.0130
+[34m[TIME]: 0.0066 seconds total (151.9 hz, 0.50 ms behind)
+[0mq_GtoI = -0.075,-0.039,0.515,0.853 | p_IinG = -0.843,-1.207,0.143 | dist = 20.71 (meters)
+bg = 0.0000,0.0000,0.0001 | ba = -0.0082,0.0013,-0.0125
+[34m[TIME]: 0.0044 seconds total (224.8 hz, 0.50 ms behind)
+[0mq_GtoI = -0.083,-0.037,0.513,0.853 | p_IinG = -0.905,-1.275,0.118 | dist = 20.80 (meters)
+bg = 0.0000,0.0000,0.0001 | ba = -0.0087,0.0031,-0.0089
+[34m[TIME]: 0.0065 seconds total (153.2 hz, 0.50 ms behind)
+[0mq_GtoI = -0.035,0.019,0.512,0.858 | p_IinG = -0.964,-1.334,0.057 | dist = 20.91 (meters)
+bg = 0.0001,0.0000,0.0001 | ba = -0.0073,0.0061,-0.0050
+[34m[TIME]: 0.0052 seconds total (194.1 hz, 0.50 ms behind)
+[0mq_GtoI = 0.019,0.079,0.503,0.860 | p_IinG = -1.018,-1.380,-0.026 | dist = 21.02 (meters)
+bg = 0.0001,-0.0001,0.0001 | ba = 0.0004,0.0032,-0.0013
+[34m[TIME]: 0.0077 seconds total (130.1 hz, 0.50 ms behind)
+[0mq_GtoI = 0.011,0.069,0.503,0.862 | p_IinG = -1.063,-1.437,-0.073 | dist = 21.11 (meters)
+bg = 0.0001,-0.0001,0.0001 | ba = 0.0031,0.0034,-0.0012
+[34m[TIME]: 0.0059 seconds total (169.2 hz, 0.50 ms behind)
+[0mq_GtoI = -0.031,-0.003,0.506,0.862 | p_IinG = -1.092,-1.488,-0.076 | dist = 21.17 (meters)
+bg = 0.0001,-0.0001,0.0001 | ba = 0.0011,0.0033,-0.0006
+[34m[TIME]: 0.0058 seconds total (173.8 hz, 0.50 ms behind)
+[0mq_GtoI = -0.060,-0.056,0.506,0.859 | p_IinG = -1.119,-1.537,-0.058 | dist = 21.23 (meters)
+bg = 0.0001,-0.0001,0.0001 | ba = -0.0033,-0.0001,-0.0041
+[34m[TIME]: 0.0077 seconds total (129.2 hz, 0.50 ms behind)
+[0mq_GtoI = -0.058,-0.041,0.505,0.860 | p_IinG = -1.160,-1.587,-0.040 | dist = 21.29 (meters)
+bg = 0.0001,-0.0001,0.0001 | ba = 0.0018,0.0001,-0.0039
+[34m[TIME]: 0.0057 seconds total (176.5 hz, 0.50 ms behind)
+[0mq_GtoI = -0.042,0.005,0.504,0.862 | p_IinG = -1.206,-1.632,-0.028 | dist = 21.35 (meters)
+bg = 0.0001,-0.0001,0.0001 | ba = 0.0066,0.0021,-0.0031
+[34m[TIME]: 0.0051 seconds total (196.6 hz, 0.50 ms behind)
+[0mq_GtoI = -0.041,0.016,0.504,0.863 | p_IinG = -1.251,-1.676,-0.011 | dist = 21.41 (meters)
+bg = 0.0001,-0.0001,0.0001 | ba = 0.0072,0.0030,-0.0062
+[34m[TIME]: 0.0096 seconds total (103.6 hz, 0.50 ms behind)
+[0mq_GtoI = -0.052,-0.006,0.505,0.862 | p_IinG = -1.292,-1.717,-0.007 | dist = 21.47 (meters)
+bg = 0.0001,-0.0001,0.0001 | ba = 0.0033,0.0028,-0.0091
+[34m[TIME]: 0.0067 seconds total (150.0 hz, 0.50 ms behind)
+[0mq_GtoI = -0.060,-0.025,0.505,0.860 | p_IinG = -1.337,-1.753,-0.018 | dist = 21.52 (meters)
+bg = 0.0001,-0.0001,0.0001 | ba = 0.0026,0.0033,-0.0099
+[34m[TIME]: 0.0043 seconds total (234.9 hz, 0.50 ms behind)
+[0mq_GtoI = -0.051,-0.007,0.505,0.862 | p_IinG = -1.387,-1.783,-0.025 | dist = 21.58 (meters)
+bg = 0.0001,-0.0000,0.0001 | ba = 0.0040,0.0056,-0.0095
+[34m[TIME]: 0.0073 seconds total (136.9 hz, 0.50 ms behind)
+[0mq_GtoI = -0.035,0.023,0.504,0.863 | p_IinG = -1.441,-1.809,-0.022 | dist = 21.64 (meters)
+bg = 0.0001,-0.0000,0.0001 | ba = 0.0049,0.0064,-0.0094
+[34m[TIME]: 0.0060 seconds total (165.6 hz, 0.50 ms behind)
+[0mq_GtoI = -0.028,0.025,0.504,0.863 | p_IinG = -1.496,-1.833,-0.016 | dist = 21.70 (meters)
+bg = 0.0001,-0.0000,0.0001 | ba = 0.0049,0.0069,-0.0107
+[34m[TIME]: 0.0085 seconds total (117.5 hz, 0.50 ms behind)
+[0mq_GtoI = -0.032,0.008,0.504,0.863 | p_IinG = -1.554,-1.857,-0.017 | dist = 21.76 (meters)
+bg = 0.0001,-0.0000,0.0001 | ba = 0.0031,0.0070,-0.0115
+[34m[TIME]: 0.0095 seconds total (105.0 hz, 0.50 ms behind)
+[0mq_GtoI = -0.035,0.007,0.504,0.863 | p_IinG = -1.612,-1.877,-0.016 | dist = 21.81 (meters)
+bg = 0.0001,-0.0000,0.0001 | ba = 0.0034,0.0084,-0.0114
+[34m[TIME]: 0.0075 seconds total (133.8 hz, 0.50 ms behind)
+[0mq_GtoI = -0.029,0.036,0.503,0.863 | p_IinG = -1.670,-1.891,-0.012 | dist = 21.87 (meters)
+bg = 0.0001,-0.0000,0.0001 | ba = 0.0048,0.0098,-0.0107
+[34m[TIME]: 0.0069 seconds total (145.6 hz, 0.50 ms behind)
+[0mq_GtoI = -0.019,0.069,0.501,0.862 | p_IinG = -1.727,-1.901,-0.011 | dist = 21.93 (meters)
+bg = 0.0001,-0.0000,0.0001 | ba = 0.0055,0.0106,-0.0102
+[34m[TIME]: 0.0068 seconds total (147.2 hz, 0.50 ms behind)
+[0mq_GtoI = -0.016,0.065,0.501,0.863 | p_IinG = -1.777,-1.906,-0.010 | dist = 21.98 (meters)
+bg = 0.0001,-0.0000,0.0001 | ba = 0.0042,0.0102,-0.0114
+[34m[TIME]: 0.0051 seconds total (196.8 hz, 0.50 ms behind)
+[0mq_GtoI = -0.021,0.036,0.503,0.863 | p_IinG = -1.819,-1.907,-0.008 | dist = 22.03 (meters)
+bg = 0.0000,-0.0000,0.0001 | ba = 0.0009,0.0104,-0.0124
+[34m[TIME]: 0.0203 seconds total (49.3 hz, 0.50 ms behind)
+[0mq_GtoI = -0.027,0.021,0.503,0.863 | p_IinG = -1.863,-1.904,-0.005 | dist = 22.07 (meters)
+bg = 0.0000,-0.0000,0.0001 | ba = 0.0010,0.0108,-0.0123
+[34m[TIME]: 0.0059 seconds total (169.2 hz, 0.50 ms behind)
+[0mq_GtoI = -0.026,0.036,0.503,0.863 | p_IinG = -1.913,-1.901,-0.004 | dist = 22.11 (meters)
+bg = 0.0001,-0.0000,0.0001 | ba = 0.0027,0.0110,-0.0104
+[34m[TIME]: 0.0057 seconds total (176.1 hz, 0.50 ms behind)
+[0mq_GtoI = -0.021,0.056,0.501,0.863 | p_IinG = -1.957,-1.893,-0.009 | dist = 22.16 (meters)
+bg = 0.0001,0.0000,0.0001 | ba = 0.0028,0.0110,-0.0091
+[34m[TIME]: 0.0070 seconds total (143.4 hz, 0.50 ms behind)
+[0mq_GtoI = -0.018,0.051,0.502,0.863 | p_IinG = -1.993,-1.878,-0.013 | dist = 22.20 (meters)
+bg = 0.0001,-0.0000,0.0001 | ba = 0.0017,0.0109,-0.0091
+[34m[TIME]: 0.0086 seconds total (116.6 hz, 0.50 ms behind)
+[0mq_GtoI = -0.021,0.033,0.502,0.864 | p_IinG = -2.023,-1.859,-0.012 | dist = 22.24 (meters)
+bg = 0.0001,-0.0000,0.0001 | ba = 0.0005,0.0115,-0.0094
+[34m[TIME]: 0.0187 seconds total (53.4 hz, 0.50 ms behind)
+[0mq_GtoI = -0.027,0.022,0.503,0.864 | p_IinG = -2.056,-1.838,-0.009 | dist = 22.28 (meters)
+bg = 0.0001,0.0000,0.0001 | ba = 0.0009,0.0117,-0.0094
+[34m[TIME]: 0.0076 seconds total (130.8 hz, 0.50 ms behind)
+[0mq_GtoI = -0.031,0.026,0.503,0.864 | p_IinG = -2.091,-1.815,-0.008 | dist = 22.32 (meters)
+bg = 0.0001,0.0000,0.0001 | ba = 0.0013,0.0117,-0.0085
+[34m[TIME]: 0.0068 seconds total (146.9 hz, 0.50 ms behind)
+[0mq_GtoI = -0.029,0.033,0.502,0.864 | p_IinG = -2.123,-1.788,-0.008 | dist = 22.36 (meters)
+bg = 0.0001,0.0000,0.0001 | ba = 0.0014,0.0116,-0.0081
+[34m[TIME]: 0.0094 seconds total (105.9 hz, 0.50 ms behind)
+[0mq_GtoI = -0.024,0.029,0.502,0.864 | p_IinG = -2.153,-1.756,-0.007 | dist = 22.40 (meters)
+bg = 0.0001,0.0000,0.0001 | ba = 0.0016,0.0111,-0.0081
+[34m[TIME]: 0.0125 seconds total (79.8 hz, 0.50 ms behind)
+[0mq_GtoI = -0.022,0.021,0.503,0.864 | p_IinG = -2.180,-1.721,-0.006 | dist = 22.45 (meters)
+bg = 0.0001,0.0000,0.0001 | ba = 0.0016,0.0115,-0.0079
+[34m[TIME]: 0.0135 seconds total (73.8 hz, 0.50 ms behind)
+[0mq_GtoI = -0.024,0.016,0.503,0.864 | p_IinG = -2.208,-1.683,-0.005 | dist = 22.49 (meters)
+bg = 0.0001,0.0000,0.0001 | ba = 0.0020,0.0118,-0.0078
+[34m[TIME]: 0.0067 seconds total (149.1 hz, 0.50 ms behind)
+[0mq_GtoI = -0.029,0.021,0.503,0.864 | p_IinG = -2.235,-1.643,-0.005 | dist = 22.54 (meters)
+bg = 0.0001,0.0000,0.0001 | ba = 0.0026,0.0118,-0.0073
+[34m[TIME]: 0.0075 seconds total (133.7 hz, 0.50 ms behind)
+[0mq_GtoI = -0.029,0.024,0.502,0.864 | p_IinG = -2.262,-1.599,-0.004 | dist = 22.59 (meters)
+bg = 0.0001,0.0000,0.0001 | ba = 0.0025,0.0116,-0.0067
+[34m[TIME]: 0.0061 seconds total (164.6 hz, 0.50 ms behind)
+[0mq_GtoI = -0.023,0.022,0.502,0.864 | p_IinG = -2.287,-1.551,-0.004 | dist = 22.65 (meters)
+bg = 0.0001,0.0000,0.0001 | ba = 0.0023,0.0113,-0.0063
+[34m[TIME]: 0.0125 seconds total (79.9 hz, 0.50 ms behind)
+[0mq_GtoI = -0.018,0.018,0.503,0.864 | p_IinG = -2.312,-1.501,-0.004 | dist = 22.70 (meters)
+bg = 0.0001,0.0000,0.0001 | ba = 0.0023,0.0113,-0.0061
+[34m[TIME]: 0.0095 seconds total (105.0 hz, 0.50 ms behind)
+[0mq_GtoI = -0.017,0.018,0.503,0.864 | p_IinG = -2.336,-1.449,-0.003 | dist = 22.76 (meters)
+bg = 0.0001,0.0000,0.0001 | ba = 0.0026,0.0113,-0.0064
+[34m[TIME]: 0.0081 seconds total (123.9 hz, 0.50 ms behind)
+[0mq_GtoI = -0.020,0.021,0.502,0.864 | p_IinG = -2.359,-1.394,-0.003 | dist = 22.82 (meters)
+bg = 0.0001,0.0001,0.0001 | ba = 0.0032,0.0114,-0.0070
+[34m[TIME]: 0.0117 seconds total (85.8 hz, 0.50 ms behind)
+[0mq_GtoI = -0.021,0.025,0.502,0.864 | p_IinG = -2.382,-1.337,-0.002 | dist = 22.88 (meters)
+bg = 0.0001,0.0001,0.0001 | ba = 0.0033,0.0113,-0.0067
+[34m[TIME]: 0.0086 seconds total (115.7 hz, 0.50 ms behind)
+[0mq_GtoI = -0.017,0.025,0.502,0.864 | p_IinG = -2.403,-1.276,-0.002 | dist = 22.95 (meters)
+bg = 0.0001,0.0001,0.0001 | ba = 0.0031,0.0112,-0.0063
+[34m[TIME]: 0.0077 seconds total (130.7 hz, 0.50 ms behind)
+[0mq_GtoI = -0.010,0.021,0.502,0.864 | p_IinG = -2.423,-1.213,-0.002 | dist = 23.01 (meters)
+bg = 0.0001,0.0001,0.0001 | ba = 0.0029,0.0113,-0.0060
+[34m[TIME]: 0.0061 seconds total (162.7 hz, 0.50 ms behind)
+[0mq_GtoI = -0.009,0.019,0.502,0.864 | p_IinG = -2.441,-1.149,-0.001 | dist = 23.08 (meters)
+bg = 0.0001,0.0001,0.0001 | ba = 0.0033,0.0115,-0.0062
+[34m[TIME]: 0.0162 seconds total (61.8 hz, 0.50 ms behind)
+[0mq_GtoI = -0.015,0.022,0.502,0.864 | p_IinG = -2.458,-1.084,-0.001 | dist = 23.15 (meters)
+bg = 0.0001,0.0001,0.0001 | ba = 0.0036,0.0117,-0.0066
+[34m[TIME]: 0.0078 seconds total (128.2 hz, 0.50 ms behind)
+[0mq_GtoI = -0.017,0.025,0.502,0.864 | p_IinG = -2.474,-1.015,-0.001 | dist = 23.22 (meters)
+bg = 0.0001,0.0001,0.0001 | ba = 0.0037,0.0117,-0.0065
+[34m[TIME]: 0.0055 seconds total (183.1 hz, 0.50 ms behind)
+[0mq_GtoI = -0.013,0.023,0.502,0.864 | p_IinG = -2.490,-0.944,-0.001 | dist = 23.29 (meters)
+bg = 0.0001,0.0001,0.0001 | ba = 0.0035,0.0117,-0.0061
+[34m[TIME]: 0.0084 seconds total (118.4 hz, 0.50 ms behind)
+[0mq_GtoI = -0.005,0.019,0.502,0.864 | p_IinG = -2.503,-0.871,-0.001 | dist = 23.36 (meters)
+bg = 0.0001,0.0001,0.0001 | ba = 0.0036,0.0119,-0.0056
+[34m[TIME]: 0.0052 seconds total (193.8 hz, 0.50 ms behind)
+[0mq_GtoI = -0.003,0.018,0.502,0.865 | p_IinG = -2.515,-0.797,-0.001 | dist = 23.44 (meters)
+bg = 0.0001,0.0001,0.0001 | ba = 0.0040,0.0121,-0.0054
+[34m[TIME]: 0.0180 seconds total (55.4 hz, 0.50 ms behind)
+[0mq_GtoI = -0.008,0.020,0.502,0.864 | p_IinG = -2.525,-0.722,-0.001 | dist = 23.52 (meters)
+bg = 0.0001,0.0001,0.0001 | ba = 0.0042,0.0123,-0.0061
+[34m[TIME]: 0.0064 seconds total (155.7 hz, 0.50 ms behind)
+[0mq_GtoI = -0.012,0.021,0.502,0.864 | p_IinG = -2.534,-0.646,-0.000 | dist = 23.59 (meters)
+bg = 0.0000,0.0001,0.0001 | ba = 0.0041,0.0124,-0.0066
+[34m[TIME]: 0.0051 seconds total (196.9 hz, 0.50 ms behind)
+[0mq_GtoI = -0.006,0.016,0.502,0.864 | p_IinG = -2.542,-0.566,0.000 | dist = 23.67 (meters)
+bg = 0.0000,0.0001,0.0001 | ba = 0.0036,0.0125,-0.0066
+[34m[TIME]: 0.0154 seconds total (64.8 hz, 0.50 ms behind)
+[0mq_GtoI = 0.001,0.011,0.502,0.865 | p_IinG = -2.549,-0.486,0.000 | dist = 23.75 (meters)
+bg = 0.0000,0.0001,0.0001 | ba = 0.0036,0.0125,-0.0065
+[34m[TIME]: 0.0172 seconds total (58.3 hz, 0.50 ms behind)
+[0mq_GtoI = 0.003,0.012,0.502,0.865 | p_IinG = -2.554,-0.406,0.000 | dist = 23.83 (meters)
+bg = 0.0000,0.0001,0.0001 | ba = 0.0038,0.0125,-0.0072
+[34m[TIME]: 0.0053 seconds total (188.7 hz, 0.50 ms behind)
+[0mq_GtoI = -0.002,0.016,0.502,0.865 | p_IinG = -2.558,-0.326,0.001 | dist = 23.91 (meters)
+bg = 0.0000,0.0001,0.0001 | ba = 0.0039,0.0124,-0.0080
+[34m[TIME]: 0.0163 seconds total (61.5 hz, 0.50 ms behind)
+[0mq_GtoI = -0.005,0.016,0.502,0.865 | p_IinG = -2.562,-0.245,0.000 | dist = 23.99 (meters)
+bg = 0.0000,0.0001,0.0001 | ba = 0.0037,0.0124,-0.0078
+[34m[TIME]: 0.0070 seconds total (142.3 hz, 0.50 ms behind)
+[0mq_GtoI = 0.003,0.010,0.502,0.865 | p_IinG = -2.564,-0.162,0.000 | dist = 24.08 (meters)
+bg = 0.0000,0.0001,0.0001 | ba = 0.0036,0.0126,-0.0069
+[34m[TIME]: 0.0076 seconds total (131.2 hz, 0.50 ms behind)
+[0mq_GtoI = 0.010,0.006,0.502,0.865 | p_IinG = -2.565,-0.079,-0.000 | dist = 24.16 (meters)
+bg = 0.0000,0.0001,0.0001 | ba = 0.0035,0.0128,-0.0065
+[34m[TIME]: 0.0128 seconds total (78.0 hz, 0.50 ms behind)
+[0mq_GtoI = 0.009,0.008,0.502,0.865 | p_IinG = -2.565,0.002,-0.000 | dist = 24.24 (meters)
+bg = 0.0000,0.0001,0.0001 | ba = 0.0038,0.0128,-0.0067
+[34m[TIME]: 0.0059 seconds total (169.4 hz, 0.50 ms behind)
+[0mq_GtoI = 0.004,0.012,0.502,0.865 | p_IinG = -2.562,0.083,-0.000 | dist = 24.32 (meters)
+bg = 0.0000,0.0001,0.0001 | ba = 0.0041,0.0128,-0.0070
+[34m[TIME]: 0.0164 seconds total (61.0 hz, 0.50 ms behind)
+[0mq_GtoI = 0.002,0.013,0.502,0.865 | p_IinG = -2.560,0.165,-0.001 | dist = 24.40 (meters)
+bg = 0.0000,0.0001,0.0001 | ba = 0.0041,0.0131,-0.0063
+[34m[TIME]: 0.0067 seconds total (149.1 hz, 0.50 ms behind)
+[0mq_GtoI = 0.008,0.007,0.502,0.865 | p_IinG = -2.556,0.247,-0.001 | dist = 24.49 (meters)
+bg = 0.0000,0.0001,0.0001 | ba = 0.0041,0.0134,-0.0057
+[34m[TIME]: 0.0054 seconds total (184.0 hz, 0.50 ms behind)
+[0mq_GtoI = 0.016,0.002,0.502,0.865 | p_IinG = -2.551,0.329,-0.001 | dist = 24.57 (meters)
+bg = 0.0000,0.0001,0.0001 | ba = 0.0041,0.0135,-0.0054
+[34m[TIME]: 0.0054 seconds total (186.2 hz, 0.50 ms behind)
+[0mq_GtoI = 0.018,0.002,0.502,0.865 | p_IinG = -2.545,0.410,-0.001 | dist = 24.65 (meters)
+bg = 0.0000,0.0000,0.0001 | ba = 0.0040,0.0136,-0.0055
+[34m[TIME]: 0.0200 seconds total (50.0 hz, 0.50 ms behind)
+[0mq_GtoI = 0.013,0.007,0.502,0.865 | p_IinG = -2.537,0.488,-0.000 | dist = 24.73 (meters)
+bg = 0.0000,0.0001,0.0001 | ba = 0.0041,0.0134,-0.0062
+[34m[TIME]: 0.0069 seconds total (145.5 hz, 0.50 ms behind)
+[0mq_GtoI = 0.009,0.010,0.502,0.865 | p_IinG = -2.528,0.566,-0.000 | dist = 24.81 (meters)
+bg = 0.0000,0.0001,0.0001 | ba = 0.0041,0.0134,-0.0062
+[34m[TIME]: 0.0203 seconds total (49.3 hz, 0.50 ms behind)
+[0mq_GtoI = 0.015,0.005,0.502,0.865 | p_IinG = -2.519,0.645,-0.001 | dist = 24.89 (meters)
+bg = 0.0000,0.0000,0.0001 | ba = 0.0039,0.0137,-0.0054
+[34m[TIME]: 0.0101 seconds total (98.6 hz, 0.50 ms behind)
+[0mq_GtoI = 0.023,-0.002,0.502,0.865 | p_IinG = -2.508,0.722,-0.001 | dist = 24.96 (meters)
+bg = 0.0000,0.0000,0.0001 | ba = 0.0038,0.0137,-0.0052
+[34m[TIME]: 0.0053 seconds total (189.7 hz, 0.50 ms behind)
+[0mq_GtoI = 0.024,-0.001,0.502,0.865 | p_IinG = -2.495,0.796,-0.001 | dist = 25.04 (meters)
+bg = 0.0000,0.0001,0.0001 | ba = 0.0039,0.0135,-0.0057
+[34m[TIME]: 0.0095 seconds total (105.6 hz, 0.50 ms behind)
+[0mq_GtoI = 0.020,0.004,0.502,0.865 | p_IinG = -2.482,0.867,-0.001 | dist = 25.11 (meters)
+bg = 0.0000,0.0001,0.0001 | ba = 0.0038,0.0131,-0.0067
+[34m[TIME]: 0.0102 seconds total (97.6 hz, 0.50 ms behind)
+[0mq_GtoI = 0.016,0.007,0.502,0.865 | p_IinG = -2.467,0.938,-0.001 | dist = 25.18 (meters)
+bg = 0.0000,0.0001,0.0001 | ba = 0.0037,0.0132,-0.0065
+[34m[TIME]: 0.0067 seconds total (148.9 hz, 0.50 ms behind)
+[0mq_GtoI = 0.019,0.002,0.502,0.865 | p_IinG = -2.452,1.010,-0.001 | dist = 25.26 (meters)
+bg = 0.0000,0.0000,0.0001 | ba = 0.0035,0.0134,-0.0059
+[34m[TIME]: 0.0102 seconds total (97.7 hz, 0.50 ms behind)
+[0mq_GtoI = 0.028,-0.006,0.502,0.865 | p_IinG = -2.435,1.080,-0.001 | dist = 25.33 (meters)
+bg = 0.0000,0.0000,0.0001 | ba = 0.0032,0.0135,-0.0055
+[34m[TIME]: 0.0064 seconds total (155.3 hz, 0.50 ms behind)
+[0mq_GtoI = 0.032,-0.008,0.502,0.864 | p_IinG = -2.417,1.145,-0.001 | dist = 25.40 (meters)
+bg = 0.0000,0.0000,0.0001 | ba = 0.0029,0.0131,-0.0063
+[34m[TIME]: 0.0113 seconds total (88.7 hz, 0.50 ms behind)
+[0mq_GtoI = 0.029,-0.001,0.502,0.864 | p_IinG = -2.397,1.206,-0.000 | dist = 25.46 (meters)
+bg = 0.0000,0.0001,0.0001 | ba = 0.0030,0.0127,-0.0072
+[34m[TIME]: 0.0125 seconds total (80.2 hz, 0.50 ms behind)
+[0mq_GtoI = 0.023,0.004,0.502,0.864 | p_IinG = -2.376,1.265,-0.001 | dist = 25.52 (meters)
+bg = 0.0000,0.0001,0.0001 | ba = 0.0030,0.0129,-0.0074
+[34m[TIME]: 0.0100 seconds total (100.3 hz, 0.50 ms behind)
+[0mq_GtoI = 0.024,-0.001,0.502,0.865 | p_IinG = -2.354,1.326,-0.001 | dist = 25.59 (meters)
+bg = 0.0000,0.0000,0.0001 | ba = 0.0030,0.0135,-0.0063
+[34m[TIME]: 0.0064 seconds total (157.3 hz, 0.50 ms behind)
+[0mq_GtoI = 0.028,-0.010,0.502,0.864 | p_IinG = -2.331,1.384,-0.001 | dist = 25.65 (meters)
+bg = 0.0000,0.0000,0.0001 | ba = 0.0028,0.0138,-0.0055
+[34m[TIME]: 0.0109 seconds total (91.3 hz, 0.50 ms behind)
+[0mq_GtoI = 0.032,-0.012,0.502,0.864 | p_IinG = -2.307,1.437,-0.001 | dist = 25.71 (meters)
+bg = 0.0000,0.0000,0.0001 | ba = 0.0027,0.0136,-0.0056
+[34m[TIME]: 0.0083 seconds total (121.1 hz, 0.50 ms behind)
+[0mq_GtoI = 0.033,-0.006,0.502,0.864 | p_IinG = -2.283,1.486,-0.002 | dist = 25.76 (meters)
+bg = 0.0000,0.0000,0.0001 | ba = 0.0027,0.0133,-0.0059
+[34m[TIME]: 0.0131 seconds total (76.3 hz, 0.50 ms behind)
+[0mq_GtoI = 0.032,-0.001,0.502,0.864 | p_IinG = -2.257,1.534,-0.002 | dist = 25.82 (meters)
+bg = 0.0000,0.0000,0.0001 | ba = 0.0027,0.0133,-0.0056
+[34m[TIME]: 0.0057 seconds total (176.8 hz, 0.50 ms behind)
+[0mq_GtoI = 0.032,-0.003,0.502,0.864 | p_IinG = -2.230,1.579,-0.002 | dist = 25.87 (meters)
+bg = 0.0000,0.0000,0.0001 | ba = 0.0025,0.0136,-0.0052
+[34m[TIME]: 0.0130 seconds total (76.7 hz, 0.50 ms behind)
+[0mq_GtoI = 0.033,-0.009,0.502,0.864 | p_IinG = -2.201,1.622,-0.002 | dist = 25.92 (meters)
+bg = 0.0000,0.0000,0.0001 | ba = 0.0024,0.0138,-0.0047
+[34m[TIME]: 0.0073 seconds total (137.8 hz, 0.50 ms behind)
+[0mq_GtoI = 0.034,-0.012,0.502,0.864 | p_IinG = -2.171,1.661,-0.002 | dist = 25.97 (meters)
+bg = 0.0000,0.0000,0.0001 | ba = 0.0022,0.0137,-0.0047
+[34m[TIME]: 0.0099 seconds total (101.5 hz, 0.50 ms behind)
+[0mq_GtoI = 0.036,-0.010,0.502,0.864 | p_IinG = -2.141,1.696,-0.002 | dist = 26.01 (meters)
+bg = 0.0000,0.0000,0.0001 | ba = 0.0018,0.0134,-0.0050
+[34m[TIME]: 0.0129 seconds total (77.7 hz, 0.50 ms behind)
+[0mq_GtoI = 0.036,-0.007,0.502,0.864 | p_IinG = -2.109,1.727,-0.001 | dist = 26.06 (meters)
+bg = 0.0000,0.0000,0.0001 | ba = 0.0018,0.0134,-0.0050
+[34m[TIME]: 0.0064 seconds total (156.3 hz, 0.50 ms behind)
+[0mq_GtoI = 0.035,-0.009,0.502,0.864 | p_IinG = -2.076,1.755,-0.001 | dist = 26.10 (meters)
+bg = 0.0000,0.0000,0.0001 | ba = 0.0017,0.0136,-0.0049
+[34m[TIME]: 0.0073 seconds total (137.0 hz, 0.50 ms behind)
+[0mq_GtoI = 0.034,-0.012,0.502,0.864 | p_IinG = -2.042,1.780,-0.001 | dist = 26.14 (meters)
+bg = 0.0000,0.0000,0.0001 | ba = 0.0014,0.0135,-0.0051
+[34m[TIME]: 0.0179 seconds total (55.9 hz, 0.50 ms behind)
+[0mq_GtoI = 0.034,-0.013,0.502,0.864 | p_IinG = -2.007,1.801,-0.001 | dist = 26.18 (meters)
+bg = 0.0000,0.0000,0.0001 | ba = 0.0013,0.0134,-0.0053
+[34m[TIME]: 0.0059 seconds total (168.4 hz, 0.50 ms behind)
+[0mq_GtoI = 0.037,-0.010,0.502,0.864 | p_IinG = -1.972,1.818,-0.001 | dist = 26.22 (meters)
+bg = 0.0000,0.0000,0.0001 | ba = 0.0012,0.0132,-0.0055
+[34m[TIME]: 0.0056 seconds total (177.1 hz, 0.50 ms behind)
+[0mq_GtoI = 0.038,-0.008,0.502,0.864 | p_IinG = -1.935,1.831,-0.001 | dist = 26.26 (meters)
+bg = 0.0000,0.0000,0.0001 | ba = 0.0015,0.0131,-0.0050
+[34m[TIME]: 0.0149 seconds total (67.2 hz, 0.50 ms behind)
+[0mq_GtoI = 0.037,-0.009,0.502,0.864 | p_IinG = -1.897,1.841,-0.001 | dist = 26.30 (meters)
+bg = 0.0000,0.0000,0.0001 | ba = 0.0016,0.0135,-0.0046
+[34m[TIME]: 0.0083 seconds total (121.2 hz, 0.50 ms behind)
+[0mq_GtoI = 0.033,-0.013,0.502,0.864 | p_IinG = -1.858,1.847,-0.001 | dist = 26.34 (meters)
+bg = 0.0000,0.0000,0.0001 | ba = 0.0017,0.0136,-0.0043
+[34m[TIME]: 0.0069 seconds total (145.3 hz, 0.50 ms behind)
+[0mq_GtoI = 0.032,-0.014,0.502,0.864 | p_IinG = -1.818,1.850,-0.001 | dist = 26.38 (meters)
+bg = 0.0000,0.0000,0.0001 | ba = 0.0017,0.0136,-0.0041
+[34m[TIME]: 0.0159 seconds total (62.9 hz, 0.50 ms behind)
+[0mq_GtoI = 0.036,-0.011,0.502,0.864 | p_IinG = -1.779,1.850,-0.001 | dist = 26.42 (meters)
+bg = 0.0000,0.0000,0.0001 | ba = 0.0017,0.0133,-0.0041
+[34m[TIME]: 0.0058 seconds total (172.7 hz, 0.50 ms behind)
+[0mq_GtoI = 0.041,-0.009,0.502,0.864 | p_IinG = -1.738,1.846,-0.002 | dist = 26.46 (meters)
+bg = 0.0000,0.0000,0.0001 | ba = 0.0017,0.0133,-0.0040
+[34m[TIME]: 0.0111 seconds total (90.2 hz, 0.50 ms behind)
+[0mq_GtoI = 0.039,-0.011,0.502,0.864 | p_IinG = -1.696,1.837,-0.002 | dist = 26.50 (meters)
+bg = 0.0000,0.0000,0.0001 | ba = 0.0020,0.0137,-0.0037
+[34m[TIME]: 0.0153 seconds total (65.2 hz, 0.50 ms behind)
+[0mq_GtoI = 0.032,-0.014,0.502,0.864 | p_IinG = -1.652,1.824,-0.002 | dist = 26.55 (meters)
+bg = 0.0000,0.0000,0.0001 | ba = 0.0023,0.0139,-0.0037
+[34m[TIME]: 0.0079 seconds total (127.1 hz, 0.50 ms behind)
+[0mq_GtoI = 0.028,-0.015,0.502,0.864 | p_IinG = -1.609,1.809,-0.002 | dist = 26.59 (meters)
+bg = 0.0000,0.0000,0.0001 | ba = 0.0028,0.0140,-0.0034
+[34m[TIME]: 0.0099 seconds total (101.2 hz, 0.50 ms behind)
+[0mq_GtoI = 0.033,-0.011,0.502,0.864 | p_IinG = -1.565,1.790,-0.002 | dist = 26.64 (meters)
+bg = 0.0000,0.0000,0.0001 | ba = 0.0026,0.0135,-0.0039
+[34m[TIME]: 0.0130 seconds total (77.2 hz, 0.50 ms behind)
+[0mq_GtoI = 0.039,-0.008,0.502,0.864 | p_IinG = -1.521,1.768,-0.002 | dist = 26.69 (meters)
+bg = 0.0000,0.0000,0.0001 | ba = 0.0025,0.0134,-0.0040
+[34m[TIME]: 0.0075 seconds total (133.8 hz, 0.50 ms behind)
+[0mq_GtoI = 0.038,-0.009,0.502,0.864 | p_IinG = -1.475,1.742,-0.002 | dist = 26.74 (meters)
+bg = 0.0000,0.0000,0.0001 | ba = 0.0026,0.0136,-0.0035
+[34m[TIME]: 0.0112 seconds total (89.3 hz, 0.50 ms behind)
+[0mq_GtoI = 0.028,-0.013,0.502,0.864 | p_IinG = -1.427,1.713,-0.002 | dist = 26.80 (meters)
+bg = 0.0000,0.0000,0.0001 | ba = 0.0028,0.0139,-0.0035
+[34m[TIME]: 0.0124 seconds total (80.8 hz, 0.50 ms behind)
+[0mq_GtoI = 0.022,-0.015,0.502,0.865 | p_IinG = -1.379,1.681,-0.002 | dist = 26.86 (meters)
+bg = 0.0000,0.0000,0.0001 | ba = 0.0026,0.0139,-0.0037
+[34m[TIME]: 0.0115 seconds total (87.1 hz, 0.50 ms behind)
+[0mq_GtoI = 0.029,-0.012,0.502,0.864 | p_IinG = -1.332,1.646,-0.001 | dist = 26.92 (meters)
+bg = 0.0000,0.0000,0.0001 | ba = 0.0019,0.0134,-0.0041
+[34m[TIME]: 0.0077 seconds total (129.8 hz, 0.50 ms behind)
+[0mq_GtoI = 0.037,-0.009,0.502,0.864 | p_IinG = -1.285,1.608,-0.001 | dist = 26.98 (meters)
+bg = 0.0000,0.0000,0.0001 | ba = 0.0013,0.0131,-0.0043
+[34m[TIME]: 0.0106 seconds total (94.7 hz, 0.50 ms behind)
+[0mq_GtoI = 0.037,-0.009,0.502,0.864 | p_IinG = -1.235,1.566,-0.001 | dist = 27.04 (meters)
+bg = 0.0000,0.0000,0.0001 | ba = 0.0013,0.0132,-0.0040
+[34m[TIME]: 0.0109 seconds total (91.4 hz, 0.50 ms behind)
+[0mq_GtoI = 0.026,-0.012,0.502,0.864 | p_IinG = -1.184,1.520,-0.001 | dist = 27.11 (meters)
+bg = 0.0000,0.0000,0.0001 | ba = 0.0017,0.0136,-0.0035
+[34m[TIME]: 0.0098 seconds total (102.0 hz, 0.50 ms behind)
+[0mq_GtoI = 0.020,-0.013,0.502,0.865 | p_IinG = -1.133,1.472,-0.002 | dist = 27.18 (meters)
+bg = 0.0000,0.0000,0.0001 | ba = 0.0020,0.0136,-0.0034
+[34m[TIME]: 0.0120 seconds total (83.4 hz, 0.50 ms behind)
+[0m

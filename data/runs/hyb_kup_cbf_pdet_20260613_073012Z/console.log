@@ -1,0 +1,36 @@
+/usr/local/lib/python3.10/dist-packages/matplotlib/projections/__init__.py:63: UserWarning: Unable to import Axes3D. This may be due to multiple versions of Matplotlib being installed (e.g. as a system package and as a pip package). As a result, the 3D projection is not available.
+  warnings.warn("Unable to import Axes3D. This may be due to multiple versions of "
+Code reuse possible, skipping code generation.
+acados was compiled without OpenMP.
+[acados] solver es_hpc_cosim_clf_hcbf (cached)
+Code reuse possible, skipping code generation.
+acados was compiled without OpenMP.
+[acados] solver es_hpc_cosim_slk_clf (cached)
+[cosim] t=0.0 [boot] odom=0 
+[cosim] t=2.0 [boot] odom=0 
+[cosim] t=4.0 [boot] odom=81 
+[cosim] t=6.0 [boot] odom=281 
+[cosim] t=8.0 HANDOFF: frame aligned (dpsi=180.4 deg), NMPC takes over
+[cosim] t=8.0 [CLOSED] odom=481 track=0.57cm est=0.00cm
+[cosim] t=10.0 [CLOSED] odom=681 track=3.73cm est=3.42cm
+[cosim] t=12.0 [CLOSED] odom=881 track=7.17cm est=6.74cm
+[cosim] t=14.0 [CLOSED] odom=1081 track=8.30cm est=8.57cm
+[cosim] t=16.0 [CLOSED] odom=1281 track=6.15cm est=6.71cm
+[cosim] t=18.0 [CLOSED] odom=1481 track=3.53cm est=4.08cm
+[cosim] t=20.0 [CLOSED] odom=1681 track=5.06cm est=5.13cm
+[cosim] t=22.0 [CLOSED] odom=1881 track=8.76cm est=7.72cm
+[cosim] t=24.0 KICK-UP: payload vz += 2.5 m/s
+[cosim] t=24.0 [CLOSED] odom=2081 track=9.15cm est=8.46cm
+[cosim] t=24.00 MODE: taut->SLACK
+[cosim] t=24.05 CTRL: slack NMPC takes over
+[cosim] t=24.15 CTRL: taut NMPC takes over
+[cosim] t=24.52 MODE: slack->TAUT (impact reset)
+[cosim] t=26.0 [CLOSED] odom=2280 track=39.05cm est=37.31cm
+[cosim] t=28.0 [CLOSED] odom=2480 track=27.73cm est=24.81cm
+[cosim] t=30.0 [CLOSED] odom=2680 track=22.97cm est=25.36cm
+[cosim] DONE. odom=2835 | NMPC fails 0/480 | payload detected 678/686 frames
+[cosim] HYBRID plant: 2 mode switches | 0.51 s slack
+[cosim] KICK window (24-27s): detection misses=8, max track err=0.512 m  [cbf=True]
+[cosim] log -> /src/runs/hyb_kup_cbf_pdet_20260613_073012Z/log.csv
+[cosim] CLOSED LOOP (post-settle): payload tracking RMSE=0.194 m | quad est err RMSE=0.181 m
+[cosim] run dir -> /src/runs/hyb_kup_cbf_pdet_20260613_073012Z (meta.json, run.md)

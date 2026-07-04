@@ -1,0 +1,30 @@
+[cosim] t=0.0 [boot] odom=0 
+[cosim] t=2.0 [boot] odom=0 
+[cosim] t=4.0 [boot] odom=83 
+[cosim] t=6.0 [boot] odom=283 
+[cosim] t=8.0 HANDOFF: frame aligned (dpsi=180.2 deg), NMPC takes over
+
+******************************************************************************
+This program contains Ipopt, a library for large-scale nonlinear optimization.
+ Ipopt is released as open source code under the Eclipse Public License (EPL).
+         For more information visit https://github.com/coin-or/Ipopt
+******************************************************************************
+
+[cosim] t=8.0 [CLOSED] odom=483 track=0.57cm est=0.57cm
+[cosim] t=10.0 [CLOSED] odom=683 track=2.32cm est=3.08cm
+[cosim] t=12.0 [CLOSED] odom=883 track=6.95cm est=6.98cm
+[cosim] t=14.0 [CLOSED] odom=1083 track=7.69cm est=7.40cm
+[cosim] t=16.0 [CLOSED] odom=1283 track=5.49cm est=5.21cm
+[cosim] t=18.0 [CLOSED] odom=1483 track=4.32cm est=3.88cm
+[cosim] t=20.0 [CLOSED] odom=1683 track=5.46cm est=5.06cm
+[cosim] t=22.0 [CLOSED] odom=1883 track=7.97cm est=7.52cm
+[cosim] t=24.0 KICK: payload vx += 1.8 m/s
+[cosim] t=24.0 [CLOSED] odom=2083 track=7.51cm est=7.50cm
+[cosim] t=26.0 [CLOSED] odom=2283 track=2.79cm est=1.44cm
+[cosim] t=28.0 [CLOSED] odom=2483 track=3.96cm est=3.82cm
+[cosim] t=30.0 [CLOSED] odom=2683 track=7.65cm est=6.61cm
+[cosim] DONE. odom=2882 | NMPC fails 0/480 | payload detected 683/686 frames
+[cosim] KICK window (24-27s): detection misses=3, max track err=0.391 m  [cbf=False]
+[cosim] log -> /src/runs/kick_nocbf_legacy_20260611_145024Z/log.csv
+[cosim] CLOSED LOOP (post-settle): payload tracking RMSE=0.085 m | quad est err RMSE=0.063 m
+[cosim] run dir -> /src/runs/kick_nocbf_legacy_20260611_145024Z (meta.json, run.md)

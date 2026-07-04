@@ -1,0 +1,43 @@
+# Phase-3B closed-loop image: OpenVINS (esvio:humble) + headless MuJoCo render (OSMesa)
+# + CasADi/SciPy so the es_hpc_mpc NMPC + plant run as an rclpy node alongside OpenVINS.
+# The es_hpc_mpc package is mounted at runtime (PYTHONPATH=/pkg), not baked in.
+FROM esvio:humble
+
+RUN apt-get update -qq \
+ && apt-get install -y -qq --no-install-recommends libosmesa6 libgl1-mesa-glx libglfw3 \
+ && rm -rf /var/lib/apt/lists/*
+
+RUN pip install --no-cache-dir casadi==3.7.2 scipy mujoco==3.1.6 pillow
+
+ENV MUJOCO_GL=osmesa
+ENV PYTHONPATH=/pkg
+
+# --- acados v0.5.4 (fast embedded NMPC: SQP + HPIPM; node option --solver acados).
+# Generated solver code is compiled at first use into /src/.acados_cache (mounted
+# volume), so the toolchain must stay in the image.
+RUN apt-get update -qq \
+ && apt-get install -y -qq --no-install-recommends build-essential cmake curl ca-certificates \
+ && rm -rf /var/lib/apt/lists/*
+
+RUN git clone --depth 1 --branch v0.5.4 https://github.com/acados/acados.git /opt/acados \
+ && cd /opt/acados && git submodule update --init --recursive --depth 1 \
+ && mkdir -p build && cd build \
+ && cmake -DCMAKE_INSTALL_PREFIX=/opt/acados -DCMAKE_BUILD_TYPE=Release \
+          -DACADOS_WITH_QPOASES=ON -DACADOS_SILENT=ON .. \
+ && make install -j4 \
+ && rm -rf /opt/acados/build
+
+# the base image satisfies "scipy" with the apt one (numpy-1 ABI), which crashes under
+# the pip numpy 2.x -- force a real pip scipy into /usr/local so acados_template imports
+RUN pip install --no-cache-dir -e /opt/acados/interfaces/acados_template \
+ && pip install --no-cache-dir --upgrade scipy
+
+ENV ACADOS_SOURCE_DIR=/opt/acados
+ENV LD_LIBRARY_PATH=/opt/acados/lib
+
+# node --record: side-by-side MP4 of the two preview views (bundled static ffmpeg)
+RUN pip install --no-cache-dir imageio imageio-ffmpeg
+
+# tera renderer (codegen templating): let acados_template fetch its own version
+RUN python3 -c "from acados_template.utils import get_tera; get_tera(force_download=True)" \
+ && chmod +x /opt/acados/bin/t_renderer

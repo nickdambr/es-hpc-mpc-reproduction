@@ -1,0 +1,28 @@
+[cosim] t=0.0 [boot] odom=0 
+[cosim] t=2.0 [boot] odom=0 
+[cosim] t=4.0 [boot] odom=81 
+[cosim] t=6.0 [boot] odom=281 
+[cosim] t=8.0 HANDOFF: frame aligned (dpsi=180.5 deg), NMPC takes over
+
+******************************************************************************
+This program contains Ipopt, a library for large-scale nonlinear optimization.
+ Ipopt is released as open source code under the Eclipse Public License (EPL).
+         For more information visit https://github.com/coin-or/Ipopt
+******************************************************************************
+
+[cosim] t=8.0 [CLOSED] odom=481 track=0.57cm est=0.57cm
+[cosim] t=10.0 [CLOSED] odom=681 track=4.10cm est=5.21cm
+[cosim] t=12.0 [CLOSED] odom=881 track=9.27cm est=9.68cm
+[cosim] t=14.0 [CLOSED] odom=1081 track=8.79cm est=9.72cm
+[cosim] t=16.0 [CLOSED] odom=1281 track=6.55cm est=6.42cm
+[cosim] t=18.0 [CLOSED] odom=1481 track=4.87cm est=4.78cm
+[cosim] t=20.0 [CLOSED] odom=1681 track=6.62cm est=6.97cm
+[cosim] t=22.0 [CLOSED] odom=1881 track=10.35cm est=11.04cm
+[cosim] t=24.0 [CLOSED] odom=2081 track=8.49cm est=7.85cm
+[cosim] t=26.0 [CLOSED] odom=2281 track=2.28cm est=1.97cm
+[cosim] t=28.0 [CLOSED] odom=2481 track=4.47cm est=4.28cm
+[cosim] t=30.0 [CLOSED] odom=2681 track=7.70cm est=7.61cm
+[cosim] DONE. odom=2881 | NMPC fails 0/480 | payload detected 686/686 frames
+[cosim] log -> /src/runs/nominal_20260610_175849Z/log.csv
+[cosim] CLOSED LOOP (post-settle): payload tracking RMSE=0.075 m | quad est err RMSE=0.075 m
+[cosim] run dir -> /src/runs/nominal_20260610_175849Z (meta.json, run.md)

@@ -1,0 +1,54 @@
+/usr/local/lib/python3.10/dist-packages/matplotlib/projections/__init__.py:63: UserWarning: Unable to import Axes3D. This may be due to multiple versions of Matplotlib being installed (e.g. as a system package and as a pip package). As a result, the 3D projection is not available.
+  warnings.warn("Unable to import Axes3D. This may be due to multiple versions of "
+rm -f libacados_ocp_solver_es_hpc_cosim_clf.so
+rm -f es_hpc_cosim_clf_constraints/es_hpc_cosim_clf_constr_h_0_fun_jac_uxt_zt.o es_hpc_cosim_clf_constraints/es_hpc_cosim_clf_constr_h_0_fun.o es_hpc_cosim_clf_constraints/es_hpc_cosim_clf_constr_h_fun_jac_uxt_zt.o es_hpc_cosim_clf_constraints/es_hpc_cosim_clf_constr_h_fun.o es_hpc_cosim_clf_cost/es_hpc_cosim_clf_cost_y_0_fun.o es_hpc_cosim_clf_cost/es_hpc_cosim_clf_cost_y_0_fun_jac_ut_xt.o es_hpc_cosim_clf_cost/es_hpc_cosim_clf_cost_y_0_hess.o es_hpc_cosim_clf_cost/es_hpc_cosim_clf_cost_y_fun.o es_hpc_cosim_clf_cost/es_hpc_cosim_clf_cost_y_fun_jac_ut_xt.o es_hpc_cosim_clf_cost/es_hpc_cosim_clf_cost_y_hess.o es_hpc_cosim_clf_cost/es_hpc_cosim_clf_cost_y_e_fun.o es_hpc_cosim_clf_cost/es_hpc_cosim_clf_cost_y_e_fun_jac_ut_xt.o es_hpc_cosim_clf_cost/es_hpc_cosim_clf_cost_y_e_hess.o acados_solver_es_hpc_cosim_clf.o
+cc -fPIC -std=c99   -O2 -I/opt/acados/include -I/opt/acados/include/acados -I/opt/acados/include/blasfeo/include -I/opt/acados/include/hpipm/include  -c -o es_hpc_cosim_clf_constraints/es_hpc_cosim_clf_constr_h_0_fun_jac_uxt_zt.o es_hpc_cosim_clf_constraints/es_hpc_cosim_clf_constr_h_0_fun_jac_uxt_zt.c
+cc -fPIC -std=c99   -O2 -I/opt/acados/include -I/opt/acados/include/acados -I/opt/acados/include/blasfeo/include -I/opt/acados/include/hpipm/include  -c -o es_hpc_cosim_clf_constraints/es_hpc_cosim_clf_constr_h_0_fun.o es_hpc_cosim_clf_constraints/es_hpc_cosim_clf_constr_h_0_fun.c
+cc -fPIC -std=c99   -O2 -I/opt/acados/include -I/opt/acados/include/acados -I/opt/acados/include/blasfeo/include -I/opt/acados/include/hpipm/include  -c -o es_hpc_cosim_clf_constraints/es_hpc_cosim_clf_constr_h_fun_jac_uxt_zt.o es_hpc_cosim_clf_constraints/es_hpc_cosim_clf_constr_h_fun_jac_uxt_zt.c
+cc -fPIC -std=c99   -O2 -I/opt/acados/include -I/opt/acados/include/acados -I/opt/acados/include/blasfeo/include -I/opt/acados/include/hpipm/include  -c -o es_hpc_cosim_clf_constraints/es_hpc_cosim_clf_constr_h_fun.o es_hpc_cosim_clf_constraints/es_hpc_cosim_clf_constr_h_fun.c
+cc -fPIC -std=c99   -O2 -I/opt/acados/include -I/opt/acados/include/acados -I/opt/acados/include/blasfeo/include -I/opt/acados/include/hpipm/include  -c -o es_hpc_cosim_clf_cost/es_hpc_cosim_clf_cost_y_0_fun.o es_hpc_cosim_clf_cost/es_hpc_cosim_clf_cost_y_0_fun.c
+cc -fPIC -std=c99   -O2 -I/opt/acados/include -I/opt/acados/include/acados -I/opt/acados/include/blasfeo/include -I/opt/acados/include/hpipm/include  -c -o es_hpc_cosim_clf_cost/es_hpc_cosim_clf_cost_y_0_fun_jac_ut_xt.o es_hpc_cosim_clf_cost/es_hpc_cosim_clf_cost_y_0_fun_jac_ut_xt.c
+cc -fPIC -std=c99   -O2 -I/opt/acados/include -I/opt/acados/include/acados -I/opt/acados/include/blasfeo/include -I/opt/acados/include/hpipm/include  -c -o es_hpc_cosim_clf_cost/es_hpc_cosim_clf_cost_y_0_hess.o es_hpc_cosim_clf_cost/es_hpc_cosim_clf_cost_y_0_hess.c
+cc -fPIC -std=c99   -O2 -I/opt/acados/include -I/opt/acados/include/acados -I/opt/acados/include/blasfeo/include -I/opt/acados/include/hpipm/include  -c -o es_hpc_cosim_clf_cost/es_hpc_cosim_clf_cost_y_fun.o es_hpc_cosim_clf_cost/es_hpc_cosim_clf_cost_y_fun.c
+cc -fPIC -std=c99   -O2 -I/opt/acados/include -I/opt/acados/include/acados -I/opt/acados/include/blasfeo/include -I/opt/acados/include/hpipm/include  -c -o es_hpc_cosim_clf_cost/es_hpc_cosim_clf_cost_y_fun_jac_ut_xt.o es_hpc_cosim_clf_cost/es_hpc_cosim_clf_cost_y_fun_jac_ut_xt.c
+cc -fPIC -std=c99   -O2 -I/opt/acados/include -I/opt/acados/include/acados -I/opt/acados/include/blasfeo/include -I/opt/acados/include/hpipm/include  -c -o es_hpc_cosim_clf_cost/es_hpc_cosim_clf_cost_y_hess.o es_hpc_cosim_clf_cost/es_hpc_cosim_clf_cost_y_hess.c
+cc -fPIC -std=c99   -O2 -I/opt/acados/include -I/opt/acados/include/acados -I/opt/acados/include/blasfeo/include -I/opt/acados/include/hpipm/include  -c -o es_hpc_cosim_clf_cost/es_hpc_cosim_clf_cost_y_e_fun.o es_hpc_cosim_clf_cost/es_hpc_cosim_clf_cost_y_e_fun.c
+cc -fPIC -std=c99   -O2 -I/opt/acados/include -I/opt/acados/include/acados -I/opt/acados/include/blasfeo/include -I/opt/acados/include/hpipm/include  -c -o es_hpc_cosim_clf_cost/es_hpc_cosim_clf_cost_y_e_fun_jac_ut_xt.o es_hpc_cosim_clf_cost/es_hpc_cosim_clf_cost_y_e_fun_jac_ut_xt.c
+cc -fPIC -std=c99   -O2 -I/opt/acados/include -I/opt/acados/include/acados -I/opt/acados/include/blasfeo/include -I/opt/acados/include/hpipm/include  -c -o es_hpc_cosim_clf_cost/es_hpc_cosim_clf_cost_y_e_hess.o es_hpc_cosim_clf_cost/es_hpc_cosim_clf_cost_y_e_hess.c
+cc -fPIC -std=c99   -O2 -I/opt/acados/include -I/opt/acados/include/acados -I/opt/acados/include/blasfeo/include -I/opt/acados/include/hpipm/include  -c -o acados_solver_es_hpc_cosim_clf.o acados_solver_es_hpc_cosim_clf.c
+cc -fPIC -std=c99   -O2 -I/opt/acados/include -I/opt/acados/include/acados -I/opt/acados/include/blasfeo/include -I/opt/acados/include/hpipm/include  -c -o es_hpc_cosim_clf_model/es_hpc_cosim_clf_expl_ode_fun.o es_hpc_cosim_clf_model/es_hpc_cosim_clf_expl_ode_fun.c
+cc -fPIC -std=c99   -O2 -I/opt/acados/include -I/opt/acados/include/acados -I/opt/acados/include/blasfeo/include -I/opt/acados/include/hpipm/include  -c -o es_hpc_cosim_clf_model/es_hpc_cosim_clf_expl_vde_forw.o es_hpc_cosim_clf_model/es_hpc_cosim_clf_expl_vde_forw.c
+cc -fPIC -std=c99   -O2 -I/opt/acados/include -I/opt/acados/include/acados -I/opt/acados/include/blasfeo/include -I/opt/acados/include/hpipm/include  -c -o es_hpc_cosim_clf_model/es_hpc_cosim_clf_expl_vde_adj.o es_hpc_cosim_clf_model/es_hpc_cosim_clf_expl_vde_adj.c
+cc -shared es_hpc_cosim_clf_constraints/es_hpc_cosim_clf_constr_h_0_fun_jac_uxt_zt.o es_hpc_cosim_clf_constraints/es_hpc_cosim_clf_constr_h_0_fun.o es_hpc_cosim_clf_constraints/es_hpc_cosim_clf_constr_h_fun_jac_uxt_zt.o es_hpc_cosim_clf_constraints/es_hpc_cosim_clf_constr_h_fun.o es_hpc_cosim_clf_cost/es_hpc_cosim_clf_cost_y_0_fun.o es_hpc_cosim_clf_cost/es_hpc_cosim_clf_cost_y_0_fun_jac_ut_xt.o es_hpc_cosim_clf_cost/es_hpc_cosim_clf_cost_y_0_hess.o es_hpc_cosim_clf_cost/es_hpc_cosim_clf_cost_y_fun.o es_hpc_cosim_clf_cost/es_hpc_cosim_clf_cost_y_fun_jac_ut_xt.o es_hpc_cosim_clf_cost/es_hpc_cosim_clf_cost_y_hess.o es_hpc_cosim_clf_cost/es_hpc_cosim_clf_cost_y_e_fun.o es_hpc_cosim_clf_cost/es_hpc_cosim_clf_cost_y_e_fun_jac_ut_xt.o es_hpc_cosim_clf_cost/es_hpc_cosim_clf_cost_y_e_hess.o acados_solver_es_hpc_cosim_clf.o es_hpc_cosim_clf_model/es_hpc_cosim_clf_expl_ode_fun.o es_hpc_cosim_clf_model/es_hpc_cosim_clf_expl_vde_forw.o es_hpc_cosim_clf_model/es_hpc_cosim_clf_expl_vde_adj.o -o libacados_ocp_solver_es_hpc_cosim_clf.so -L/opt/acados/lib -lacados -lhpipm -lblasfeo -lm \
+-L -l
+acados was compiled without OpenMP.
+[acados] solver es_hpc_cosim_clf (generated+compiled)
+[cosim] t=0.0 [boot] odom=0 
+[cosim] t=2.0 [boot] odom=0 
+[cosim] t=4.0 [boot] odom=81 
+[cosim] t=6.0 [boot] odom=281 
+[cosim] t=8.0 HANDOFF: frame aligned (dpsi=180.2 deg), NMPC takes over
+[cosim] t=8.0 [CLOSED] odom=481 track=0.57cm est=0.57cm
+[cosim] t=10.0 [CLOSED] odom=681 track=3.25cm est=3.39cm
+[cosim] t=12.0 [CLOSED] odom=881 track=8.22cm est=8.15cm
+[cosim] t=14.0 [CLOSED] odom=1081 track=7.36cm est=8.50cm
+[cosim] t=16.0 [CLOSED] odom=1281 track=6.43cm est=5.99cm
+[cosim] t=18.0 [CLOSED] odom=1481 track=11.94cm est=6.26cm
+[cosim] t=20.0 [CLOSED] odom=1681 track=11.22cm est=9.52cm
+[cosim] t=22.0 [CLOSED] odom=1881 track=13.08cm est=10.31cm
+Funnel Linesearch: Step size gets too small. alpha = 9.136596e-18 < alpha_min = 1.000000e-17 Should enter penalty phase. 
+Funnel Linesearch: Step size gets too small. alpha = 9.136596e-18 < alpha_min = 1.000000e-17 Should enter penalty phase. 
+[cosim] t=24.0 [CLOSED] odom=2057 track=1149.96cm est=113.08cm
+Funnel Linesearch: Step size gets too small. alpha = 9.136596e-18 < alpha_min = 1.000000e-17 Should enter penalty phase. 
+Funnel Linesearch: Step size gets too small. alpha = 9.136596e-18 < alpha_min = 1.000000e-17 Should enter penalty phase. 
+Funnel Linesearch: Step size gets too small. alpha = 9.136596e-18 < alpha_min = 1.000000e-17 Should enter penalty phase. 
+Funnel Linesearch: Step size gets too small. alpha = 9.136596e-18 < alpha_min = 1.000000e-17 Should enter penalty phase. 
+[cosim] t=26.0 [CLOSED] odom=2193 track=5831.27cm est=762.36cm
+[cosim] t=28.0 [CLOSED] odom=2358 track=14893.06cm est=331.24cm
+Funnel Linesearch: Step size gets too small. alpha = 9.136596e-18 < alpha_min = 1.000000e-17 Should enter penalty phase. 
+Funnel Linesearch: Step size gets too small. alpha = 9.136596e-18 < alpha_min = 1.000000e-17 Should enter penalty phase. 
+[cosim] t=30.0 [CLOSED] odom=2558 track=28082.01cm est=481.81cm
+[cosim] DONE. odom=2751 | NMPC fails 225/480 | payload detected 528/686 frames
+[cosim] log -> /src/runs/nominal_acados_20260611_162536Z/log.csv
+[cosim] CLOSED LOOP (post-settle): payload tracking RMSE=132.466 m | quad est err RMSE=2.528 m
+[cosim] run dir -> /src/runs/nominal_acados_20260611_162536Z (meta.json, run.md)

@@ -1,0 +1,93 @@
+[cosim] t=0.0 [boot] odom=0 
+[cosim] t=2.0 [boot] odom=0 
+[cosim] t=4.0 [boot] odom=83 
+[cosim] t=6.0 [boot] odom=283 
+[cosim] t=8.0 HANDOFF: frame aligned (dpsi=180.2 deg), NMPC takes over
+
+******************************************************************************
+This program contains Ipopt, a library for large-scale nonlinear optimization.
+ Ipopt is released as open source code under the Eclipse Public License (EPL).
+         For more information visit https://github.com/coin-or/Ipopt
+******************************************************************************
+
+[cosim] t=8.0 [CLOSED] odom=483 track=0.57cm est=0.57cm
+[cosim] t=10.0 [CLOSED] odom=683 track=3.05cm est=3.48cm
+[cosim] t=10.45 CTRL: slack NMPC takes over
+[cosim] t=10.65 CTRL: taut NMPC takes over
+[cosim] t=10.75 CTRL: slack NMPC takes over
+[cosim] t=11.00 CTRL: taut NMPC takes over
+[cosim] t=11.10 CTRL: slack NMPC takes over
+[cosim] t=11.60 CTRL: taut NMPC takes over
+[cosim] t=11.80 CTRL: slack NMPC takes over
+[cosim] t=11.85 CTRL: taut NMPC takes over
+[cosim] t=12.00 CTRL: slack NMPC takes over
+[cosim] t=12.0 [CLOSED] odom=883 track=8.32cm est=6.59cm
+[cosim] t=12.20 CTRL: taut NMPC takes over
+[cosim] t=12.30 CTRL: slack NMPC takes over
+[cosim] t=12.40 CTRL: taut NMPC takes over
+[cosim] t=12.45 CTRL: slack NMPC takes over
+[cosim] t=12.55 CTRL: taut NMPC takes over
+[cosim] t=12.60 CTRL: slack NMPC takes over
+[cosim] t=12.85 CTRL: taut NMPC takes over
+[cosim] t=12.95 CTRL: slack NMPC takes over
+[cosim] t=13.20 CTRL: taut NMPC takes over
+[cosim] t=13.25 CTRL: slack NMPC takes over
+[cosim] t=13.30 CTRL: taut NMPC takes over
+[cosim] t=13.45 CTRL: slack NMPC takes over
+[cosim] t=13.55 CTRL: taut NMPC takes over
+[cosim] t=13.65 CTRL: slack NMPC takes over
+[cosim] t=14.0 [CLOSED] odom=1083 track=21.88cm est=6.19cm
+[cosim] t=14.10 CTRL: taut NMPC takes over
+[cosim] t=14.50 CTRL: slack NMPC takes over
+[cosim] t=14.55 CTRL: taut NMPC takes over
+[cosim] t=14.85 CTRL: slack NMPC takes over
+[cosim] t=14.90 CTRL: taut NMPC takes over
+[cosim] t=15.25 CTRL: slack NMPC takes over
+[cosim] t=15.30 CTRL: taut NMPC takes over
+[cosim] t=15.40 CTRL: slack NMPC takes over
+[cosim] t=15.55 CTRL: taut NMPC takes over
+[cosim] t=15.60 CTRL: slack NMPC takes over
+[cosim] t=15.90 CTRL: taut NMPC takes over
+[cosim] t=16.00 CTRL: slack NMPC takes over
+[cosim] t=16.0 [CLOSED] odom=1283 track=15.65cm est=5.83cm
+[cosim] t=16.15 CTRL: taut NMPC takes over
+[cosim] t=16.50 CTRL: slack NMPC takes over
+[cosim] t=17.00 CTRL: taut NMPC takes over
+[cosim] t=17.10 CTRL: slack NMPC takes over
+[cosim] t=17.30 CTRL: taut NMPC takes over
+[cosim] t=17.40 CTRL: slack NMPC takes over
+[cosim] t=17.55 CTRL: taut NMPC takes over
+[cosim] t=17.65 CTRL: slack NMPC takes over
+[cosim] t=17.95 CTRL: taut NMPC takes over
+[cosim] t=18.00 CTRL: slack NMPC takes over
+[cosim] t=18.0 [CLOSED] odom=1483 track=7.99cm est=4.18cm
+[cosim] t=18.35 CTRL: taut NMPC takes over
+[cosim] t=18.85 CTRL: slack NMPC takes over
+[cosim] t=19.10 CTRL: taut NMPC takes over
+[cosim] t=19.15 CTRL: slack NMPC takes over
+[cosim] t=19.40 CTRL: taut NMPC takes over
+[cosim] t=19.50 CTRL: slack NMPC takes over
+[cosim] t=19.70 CTRL: taut NMPC takes over
+[cosim] t=19.75 CTRL: slack NMPC takes over
+[cosim] t=19.80 CTRL: taut NMPC takes over
+[cosim] t=20.0 [CLOSED] odom=1683 track=22.60cm est=1.19cm
+[cosim] t=20.40 CTRL: slack NMPC takes over
+[cosim] t=20.55 CTRL: taut NMPC takes over
+[cosim] t=21.15 CTRL: slack NMPC takes over
+[cosim] t=22.0 [CLOSED] odom=1883 track=1186.03cm est=34.68cm
+[cosim] t=24.0 [CLOSED] odom=2083 track=6409.31cm est=68.57cm
+[cosim] t=26.0 [CLOSED] odom=2283 track=15238.39cm est=102.53cm
+[cosim] t=27.55 CTRL: taut NMPC takes over
+[cosim] t=28.0 [CLOSED] odom=2483 track=28147.51cm est=136.43cm
+[cosim] t=28.10 CTRL: slack NMPC takes over
+[cosim] t=28.15 CTRL: taut NMPC takes over
+[cosim] t=28.95 CTRL: slack NMPC takes over
+[cosim] t=29.05 CTRL: taut NMPC takes over
+[cosim] t=29.30 CTRL: slack NMPC takes over
+[cosim] t=29.45 CTRL: taut NMPC takes over
+[cosim] t=30.0 [CLOSED] odom=2683 track=44841.14cm est=214.82cm
+[cosim] DONE. odom=2882 | NMPC fails 225/480 | payload detected 396/686 frames
+[cosim] HYBRID plant: 0 mode switches | 0.00 s slack
+[cosim] log -> /src/runs/hyb_nominal_20260611_151858Z/log.csv
+[cosim] CLOSED LOOP (post-settle): payload tracking RMSE=212.526 m | quad est err RMSE=1.126 m
+[cosim] run dir -> /src/runs/hyb_nominal_20260611_151858Z (meta.json, run.md)

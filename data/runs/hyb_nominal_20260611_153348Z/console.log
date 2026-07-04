@@ -1,0 +1,39 @@
+[cosim] t=0.0 [boot] odom=0 
+[cosim] t=2.0 [boot] odom=0 
+[cosim] t=4.0 [boot] odom=83 
+[cosim] t=6.0 [boot] odom=283 
+[cosim] t=8.0 HANDOFF: frame aligned (dpsi=180.2 deg), NMPC takes over
+
+******************************************************************************
+This program contains Ipopt, a library for large-scale nonlinear optimization.
+ Ipopt is released as open source code under the Eclipse Public License (EPL).
+         For more information visit https://github.com/coin-or/Ipopt
+******************************************************************************
+
+[cosim] t=8.0 [CLOSED] odom=483 track=0.57cm est=0.57cm
+[cosim] t=10.0 [CLOSED] odom=683 track=3.11cm est=3.87cm
+[cosim] t=12.0 [CLOSED] odom=883 track=56.37cm est=12.18cm
+[cosim] t=13.34 MODE: taut->SLACK
+[cosim] t=14.0 [CLOSED] odom=1083 track=469.10cm est=28.75cm
+[cosim] t=14.15 MODE: slack->TAUT (impact reset)
+[cosim] t=16.0 [CLOSED] odom=1283 track=3127.76cm est=94.80cm
+[cosim] t=16.37 MODE: taut->SLACK
+[cosim] t=16.90 MODE: slack->TAUT (impact reset)
+[cosim] t=18.0 [CLOSED] odom=1483 track=8200.62cm est=190.56cm
+[cosim] t=19.41 MODE: taut->SLACK
+[cosim] t=19.64 MODE: slack->TAUT (impact reset)
+[cosim] t=20.0 [CLOSED] odom=1683 track=15829.10cm est=316.78cm
+[cosim] t=22.0 [CLOSED] odom=1883 track=26201.04cm est=401.45cm
+[cosim] t=22.61 MODE: taut->SLACK
+[cosim] t=22.78 MODE: slack->TAUT (impact reset)
+[cosim] t=24.0 [CLOSED] odom=2083 track=39102.50cm est=480.19cm
+[cosim] t=24.29 MODE: taut->SLACK
+[cosim] t=24.57 MODE: slack->TAUT (impact reset)
+[cosim] t=26.0 [CLOSED] odom=2283 track=54523.59cm est=578.19cm
+[cosim] t=28.0 [CLOSED] odom=2483 track=72724.55cm est=680.82cm
+[cosim] t=30.0 [CLOSED] odom=2683 track=93345.83cm est=841.54cm
+[cosim] DONE. odom=2882 | NMPC fails 384/480 | payload detected 238/686 frames
+[cosim] HYBRID plant: 10 mode switches | 2.02 s slack
+[cosim] log -> /src/runs/hyb_nominal_20260611_153348Z/log.csv
+[cosim] CLOSED LOOP (post-settle): payload tracking RMSE=484.458 m | quad est err RMSE=4.907 m
+[cosim] run dir -> /src/runs/hyb_nominal_20260611_153348Z (meta.json, run.md)

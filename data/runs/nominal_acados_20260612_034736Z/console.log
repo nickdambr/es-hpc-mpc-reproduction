@@ -1,0 +1,46 @@
+/usr/local/lib/python3.10/dist-packages/matplotlib/projections/__init__.py:63: UserWarning: Unable to import Axes3D. This may be due to multiple versions of Matplotlib being installed (e.g. as a system package and as a pip package). As a result, the 3D projection is not available.
+  warnings.warn("Unable to import Axes3D. This may be due to multiple versions of "
+rm -f libacados_ocp_solver_es_hpc_cosim_clf.so
+rm -f es_hpc_cosim_clf_constraints/es_hpc_cosim_clf_constr_h_0_fun_jac_uxt_zt.o es_hpc_cosim_clf_constraints/es_hpc_cosim_clf_constr_h_0_fun.o es_hpc_cosim_clf_constraints/es_hpc_cosim_clf_constr_h_fun_jac_uxt_zt.o es_hpc_cosim_clf_constraints/es_hpc_cosim_clf_constr_h_fun.o es_hpc_cosim_clf_cost/es_hpc_cosim_clf_cost_y_0_fun.o es_hpc_cosim_clf_cost/es_hpc_cosim_clf_cost_y_0_fun_jac_ut_xt.o es_hpc_cosim_clf_cost/es_hpc_cosim_clf_cost_y_0_hess.o es_hpc_cosim_clf_cost/es_hpc_cosim_clf_cost_y_fun.o es_hpc_cosim_clf_cost/es_hpc_cosim_clf_cost_y_fun_jac_ut_xt.o es_hpc_cosim_clf_cost/es_hpc_cosim_clf_cost_y_hess.o es_hpc_cosim_clf_cost/es_hpc_cosim_clf_cost_y_e_fun.o es_hpc_cosim_clf_cost/es_hpc_cosim_clf_cost_y_e_fun_jac_ut_xt.o es_hpc_cosim_clf_cost/es_hpc_cosim_clf_cost_y_e_hess.o acados_solver_es_hpc_cosim_clf.o
+cc -fPIC -std=c99   -O2 -I/opt/acados/include -I/opt/acados/include/acados -I/opt/acados/include/blasfeo/include -I/opt/acados/include/hpipm/include  -c -o es_hpc_cosim_clf_constraints/es_hpc_cosim_clf_constr_h_0_fun_jac_uxt_zt.o es_hpc_cosim_clf_constraints/es_hpc_cosim_clf_constr_h_0_fun_jac_uxt_zt.c
+cc -fPIC -std=c99   -O2 -I/opt/acados/include -I/opt/acados/include/acados -I/opt/acados/include/blasfeo/include -I/opt/acados/include/hpipm/include  -c -o es_hpc_cosim_clf_constraints/es_hpc_cosim_clf_constr_h_0_fun.o es_hpc_cosim_clf_constraints/es_hpc_cosim_clf_constr_h_0_fun.c
+cc -fPIC -std=c99   -O2 -I/opt/acados/include -I/opt/acados/include/acados -I/opt/acados/include/blasfeo/include -I/opt/acados/include/hpipm/include  -c -o es_hpc_cosim_clf_constraints/es_hpc_cosim_clf_constr_h_fun_jac_uxt_zt.o es_hpc_cosim_clf_constraints/es_hpc_cosim_clf_constr_h_fun_jac_uxt_zt.c
+cc -fPIC -std=c99   -O2 -I/opt/acados/include -I/opt/acados/include/acados -I/opt/acados/include/blasfeo/include -I/opt/acados/include/hpipm/include  -c -o es_hpc_cosim_clf_constraints/es_hpc_cosim_clf_constr_h_fun.o es_hpc_cosim_clf_constraints/es_hpc_cosim_clf_constr_h_fun.c
+cc -fPIC -std=c99   -O2 -I/opt/acados/include -I/opt/acados/include/acados -I/opt/acados/include/blasfeo/include -I/opt/acados/include/hpipm/include  -c -o es_hpc_cosim_clf_cost/es_hpc_cosim_clf_cost_y_0_fun.o es_hpc_cosim_clf_cost/es_hpc_cosim_clf_cost_y_0_fun.c
+cc -fPIC -std=c99   -O2 -I/opt/acados/include -I/opt/acados/include/acados -I/opt/acados/include/blasfeo/include -I/opt/acados/include/hpipm/include  -c -o es_hpc_cosim_clf_cost/es_hpc_cosim_clf_cost_y_0_fun_jac_ut_xt.o es_hpc_cosim_clf_cost/es_hpc_cosim_clf_cost_y_0_fun_jac_ut_xt.c
+cc -fPIC -std=c99   -O2 -I/opt/acados/include -I/opt/acados/include/acados -I/opt/acados/include/blasfeo/include -I/opt/acados/include/hpipm/include  -c -o es_hpc_cosim_clf_cost/es_hpc_cosim_clf_cost_y_0_hess.o es_hpc_cosim_clf_cost/es_hpc_cosim_clf_cost_y_0_hess.c
+cc -fPIC -std=c99   -O2 -I/opt/acados/include -I/opt/acados/include/acados -I/opt/acados/include/blasfeo/include -I/opt/acados/include/hpipm/include  -c -o es_hpc_cosim_clf_cost/es_hpc_cosim_clf_cost_y_fun.o es_hpc_cosim_clf_cost/es_hpc_cosim_clf_cost_y_fun.c
+cc -fPIC -std=c99   -O2 -I/opt/acados/include -I/opt/acados/include/acados -I/opt/acados/include/blasfeo/include -I/opt/acados/include/hpipm/include  -c -o es_hpc_cosim_clf_cost/es_hpc_cosim_clf_cost_y_fun_jac_ut_xt.o es_hpc_cosim_clf_cost/es_hpc_cosim_clf_cost_y_fun_jac_ut_xt.c
+cc -fPIC -std=c99   -O2 -I/opt/acados/include -I/opt/acados/include/acados -I/opt/acados/include/blasfeo/include -I/opt/acados/include/hpipm/include  -c -o es_hpc_cosim_clf_cost/es_hpc_cosim_clf_cost_y_hess.o es_hpc_cosim_clf_cost/es_hpc_cosim_clf_cost_y_hess.c
+cc -fPIC -std=c99   -O2 -I/opt/acados/include -I/opt/acados/include/acados -I/opt/acados/include/blasfeo/include -I/opt/acados/include/hpipm/include  -c -o es_hpc_cosim_clf_cost/es_hpc_cosim_clf_cost_y_e_fun.o es_hpc_cosim_clf_cost/es_hpc_cosim_clf_cost_y_e_fun.c
+cc -fPIC -std=c99   -O2 -I/opt/acados/include -I/opt/acados/include/acados -I/opt/acados/include/blasfeo/include -I/opt/acados/include/hpipm/include  -c -o es_hpc_cosim_clf_cost/es_hpc_cosim_clf_cost_y_e_fun_jac_ut_xt.o es_hpc_cosim_clf_cost/es_hpc_cosim_clf_cost_y_e_fun_jac_ut_xt.c
+cc -fPIC -std=c99   -O2 -I/opt/acados/include -I/opt/acados/include/acados -I/opt/acados/include/blasfeo/include -I/opt/acados/include/hpipm/include  -c -o es_hpc_cosim_clf_cost/es_hpc_cosim_clf_cost_y_e_hess.o es_hpc_cosim_clf_cost/es_hpc_cosim_clf_cost_y_e_hess.c
+cc -fPIC -std=c99   -O2 -I/opt/acados/include -I/opt/acados/include/acados -I/opt/acados/include/blasfeo/include -I/opt/acados/include/hpipm/include  -c -o acados_solver_es_hpc_cosim_clf.o acados_solver_es_hpc_cosim_clf.c
+cc -fPIC -std=c99   -O2 -I/opt/acados/include -I/opt/acados/include/acados -I/opt/acados/include/blasfeo/include -I/opt/acados/include/hpipm/include  -c -o es_hpc_cosim_clf_model/es_hpc_cosim_clf_expl_ode_fun.o es_hpc_cosim_clf_model/es_hpc_cosim_clf_expl_ode_fun.c
+cc -fPIC -std=c99   -O2 -I/opt/acados/include -I/opt/acados/include/acados -I/opt/acados/include/blasfeo/include -I/opt/acados/include/hpipm/include  -c -o es_hpc_cosim_clf_model/es_hpc_cosim_clf_expl_vde_forw.o es_hpc_cosim_clf_model/es_hpc_cosim_clf_expl_vde_forw.c
+cc -fPIC -std=c99   -O2 -I/opt/acados/include -I/opt/acados/include/acados -I/opt/acados/include/blasfeo/include -I/opt/acados/include/hpipm/include  -c -o es_hpc_cosim_clf_model/es_hpc_cosim_clf_expl_vde_adj.o es_hpc_cosim_clf_model/es_hpc_cosim_clf_expl_vde_adj.c
+cc -shared es_hpc_cosim_clf_constraints/es_hpc_cosim_clf_constr_h_0_fun_jac_uxt_zt.o es_hpc_cosim_clf_constraints/es_hpc_cosim_clf_constr_h_0_fun.o es_hpc_cosim_clf_constraints/es_hpc_cosim_clf_constr_h_fun_jac_uxt_zt.o es_hpc_cosim_clf_constraints/es_hpc_cosim_clf_constr_h_fun.o es_hpc_cosim_clf_cost/es_hpc_cosim_clf_cost_y_0_fun.o es_hpc_cosim_clf_cost/es_hpc_cosim_clf_cost_y_0_fun_jac_ut_xt.o es_hpc_cosim_clf_cost/es_hpc_cosim_clf_cost_y_0_hess.o es_hpc_cosim_clf_cost/es_hpc_cosim_clf_cost_y_fun.o es_hpc_cosim_clf_cost/es_hpc_cosim_clf_cost_y_fun_jac_ut_xt.o es_hpc_cosim_clf_cost/es_hpc_cosim_clf_cost_y_hess.o es_hpc_cosim_clf_cost/es_hpc_cosim_clf_cost_y_e_fun.o es_hpc_cosim_clf_cost/es_hpc_cosim_clf_cost_y_e_fun_jac_ut_xt.o es_hpc_cosim_clf_cost/es_hpc_cosim_clf_cost_y_e_hess.o acados_solver_es_hpc_cosim_clf.o es_hpc_cosim_clf_model/es_hpc_cosim_clf_expl_ode_fun.o es_hpc_cosim_clf_model/es_hpc_cosim_clf_expl_vde_forw.o es_hpc_cosim_clf_model/es_hpc_cosim_clf_expl_vde_adj.o -o libacados_ocp_solver_es_hpc_cosim_clf.so -L/opt/acados/lib -lacados -lhpipm -lblasfeo -lm \
+-L -l
+acados was compiled without OpenMP.
+[acados] solver es_hpc_cosim_clf (generated+compiled)
+[cosim] t=0.0 [boot] odom=0 
+[cosim] t=2.0 [boot] odom=0 
+[cosim] t=4.0 [boot] odom=74 
+[cosim] t=6.0 [boot] odom=274 
+[cosim] t=8.0 HANDOFF: frame aligned (dpsi=180.8 deg), NMPC takes over
+[cosim] t=8.0 [CLOSED] odom=474 track=0.57cm est=0.57cm
+[cosim] t=10.0 [CLOSED] odom=674 track=28.56cm est=25.95cm
+[cosim] t=12.0 [CLOSED] odom=874 track=34.64cm est=30.64cm
+[cosim] t=14.0 [CLOSED] odom=1074 track=37.56cm est=33.83cm
+[cosim] t=16.0 [CLOSED] odom=1274 track=44.33cm est=40.55cm
+[cosim] t=18.0 [CLOSED] odom=1474 track=44.35cm est=42.17cm
+[cosim] t=20.0 [CLOSED] odom=1674 track=41.32cm est=39.15cm
+[cosim] t=22.0 [CLOSED] odom=1872 track=38.42cm est=37.10cm
+[cosim] t=24.0 [CLOSED] odom=2072 track=33.07cm est=32.77cm
+[cosim] t=26.0 [CLOSED] odom=2272 track=31.19cm est=31.31cm
+[cosim] t=28.0 [CLOSED] odom=2472 track=30.36cm est=29.82cm
+[cosim] t=30.0 [CLOSED] odom=2672 track=29.57cm est=28.78cm
+[cosim] DONE. odom=2871 | NMPC fails 0/480 | payload detected 681/686 frames
+[cosim] log -> /src/runs/nominal_acados_20260612_034736Z/log.csv
+[cosim] CLOSED LOOP (post-settle): payload tracking RMSE=0.363 m | quad est err RMSE=0.344 m
+[cosim] run dir -> /src/runs/nominal_acados_20260612_034736Z (meta.json, run.md)

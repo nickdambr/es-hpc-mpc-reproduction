@@ -1,0 +1,45 @@
+{
+  "run": {
+    "finished_utc": "2026-06-10T16:51:10+00:00",
+    "wall_duration_s": 68.5
+  },
+  "args": {
+    "seconds": 32.0,
+    "handoff": 8.0,
+    "xml": "/src/sim/quad_payload_room.xml",
+    "width": 640,
+    "height": 480,
+    "rate": 1.0,
+    "kick": 1.8,
+    "t_kick": 24.0,
+    "cbf": true,
+    "log": "",
+    "hover": 2.5,
+    "flat": false,
+    "outdir": "/src/runs/kick_cbf_20260610_164954Z"
+  },
+  "trajectory": {
+    "type": "hover + vertical pop + time-warped Lissajou (figure-8), smooth yaw",
+    "hover_s": 2.5,
+    "flat_altitude": false,
+    "Ax": 2.6,
+    "Ay": 1.9,
+    "Az": 0.4,
+    "x_period_s": 20.0
+  },
+  "estimator": "OpenVINS live (mono nadir cam 640x480@30Hz + ADIS16448 IMU @200Hz)",
+  "controller": "M14 NMPC (16-state taut, [f,omega], N=12@50ms, swing damping) + elliptical FoV CBF tu=0.85 tv=0.65",
+  "results": {
+    "odom_msgs": 2881,
+    "nmpc_fail": 0,
+    "nmpc_total": 480,
+    "payload_detected": 686,
+    "payload_missed": 0,
+    "handoff_t_s": 8.0,
+    "align_dpsi_deg": 180.38113964286202,
+    "rmse_payload_tracking_m": 0.13378742063949606,
+    "rmse_quad_estimation_m": 0.0822659206882832,
+    "kick_window_misses": 0,
+    "kick_window_max_err_m": 0.653283865648335
+  }
+}
