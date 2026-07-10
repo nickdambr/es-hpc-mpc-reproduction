@@ -252,5 +252,10 @@ solver failures, RMSE 0.182 m; est ≈ track, so not an estimator failure).
 Reproduce it with `--kick-up 2.5 --cbf --hard-cbf --solver acados --quad-filter
 ukf --payload-filter xi --detector paper` on `run_sim.sh`, then `sim/plot_run.py`.
 
+**Demo videos** (`data/demo_videos/`): side-by-side co-sim recordings
+(`--preview 12 --record`) for `nominal.mp4`, `kick_cbf.mp4`,
+`kick_no_cbf.mp4`, `kickup_slack_impact.mp4` — the same four runs behind the
+headline numbers above.
+
 Real-data sanity (Phase 2): OpenVINS on the UZH-FPV `indoor_forward_6`
 sequence, ATE 0.243 m (see the Phase-2 section above for the exact steps).
